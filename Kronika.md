@@ -337,14 +337,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 240 | W majątku 24 osoby, w młynie 3. [21](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=73) |
-| 1867 | 851 | Spis powszechny. W majątku 41 osób. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | przed 1867 | 793 | 76 domów. W majątku 55 osób. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1867 | 851 | Spis powszechny. W majątku 41 osób. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 900 | 93 domy. W majątku 48 osób. 552 katolików, 341 ewangelików, 7 Żydów. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 1022 | 670 katolików, 346 ewangelików, 6 Żydów. W majątku 69 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 935 | 642 katolików, 293 ewangelików. W majątku 64 osoby. [29](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 1011 | 696 katolików, 311 ewangelików, 4 Żydów. W majątku 51 osób. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 1021 | 1010 osób mówiło po niemiecku, 2 po polsku. W majątku 51 osób, w tym 17 mówiących po polsku. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 1089 | 783 katolików, 306 ewangelików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) |
+| 1933 | 1178 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 1212 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2025 | 849 | Stan na 31 grudnia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) |
 
 ### Imiona i nazwiska
@@ -383,7 +385,7 @@ W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze pols
 
 Od 1905 roku katolicy z Polnicy i Kiełpina mieli wspólną parafię. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -646,7 +648,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 59. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 71 „Pollnitz, königlich”: 900 osób, 93 domy, 490 urodzonych na miejscu; w 1867 roku 851 osób. Majątek: s. 488–489, nr 157. — Odczyt ze skanu · XII 2026
 
-60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+60. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Pollnitz: 1925: 991, 1933: 1178, 1939: 1212. — Sprawdzono ze źródłem · XII 2026
+
+61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
