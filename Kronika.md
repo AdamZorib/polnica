@@ -156,6 +156,10 @@ Artykuł w gazecie z Torunia, 14 marca 1890 roku. [32](https://archive.org/de
 
 Müller pokazał teściowi pismo o innej posadzie, a potem jeszcze jedno. Oba sam sfałszował. Leśniczy kazał mu napisać do urzędów i sam zaniósł listy na pocztę. Müller uciekł do Ameryki. Potem wrócił i zgłosił się do prokuratora. W marcu 1890 roku sprawę odesłano do sądu przysięgłych. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
 
+### Prawdziwi nauczyciele
+
+W samej wsi uczyli tymczasem prawdziwi nauczyciele. W 1887 roku w szkole ewangelickiej Theodor Krämer miał 93 uczniów. W katolickiej 208 dzieci uczyli Peter Vogel i Eduard Rahmel. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
 ### Osiemnaście książeczek
 
 19 kwietnia 1890 roku poseł Czarliński mówił w pruskim sejmie o Polakach i języku w kościołach. Był w kościele w Polnicy. Nie padło tam „ani jedno polskie słowo”. A on ze swojej ławki naliczył osiemnaście polskich modlitewników. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
@@ -168,7 +172,7 @@ Urzędnicy liczyli inaczej. Według spisu z 1905 roku po polsku mówiło we ws
 
 ### Ksiądz senator
 
-Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i [Kiełpin](https://adamzorib.github.io/kielpin/) odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![Jak odłączono Polnicę](assets/parafia1905.webp)
 
@@ -345,10 +349,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 1011 | 696 katolików, 311 ewangelików, 4 Żydów. W majątku 51 osób. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 1021 | 1010 osób mówiło po niemiecku, 2 po polsku. W majątku 51 osób, w tym 17 mówiących po polsku. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 1089 | 783 katolików, 306 ewangelików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) |
-| 1933 | 1178 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 1212 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 1287 | Spis powszechny, najpewniej razem z okolicznymi osadami. [61](https://www.polskawliczbach.pl/wies_Polnica) |
-| 2021 | 1265 | Spis powszechny, najpewniej razem z okolicznymi osadami. [61](https://www.polskawliczbach.pl/wies_Polnica) |
+| 1933 | 1178 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 1212 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 1287 | Spis powszechny, najpewniej razem z okolicznymi osadami. [62](https://www.polskawliczbach.pl/wies_Polnica) |
+| 2021 | 1265 | Spis powszechny, najpewniej razem z okolicznymi osadami. [62](https://www.polskawliczbach.pl/wies_Polnica) |
 | 2025 | 849 | Stan na 31 grudnia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) |
 
 ### Imiona i nazwiska
@@ -387,7 +391,7 @@ W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze pols
 
 Od 1905 roku katolicy z Polnicy i Kiełpina mieli wspólną parafię. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -421,7 +425,7 @@ W 1905 roku 45 domów i 402 osoby. [30](https://archive.org/details/dlibra.bi
 
 W 1570 roku Polnica należała do tutejszej parafii. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Polnicy z mapy
 
@@ -650,13 +654,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 59. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 71 „Pollnitz, königlich”: 900 osób, 93 domy, 490 urodzonych na miejscu; w 1867 roku 851 osób. Majątek: s. 488–489, nr 157. — Odczyt ze skanu · XII 2026
 
-60. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+60. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up) · DE  
+   S. 125, nr 36 i 37: szkoła ewangelicka (Theodor Krämer, 93 uczniów) i katolicka (Peter Vogel i Eduard Rahmel, 208 uczniów). — Odczyt ze skanu · XII 2026
+
+61. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Pollnitz: 1925: 991, 1933: 1178, 1939: 1212. — Sprawdzono ze źródłem · XII 2026
 
-61. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Polnica) · PL  
+62. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Polnica) · PL  
    Mieszkańcy w spisach powszechnych: 1287 w 2002 roku i 1265 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
