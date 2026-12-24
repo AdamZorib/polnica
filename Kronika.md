@@ -24,7 +24,7 @@ Rzeźnik Nimz też coś znalazł. Na jego polu były stare groby. Podarował muz
 
 Najstarszy znany dokument o wsi, druk z 1921 roku. Słowo Slauikoni jest w szóstym wierszu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Takich ludzi jak Sławek było tu więcej. W 1352 roku dwa łany dostali Piotr i Maciej, synowie sędziego Dobrowoja. Ich ojcu komtur obiecał kiedyś osiem łanów koło Pakotulska. Synowie dostali dwa tutaj. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Historyk naliczył w Polnicy siedemnaście małych gospodarstw rycerskich na starym pomorskim prawie. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Takich ludzi jak Sławek było tu więcej. W 1352 roku dwa łany dostali Piotr i Maciej, synowie sędziego Dobrowoja. Ich ojcu komtur obiecał kiedyś osiem łanów koło [Pakotulska](https://adamzorib.github.io/pakotulsko/). Synowie dostali dwa tutaj. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Historyk naliczył w Polnicy siedemnaście małych gospodarstw rycerskich na starym pomorskim prawie. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 ### Pauel i Thompslow
 
