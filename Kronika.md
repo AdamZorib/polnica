@@ -178,7 +178,7 @@ Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 
 
 Opis dekretu w książce Konstantego Kościńskiego z 1909 roku. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senatorem Wolnego Miasta. Zmarł w 1934 roku. [35](https://de.wikipedia.org/wiki/Anton_Sawatzki)
+Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senatorem Wolnego Miasta. Zmarł w 1934 roku. [35](https://de.wikipedia.org/wiki/Anton_Sawatzki) Rok wcześniej, gdy do władzy w Gdańsku doszli naziści, złożył mandat. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ### Pociąg i drugi kościół
 
@@ -212,7 +212,9 @@ W 1942 roku około dwudziestu numerów. Miała go gospoda Pauliny Dubberke, rz
 
 ### Ostatni Zawadzki
 
-Majątek w Polniczce od 1927 roku miał Franz Zawadzki. Uczniowie miejscowej szkoły zapisali, że w 1945 roku zabili go razem z żoną Apolonią radzieccy żołnierze. Ich groby mają być w parku za dworem. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Innego źródła nie znaleźliśmy.
+Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku zabili go radzieccy żołnierze. Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+
+Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej wskazała je córka dawnej gospodyni Zawadzkich. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ## Od 1945 · „Taki cichy zakątek”
 
@@ -391,7 +393,7 @@ W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze pols
 
 Od 1905 roku katolicy z Polnicy i Kiełpina mieli wspólną parafię. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -663,7 +665,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 62. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Polnica) · PL  
    Mieszkańcy w spisach powszechnych: 1287 w 2002 roku i 1265 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+63. [K. Tyborski, „Zawadzcy z Polnicy”, „Osorya”, biuletyn, nr 2/2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
+   S. 7–8: Franz Sawatzki, jego syn i synowa zabici w 1945 roku, trzy mogiły, brat Anton, prałat w Gdańsku. — Opracowanie wtórne · odczyt XII 2026
+
+64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
