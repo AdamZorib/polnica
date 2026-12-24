@@ -317,7 +317,7 @@ W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze pols
 
 Od 1905 roku katolicy mieli parafię na miejscu. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [17](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [52](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [51](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -350,14 +350,6 @@ W 1905 roku 45 domów i 402 osoby. [27](https://archive.org/details/dlibra.bi
 ### Kiełpin (Woltersdorf)
 
 W 1570 roku Polnica należała do tutejszej parafii. [11](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
-
-### Pawłówko (Pagelkau)
-
-Wieś na zachód od Polnicy. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
-
-### Stołczno (Stolzenfelde)
-
-Ma [własną kronikę](https://adamzorib.github.io/stolczno/).
 
 **Kroniki okolicy** [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -561,10 +553,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 50. [Fot. Gdaniec, Wikimedia Commons, 26 VI 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Polnica,_kościół_parafialny_pw._Świętej_Trójcy_1427.jpg) · PL  
    Kościół parafialny pw. Świętej Trójcy w Polnicy. — Sprawdzono ze źródłem · XII 2026
 
-51. [Topographische Karte 1:25 000, arkusz 2269 Förstenau, wydanie 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
-   Zachodnia część mapy okolicy: Pawłówko i Stołczno. — Obejrzano skan · XII 2026
-
-52. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+51. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu

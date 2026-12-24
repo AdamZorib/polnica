@@ -151,5 +151,5 @@ window.addEventListener('afterprint',()=>{point(0);syncSpot()});
 const items=all('nav a'),sections=['kronika','kalendarium','indeks','mapa','czytelnia','deutsch','zrodla'].map(id=>document.getElementById(id));
 function active(){let j=sections.reduce((j,n,i)=>n.getBoundingClientRect().top<=120?i:j,-1);items.forEach((a,i)=>a.classList.toggle('active',i===j))}
 window.addEventListener('scroll',active,{passive:true});active();
-function hashChanged(){let h=location.hash;if(h.startsWith('#ref-'))filter('ALL',true);if(/^#place[0-7]$/.test(h))setPlace(Number(h.slice(6)))}
+function hashChanged(){let h=location.hash;if(h.startsWith('#ref-'))filter('ALL',true);if(/^#place[0-5]$/.test(h))setPlace(Number(h.slice(6)))}
 window.addEventListener('hashchange',hashChanged);hashChanged();
