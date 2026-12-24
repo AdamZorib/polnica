@@ -347,6 +347,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1925 | 1089 | 783 katolików, 306 ewangelików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) |
 | 1933 | 1178 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 1212 | Spis powszechny. Cała gmina. [60](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 1287 | Spis powszechny, najpewniej razem z okolicznymi osadami. [61](https://www.polskawliczbach.pl/wies_Polnica) |
+| 2021 | 1265 | Spis powszechny, najpewniej razem z okolicznymi osadami. [61](https://www.polskawliczbach.pl/wies_Polnica) |
 | 2025 | 849 | Stan na 31 grudnia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) |
 
 ### Imiona i nazwiska
@@ -385,7 +387,7 @@ W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze pols
 
 Od 1905 roku katolicy z Polnicy i Kiełpina mieli wspólną parafię. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [61](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -651,7 +653,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 60. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Pollnitz: 1925: 991, 1933: 1178, 1939: 1212. — Sprawdzono ze źródłem · XII 2026
 
-61. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+61. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Polnica) · PL  
+   Mieszkańcy w spisach powszechnych: 1287 w 2002 roku i 1265 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
