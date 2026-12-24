@@ -18,17 +18,17 @@ Rzeźnik Nimz też coś znalazł. Na jego polu były stare groby. Podarował muz
 
 ### Wierny Sławek
 
-21 października 1344 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) w Polnicy „wiernemu naszemu Sławkowi”. Sławek nie płacił czynszu. Miał za to stawić się na wezwanie zbrojnie i z koniem. Koń musiał być wart co najmniej cztery [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna). Co roku oddawał też funt wosku i pięć drobnych monet. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+21 października 1344 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) w Polnicy „wiernemu naszemu Sławkowi”. Sławek nie płacił czynszu. Miał za to stawić się na wezwanie zbrojnie i z koniem. Koń musiał być wart cztery [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna). Co roku oddawał też funt wosku i pięć drobnych monet. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Wiernemu naszemu Sławkowi”](assets/przywilej1344.webp)
 
-Najstarszy znany dokument o wsi, druk z 1921 roku. Słowo Slauikoni jest w piątym wierszu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Najstarszy znany dokument o wsi, druk z 1921 roku. Słowo Slauikoni jest w szóstym wierszu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Takich ludzi jak Sławek było tu więcej. W 1352 roku dwa łany dostali Piotr i Maciej, synowie sędziego Dobrowoja. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Historyk naliczył w Polnicy siedemnaście małych gospodarstw rycerskich na starym pomorskim prawie. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Takich ludzi jak Sławek było tu więcej. W 1352 roku dwa łany dostali Piotr i Maciej, synowie sędziego Dobrowoja. Ich ojcu komtur obiecał kiedyś osiem łanów koło Pakotulska. Synowie dostali dwa tutaj. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Historyk naliczył w Polnicy siedemnaście małych gospodarstw rycerskich na starym pomorskim prawie. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
 
 ### Pauel i Thompslow
 
-28 czerwca 1414 roku to się skończyło. Komtur dał 56 łanów dwóm braciom, sołtysowi Pauelowi i Thompslowowi. Mieli założyć zwykłą wieś, w której gospodarze płacą czynsz. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+28 czerwca 1414 roku to się skończyło. Komtur przeznaczył 56 łanów na zwykłą wieś, w której gospodarze płacą czynsz. Założyć ją mieli dwaj bracia, sołtys Pauel i Thompslow. Dla siebie dostali sześć łanów bez czynszu, za służbę z koniem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Pauelowi z Polnicy i Thompslowowi”](assets/przywilej1414.webp)
 
@@ -54,17 +54,17 @@ W 1570 roku wieś miała 54 łany, rzemieślnika, dwie karczmy i młyn. Osobn
 
 Kontrakt młynarza Semrowa. W czwartym wierszu słowa plane desolatum. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Nazwisko zostało we wsi na długo. W 1709 roku umowę podpisał Jakub Zemrau. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1942 roku telefon miał rolnik Albert Semrau. [44](https://archive.org/details/rtb-1-aach-berlichingen) Czy to ta sama rodzina, nie wiemy.
+Nazwisko zostało w okolicy na długo. W 1709 roku umowę o pustkowie nad jeziorem podpisał Jakub Zemrau. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1942 roku telefon miał rolnik Albert Semrau. [45](https://archive.org/details/rtb-1-aach-berlichingen) Czy to ta sama rodzina, nie wiemy.
 
 ### Dwóch z dziewiętnastu
 
-12 lipca 1664 roku przyjechali królewscy urzędnicy. Dawniej było tu dziewiętnastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Zostało dwóch. Sześciu innych nie miało żadnych zwierząt i orało pańskimi. Za jezioro, łąki i pastwisko „wieś nie płaci dla zniszczenia”. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+12 lipca 1664 roku przyjechali królewscy urzędnicy. Dawniej było tu dziewiętnastu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur). Zostało dwóch. Sześciu innych nie miało żadnych zwierząt. Cztery dni w tygodniu orali pańskim zaprzęgiem, dla siebie i dla pana. Za jezioro, łąki i pastwisko „wieś nie płaci dla zniszczenia”. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Gburow bywało 19”](assets/lustracja1664.webp)
 
 Opis wsi spisany przez królewskich urzędników, wydanie z 1938 roku. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Zostali jeszcze trzej ogrodnicy, dwaj sołtysi i kowal. Jeden z trzech młynów był „dopiero po wojnie pobudowany”. Bartnicy co roku oddawali miód. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Zostali jeszcze trzej ogrodnicy, dwaj sołtysi i kowal. Jeden z trzech młynów był „dopiero po wojnie pobudowany”. Każdy młynarz musiał tuczyć dwa wieprze. Bartnicy co roku oddawali miód. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 Część szlachecką dzierżawił Jakub Lipiński. Wezwano go z papierami. „Nie chciał przed nami” się stawić, zapisali urzędnicy. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -78,13 +78,13 @@ W 1709 roku jego pustkowie dostało nową umowę. Zapisano w niej ceny: jarz�
 
 Koniec umowy o pustkowie Wygrajów. Na dole podpis Orszuli „trzimaną piorą”. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Podpisała się też Orszula z Kleistów Wygrajowa, „trzymanym piórem”. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Najpewniej tylko trzymała pióro, a pisał za nią ktoś inny.
+Podpisała się też Orszula z Kleistów Wygrajowa, „trzymanym piórem”. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Najpewniej tylko trzymała pióro, a pisał za nią ktoś inny. Nad nią podpisał się Jakub Zemrau Wygraj. „Wygraj” było więc chyba przezwiskiem rodziny Zemrau. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Pustkowie wzięła rodzina Rotzoll. W 1748 roku miejsce nazywało się już „Rocol”. [18](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Na mapie z około 1800 roku stoi tam „Rotzollen”. [20](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Dziś to Rocoły. Nazwa wzięła się najpewniej od nowych gospodarzy.
 
 ### Pożar dworu
 
-W 1713 roku majątek szlachecki kupił Andrzej Büthner-Zawadzki. W tym samym roku zabudowania spłonęły. Odkupiła je i odbudowała Marianna z Czapskich Tuchołkowa. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski))
+W 1713 roku majątek szlachecki kupił Andrzej Buttner-Zawadzki. W tym samym roku zabudowania spłonęły. Odkupiła je Marianna z Czapskich Tuchołkowa. W 1717 roku dwór stał już odbudowany. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski))
 
 ### Gospodarze po nazwisku
 
@@ -104,11 +104,11 @@ Pustkowia koło Polnicy w tym samym spisie. Bracia Zawalichowie są pod numerem
 
 ### Kościół z 1780 roku
 
-Dzisiejszy kościół Świętej Trójcy zbudowano w 1780 roku. [39](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Wieża jest starsza, być może z XVI wieku. Miejscowa tradycja łączy dzwon z sołtysem Pawłem Słomą. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) Sołtys Słoma istniał naprawdę. W 1664 roku jego spadkobiercy mieli tu gospodarstwo. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dzisiejszy kościół Świętej Trójcy zbudowano w 1780 roku. [40](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Wieża jest starsza, być może z XVI wieku. Miejscowa tradycja łączy dzwon z sołtysem Pawłem Słomą. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) Sołtys Słoma istniał naprawdę. W 1664 roku jego spadkobiercy mieli tu gospodarstwo. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Na stropie kościoła namalowano króla Dawida z harfą. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html)
 
 ![Kościół Świętej Trójcy](assets/kosciol2025.webp)
 
-Fot. Gdaniec, Wikimedia Commons, CC BY-SA 4.0. [56](https://commons.wikimedia.org/wiki/File:Polnica,_kościół_parafialny_pw._Świętej_Trójcy_1427.jpg)
+Fot. Gdaniec, Wikimedia Commons, CC BY-SA 4.0. [57](https://commons.wikimedia.org/wiki/File:Polnica,_kościół_parafialny_pw._Świętej_Trójcy_1427.jpg)
 
 ### Karczma Babilon
 
@@ -134,55 +134,55 @@ Następnym się nie powiodło. W 1868 roku sąd wystawił majątek na przymuso
 
 ### Chłopi wychodzą na pola
 
-Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich pól. Najwięcej osiadło na kolonii Sockel. Do starych zagród we wsi wprowadzali się robotnicy i rzemieślnicy. [41](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1905 roku na Sockel mieszkały 402 osoby. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich pól. Najwięcej osiadło na kolonii Sockel. Do starych zagród we wsi wprowadzali się robotnicy i rzemieślnicy. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1905 roku na Sockel mieszkały 402 osoby. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Friedrich Plonski
 
 W lipcu 1866 roku na liście rannych z wojny z Austrią był żołnierz z Polnicy, Friedrich Plonski. Przy nazwisku stało tylko tyle: „rana i lazaret jeszcze nieznane”. [24](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) Co się z nim stało, nie wiemy.
 
-Dwa lata później wieś liczyła 793 mieszkańców. Większość stanowili katolicy. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
+W grudniu 1867 roku wieś liczyła 851 mieszkańców, a cztery lata później 900. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Większość stanowili katolicy. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
 
 ## 1871–1918 · Fałszywy nauczyciel i prawdziwy ksiądz
 
 ### Posada, której nie było
 
-Johannesa Müllera wyrzucono ze szkoły dla nauczycieli. W 1887 roku przyjął go leśniczy Stelter z Polnicy. Müller uczył jego dzieci. W 1889 roku ogłosił, że zdał egzamin i dostał posadę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). Poprosił o rękę osiemnastoletniej córki leśniczego. Ojciec najpierw odmówił, potem ustąpił. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+Johannesa Müllera wyrzucono ze szkoły dla nauczycieli. W 1887 roku przyjął go leśniczy Stelter z Polnicy. Müller uczył jego dzieci. W 1889 roku ogłosił, że zdał egzamin i dostał posadę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). Poprosił o rękę osiemnastoletniej córki leśniczego. Ojciec najpierw odmówił, potem ustąpił. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
-Ślub był 2 września. Młodzi pojechali do Strzeczony z meblami i pościelą. Następnego dnia dziewczyna napisała do ojca, że wraca. O nowym nauczycielu nikt tam nie słyszał. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+Ślub był 2 września. Kilka dni później młodzi pojechali do Strzeczony z meblami i pościelą. Następnego dnia ojciec dostał list: córka wraca. O nowym nauczycielu nikt tam nie słyszał. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
 ![Proces w Chojnicach](assets/oszust1890.webp)
 
-Artykuł w gazecie z Torunia, 14 marca 1890 roku. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+Artykuł w gazecie z Torunia, 14 marca 1890 roku. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
-Müller pokazał teściowi pismo o innej posadzie, a potem jeszcze jedno. Oba sam sfałszował. Leśniczy kazał mu napisać do urzędów i sam zaniósł listy na pocztę. Müller uciekł do Ameryki. Potem wrócił i zgłosił się do prokuratora. W marcu 1890 roku sprawę odesłano do wyższego sądu. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
+Müller pokazał teściowi pismo o innej posadzie, a potem jeszcze jedno. Oba sam sfałszował. Leśniczy kazał mu napisać do urzędów i sam zaniósł listy na pocztę. Müller uciekł do Ameryki. Potem wrócił i zgłosił się do prokuratora. W marcu 1890 roku sprawę odesłano do sądu przysięgłych. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
 
 ### Osiemnaście książeczek
 
-19 kwietnia 1890 roku poseł Czarliński mówił w pruskim sejmie o Polakach i języku w kościołach. Był na mszy w Polnicy. Nie padło tam „ani jedno polskie słowo”. A on ze swojej ławki naliczył osiemnaście polskich modlitewników. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
+19 kwietnia 1890 roku poseł Czarliński mówił w pruskim sejmie o Polakach i języku w kościołach. Był w kościele w Polnicy. Nie padło tam „ani jedno polskie słowo”. A on ze swojej ławki naliczył osiemnaście polskich modlitewników. [34](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
 ![„Osiemnaście polskich modlitewników”](assets/sejm1890.webp)
 
-Słowa posła Czarlińskiego w protokole pruskiego sejmu. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
+Słowa posła Czarlińskiego w protokole pruskiego sejmu. [34](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
-Urzędnicy liczyli inaczej. Według spisu z 1905 roku po polsku mówiło we wsi pięciu katolików. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Urzędnicy liczyli inaczej. Według spisu z 1905 roku po polsku mówiło we wsi pięciu katolików. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Ksiądz senator
 
-Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [35](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [41](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![Jak odłączono Polnicę](assets/parafia1905.webp)
 
-Opis dekretu w książce księdza Kościńskiego z 1909 roku. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Opis dekretu w książce księdza Kościńskiego z 1909 roku. [41](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senatorem Wolnego Miasta. Zmarł w 1934 roku. [35](https://de.wikipedia.org/wiki/Anton_Sawatzki)
+Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senatorem Wolnego Miasta. Zmarł w 1934 roku. [36](https://de.wikipedia.org/wiki/Anton_Sawatzki)
 
 ### Pociąg i drugi kościół
 
-1 września 1902 roku ruszyła kolej. Na początku woziła tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W 1912 roku ewangelicy zaczęli budować własny kościół. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+1 września 1902 roku ruszyła kolej. Na początku woziła tylko towary. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W 1912 roku ewangelicy zbudowali własny kościół. Poświęcono go 31 października. [39](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
-### Rzadka jemioła
+### Jemioła dla muzeum
 
-Nadleśniczy z Polnicy wysłał do muzeum w Gdańsku gałązkę. Była to jemioła o drobnych liściach, rzadka w tych stronach. Rosła w lesie w oddziale 87. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
+Nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [38](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
@@ -192,19 +192,19 @@ Po pierwszej wojnie światowej niedaleko stąd zaczynała się Polska. W poblis
 
 ### 200 dzieci
 
-W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W wykazie szkół nazwę wsi wydrukowano z błędem.
+W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W wykazie szkół nazwę wsi wydrukowano z błędem.
 
 ### Dworzec i dwa wiatraki
 
-Mapa z 1940 roku nosi nazwę wsi. Widać na niej dworzec, fabrykę, tartak i dwa wiatraki. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) W czasie wojny pracowało tu przymusowo 58 Polaków. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html)
+Mapa z 1940 roku nosi nazwę wsi. Widać na niej dworzec, fabrykę, tartak i dwa wiatraki. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) W czasie wojny pracowało tu przymusowo 58 Polaków. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html)
 
 ![Dworzec, tartak i dwa wiatraki](assets/mapa1940.webp)
 
-Tor kolejowy okrąża wieś i przecina wzgórze Eichberg. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Tor kolejowy okrąża wieś i przecina wzgórze Eichberg. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Kto miał telefon
 
-W 1942 roku około dwudziestu numerów. Miała go gospoda Pauliny Dubberke, rzeźnik Nimtz, młynarz Lüdtke i położna Hildegard Wollschläger. [44](https://archive.org/details/rtb-1-aach-berlichingen)
+W 1942 roku około dwudziestu numerów. Miała go gospoda Pauliny Dubberke, rzeźnik Nimtz, młynarz Lüdtke i położna Hildegard Wollschläger. [45](https://archive.org/details/rtb-1-aach-berlichingen)
 
 ### Ostatni Zawadzki
 
@@ -212,39 +212,47 @@ Majątek w Polniczce od 1927 roku miał Franz Zawadzki. Uczniowie miejscowej s
 
 ## Od 1945 · „Taki cichy zakątek”
 
+### Osiemdziesiąt dwie rodziny
+
+We wrześniu 1947 roku mieszkały w Polnicy 73 rodziny polskie i 9 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 ### Tartak na medal
 
-Po ciężkiej zimie 1965 roku tartak w Polnicy pochwalono jako jeden z najlepszych w okręgu. „Tartaki spisały się na medal”, napisała gazeta. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806) W tych latach ruszyła też wytwórnia betonowych słupów. W 1983 roku pracowało w niej 59 osób. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3822)
+Po ciężkiej zimie 1965 roku tartak w Polnicy pochwalono jako jeden z najlepszych w okręgu. „Tartaki spisały się na medal”, napisała gazeta. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806) W tych latach ruszyła też wytwórnia betonowych słupów. W 1983 roku pracowało w niej 59 osób. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3822)
 
 ### „Traktor to jednak nie koń”
 
-W maju 1969 roku traktorzysta z Kiełpina został po pracy na zabawie w Polnicy. Do domu ruszył o wpół do szóstej rano. „Traktor to jednak nie koń”, zauważyła gazeta. „Ursus” rozbił się o drzewo. Nikt nie zginął. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+W maju 1969 roku traktorzysta z Kiełpina został po pracy na zabawie w Polnicy. Do domu ruszył o wpół do szóstej rano, po alkoholu. „Traktor to jednak nie koń”, zauważyła gazeta, bo koń sam trafi do stajni. „Ursus” rozbił się o drzewo. Nikt nie zginął. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
 
 ### Nowa szkoła
 
-W niedzielę 30 sierpnia 1970 roku otwarto nową szkołę. Około czterystu dzieci uczyło się dotąd „w ciasnocie i złych warunkach”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Kierownikiem był Edmund Kłoskowski, który później opisał dzieje wsi. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Jednym z absolwentów szkoły w Polnicy był Roman Krzyżelewski. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) W 2003 roku został dowódcą Marynarki Wojennej. [55](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski)
+W niedzielę 30 sierpnia 1970 roku otwarto nową szkołę. Około czterystu dzieci uczyło się dotąd „w ciasnocie i złych warunkach”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Kierownikiem był Edmund Kłoskowski. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Jednym z absolwentów szkoły w Polnicy był Roman Krzyżelewski. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) W 2003 roku został dowódcą Marynarki Wojennej. [56](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski)
+
+### Lekarz bliżej
+
+Pod koniec 1970 roku w Polnicy miał ruszyć ośrodek zdrowia. Chodziło o to, żeby chorzy ze wsi mieli bliżej do lekarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70643)
 
 ### Mistrzowie przepisów
 
-W 1972 roku młodzież z Polnicy wygrała wojewódzki konkurs ze znajomości przepisów drogowych. Startowało 169 kół. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836) Rok wcześniej strażacy z Polnicy mieli dostać sztandar. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
+W 1972 roku młodzież z Polnicy wygrała wojewódzki konkurs ze znajomości przepisów drogowych. Startowało 169 kół. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836) Rok wcześniej strażacy z Polnicy mieli dostać sztandar. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
 
-### Kreda z jeziora
+### Kreda spod łąki
 
-Zimą 1972 roku gazeta pisała o nowej kopalni. Wydobywano kredę, która osiadła kiedyś na dnie jeziora. Po przerobieniu szła na pola jako wapno. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+W lutym 1972 roku gazeta pisała o nowej kopalni. Pod łąką, na głębokości 30–40 centymetrów, leżała kreda. Złoże liczono na 500 tysięcy ton. Po przerobieniu szła na pola jako wapno. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
 ### Leśniczówka
 
-Tego samego lata w opuszczonej leśniczówce koło wsi mieszkał z przyjaciółmi turysta z Krakowa. „Chyba nigdzie w Polsce nie znalazłoby się takiego cichego zakątka”, powiedział. Kilka razy zabłądzili w lesie. To też mu się podobało. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+Latem 1972 roku w opuszczonej leśniczówce Trzosnowo koło wsi mieszkał z przyjaciółmi turysta z Krakowa. „Chyba nigdzie w Polsce nie znalazłoby się takiego cichego zakątka”, powiedział. Kilka razy zabłądzili w lesie. To też mu się podobało. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
 
 ### Ksiądz, który kopał piłkę
 
-13 marca 1962 roku do Polnicy przyszedł ksiądz Szczepan Kopacz. Pochodził spod Wadowic i chodził do tego samego gimnazjum co Karol Wojtyła. Rok później przyjechał biskup. Był to pierwszy taki przyjazd po wojnie. Do bierzmowania stanęło 300 osób, dzieci i starsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+13 marca 1962 roku do Polnicy przyszedł ksiądz Szczepan Kopacz. Pochodził spod Wadowic i chodził do tego samego gimnazjum co Karol Wojtyła. Rok później przyjechał biskup Ignacy Jeż. Był to pierwszy taki przyjazd po wojnie. Do bierzmowania stanęło 300 osób, dzieci i starsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 ### Dziś
 
-Na koniec 2025 roku Polnica miała 849 mieszkańców. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) W 1910 roku było ich 1021. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Na koniec 2025 roku Polnica miała 849 mieszkańców. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) W 1910 roku było ich 1021. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ## Kalendarium
 
@@ -262,7 +270,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1653** — Ksiądz przyjeżdża z Przechlewa co trzecią niedzielę. [17](https://www.digitale-sammlungen.de/de/view/bsb11523038?page=584)
 
-**25 V 1657** — Król oddaje wieś Janowi Piotrowi Tuchołce. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**25 V 1657** — Król pozwala wdowie po staroście odstąpić wieś Janowi Piotrowi Tuchołce. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **12 VII 1664** — We wsi zostało dwóch pełnych gospodarzy. [15](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -272,7 +280,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1748** — Spis gospodarzy i pustkowi. [18](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
-**1780** — Kościół Świętej Trójcy. [39](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
+**1780** — Kościół Świętej Trójcy. [40](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
 **1789** — 28 dymów we wsi, 3 w majątku. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320)
 
@@ -284,39 +292,41 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 IX 1868** — Termin licytacji majątku Hoeferów. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918)
 
-**23 XII 1873** — Rodzi się Antoni Zawadzki. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27)
+**23 XII 1873** — Rodzi się Antoni Zawadzki. [35](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27)
 
-**2 IX 1889** — Ślub córki leśniczego z Johannesem Müllerem. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+**2 IX 1889** — Ślub córki leśniczego z Johannesem Müllerem. [33](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
-**19 IV 1890** — Poseł Czarliński mówi o Polnicy w sejmie. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
+**19 IV 1890** — Poseł Czarliński mówi o Polnicy w sejmie. [34](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
-**1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
+**1 IX 1902** — Pierwsze pociągi towarowe. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
-**26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+**26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [41](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1912** — Kamień węgielny kościoła ewangelickiego. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37)
+**1912** — Powstaje kościół ewangelicki. [39](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
-**1927** — Dwie szkoły i 200 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+**1927** — Dwie szkoły i 200 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
-**1942** — Około dwudziestu telefonów. [44](https://archive.org/details/rtb-1-aach-berlichingen)
+**1942** — Około dwudziestu telefonów. [45](https://archive.org/details/rtb-1-aach-berlichingen)
 
-**13 III 1962** — Przychodzi ksiądz Szczepan Kopacz. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+**14 IX 1947** — 73 rodziny polskie i 9 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**IV 1965** — Pochwała dla tartaku. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806)
+**13 III 1962** — Przychodzi ksiądz Szczepan Kopacz. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-**V 1969** — „Ursus” wraca z zabawy. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
+**IV 1965** — Pochwała dla tartaku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806)
 
-**30 VIII 1970** — Otwarcie nowej szkoły. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581)
+**V 1969** — „Ursus” wraca z zabawy. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
 
-**V 1971** — Zapowiedź sztandaru dla strażaków. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
+**30 VIII 1970** — Otwarcie nowej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581)
 
-**II 1972** — Nowa kopalnia kredy jeziornej. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+**V 1971** — Zapowiedź sztandaru dla strażaków. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
 
-**VI 1972** — Młodzież wygrywa konkurs o przepisach. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836)
+**II 1972** — Nowa kopalnia kredy łąkowej. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
-**IX 1972** — Turysta z Krakowa chwali ciszę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+**VI 1972** — Młodzież wygrywa konkurs o przepisach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836)
 
-**III 2002** — Czterdzieści lat księdza Kopacza we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+**IX 1972** — Turysta z Krakowa chwali ciszę. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+
+**III 2002** — Czterdzieści lat księdza Kopacza we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 ## Liczby, nazwy, osoby
 
@@ -327,11 +337,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 240 | W majątku 24 osoby, w młynie 3. [21](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=73) |
-| 1868 | 793 | 76 domów. W majątku 55 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
-| 1885 | 1022 | 670 katolików, 346 ewangelików, 6 Żydów. W majątku 69 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 935 | 642 katolików, 293 ewangelików. W majątku 64 osoby. [29](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 1011 | 696 katolików, 311 ewangelików, 4 Żydów. W majątku 51 osób. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
-| 1910 | 1021 | 1010 osób mówiło po niemiecku, 2 po polsku. W majątku 51 osób, w tym 17 mówiących po polsku. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1867 | 851 | Spis z 3 grudnia. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1868 | 793 | Liczba z książki wydanej w 1868 roku, najpewniej ze starszego spisu. 76 domów. W majątku 55 osób. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1871 | 900 | 93 domy. 490 osób urodziło się na miejscu. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 1022 | 670 katolików, 346 ewangelików, 6 Żydów. W majątku 69 osób. [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 935 | 642 katolików, 293 ewangelików. W majątku 64 osoby. [30](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 1011 | 696 katolików, 311 ewangelików, 4 Żydów. W majątku 51 osób. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 1021 | 1010 osób mówiło po niemiecku, 2 po polsku. W majątku 51 osób, w tym 17 mówiących po polsku. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 1089 | 783 katolików, 306 ewangelików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) |
 | 2025 | 849 | Stan na 31 grudnia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) |
 
@@ -367,11 +379,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze polskie zapisy to Polenica i Pollenica. Osobno liczono majątek *Adlig Pollnitz*, dzisiejszą Polniczkę. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+W niemieckich wykazach szukaj zestawu *Pollnitz, Kreis Schlochau*. Starsze polskie zapisy to Polenica i Pollenica. Osobno liczono majątek *Adlig Pollnitz*, dzisiejszą Polniczkę. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Od 1905 roku katolicy mieli parafię na miejscu. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
+Od 1905 roku katolicy z Polnicy i Kiełpina mieli wspólną parafię. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Wcześniej kościół należał do Przechlewa. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320) Ewangelicy jeszcze w 1910 roku należeli do Człuchowa, po niemiecku Schlochau. Urząd stanu cywilnego był w Polnicy. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Uwaga na inną Polnicę, koło Wejherowa.
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [57](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [60](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -383,11 +395,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Polnicą. Możesz przełą
 
 ### Polnica (Pollnitz)
 
-Wieś wzdłuż jednej długiej ulicy. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Wieś wzdłuż jednej długiej ulicy. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Polniczka (Adlig Pollnitz)
 
-Dawny osobny majątek szlachecki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Dawny osobny majątek szlachecki. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html) [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Jezioro Gostudzkie (Gostuden-See)
 
@@ -395,11 +407,11 @@ W 1664 roku woda z tego jeziora poruszała młyn. [15](https://polona.pl/prev
 
 ### Dworzec (Bahnhof)
 
-Pociągi towarowe ruszyły 1 września 1902 roku. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
+Pociągi towarowe ruszyły 1 września 1902 roku. [37](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
 ### Rozrzucone zagrody (Sockel)
 
-W 1905 roku 45 domów i 402 osoby. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+W 1905 roku 45 domów i 402 osoby. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
 ### Kiełpin (Woltersdorf)
 
@@ -413,45 +425,45 @@ Mapa z 1940 roku. Zaczynamy przy dworze w Polniczce, idziemy całą wsią i 
 
 ### Dwór w Polniczce (Adlig Pollnitz)
 
-Spłonął w 1713 roku i został odbudowany. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Spłonął w 1713 roku i został odbudowany. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Wiatrak (Windmühle)
 
-Jeden z dwóch wiatraków na mapie. Drugi stał na południe od wsi. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Jeden z dwóch wiatraków na mapie. Drugi stał na południe od wsi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Początek wsi (Dorfeingang)
 
-Tędy wchodziła droga z Polniczki. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Tędy wchodziła droga z Polniczki. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Kościół Świętej Trójcy (Katholische Kirche)
 
-Znak kościoła stoi między dwiema uliczkami. To najpewniej kościół z 1780 roku. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [39](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
+Znak kościoła stoi między dwiema uliczkami. To najpewniej kościół z 1780 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [40](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
 ### Drugi kościół (Evangelische Kirche)
 
-Najpewniej kościół ewangelicki z 1912 roku. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37)
+Najpewniej kościół ewangelicki z 1912 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [39](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37)
 
 ### Eichberg (Eichberg)
 
-Tu tor kolei przeciął ślady osady z czasów grodów. [10](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044) [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Tu tor kolei przeciął ślady osady z czasów grodów. [10](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044) [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Fabryka i dworzec (Fabrik, Bahnhof)
 
-Budynki przy torze, na południe od przejazdu. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
+Budynki przy torze, na południe od przejazdu. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg)
 
 ### Tartak (Sägewerk)
 
-W 1940 roku stał tu tartak. Tartak w Polnicy pochwalono w 1965 roku. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806)
+W 1940 roku stał tu tartak. Tartak w Polnicy pochwalono w 1965 roku. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806)
 
 ## Pollnitz im Kreis Schlochau
 
 Polnica, bis 1945 Pollnitz, wird am 21. Oktober 1344 erstmals erwähnt: Der Komtur Heinrich Ernst gab dem treuen „Slauiko“ zwei Hufen. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Am 28. Juni 1414 wurde das Dorf mit 56 Hufen an den Schulzen Pauel und seinen Bruder Thompslow neu vergeben. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Das Gut Adlig Pollnitz heißt heute Polniczka. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html)
 
-Die katholische Kirche stammt von 1780, der Turm ist älter. [39](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) Aus Pollnitz kam der Priester Anton Sawatzki (1873–1934), Senator der Freien Stadt Danzig. [35](https://de.wikipedia.org/wiki/Anton_Sawatzki) Die evangelische Kirche wurde 1912 gebaut. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+Die katholische Kirche stammt von 1780, der Turm ist älter. [40](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) Aus Pollnitz kam der Priester Anton Sawatzki (1873–1934), Senator der Freien Stadt Danzig. [36](https://de.wikipedia.org/wiki/Anton_Sawatzki) Die evangelische Kirche wurde 1912 gebaut. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
-Einwohner des Dorfes: 793 im Jahr 1868, 1022 im Jahr 1885, 1011 im Jahr 1905, 1021 im Jahr 1910, 1089 im Jahr 1925. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+Einwohner des Dorfes: 900 im Jahr 1871, 1022 im Jahr 1885, 1011 im Jahr 1905, 1021 im Jahr 1910, 1089 im Jahr 1925. [28](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [29](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
-Zur Familienforschung: Standesamt Pollnitz, katholisches Kirchspiel Pollnitz-Woltersdorf, evangelisches Kirchspiel Schlochau. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Zur Familienforschung: Standesamt Pollnitz, katholisches Kirchspiel Pollnitz-Woltersdorf, evangelisches Kirchspiel Schlochau. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ## Źródła i opracowania
 
@@ -479,7 +491,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 176–178 (obrazy 198–200): przywilej dla sołtysa Pauela i jego brata Thompslowa, 56 łanów, 28 VI 1414. Objaśnienie wydawcy o błędnym roku 1417. — Odczyt ze skanu · XII 2026
 
 8. [P. Panske, Handfesten der Komturei Schlochau, 1921, wstęp i objaśnienia](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. X–XI: wydrapane cztery linijki i wycięta karta 26 w księdze przywilejów. S. 9: domysł o nazwie od potoku. — Tekst rozpoznany maszynowo · XII 2026
+   S. XI: wydrapane cztery linijki i wycięta karta 26 w księdze przywilejów. S. 9: domysł o nazwie od potoku. — Tekst rozpoznany maszynowo · XII 2026
 
 9. [Ordenskomturei Schlochau, ok. 1938](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    S. 35 (obraz 36): 17 drobnych wolnych dóbr z prawem pomorskim, wszystkie w Pollnitz, znika w 1414 r. — Tekst rozpoznany maszynowo · XII 2026
@@ -538,94 +550,103 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 27. [Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) · DE  
    S. 142–143, nr 246 i 247: morgi, budynki, mieszkańcy, wyznania, podatki obu Polnic. — Odczyt ze skanu · XII 2026
 
-28. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+28. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486, nr 71 „Pollnitz, königlich”: 900 osób, 93 domy, 490 urodzonych na miejscu; w 1867 r. 851 osób. — Odczyt ze skanu · XII 2026
+
+29. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 63 (wieś) i s. 164–165, nr 126 (dobra): 1022 i 69 osób. — Odczyt ze skanu · XII 2026
 
-29. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+30. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–159, nr 63 (wieś) i nr 126 (dobra): 935 i 64 osoby. — Odczyt ze skanu · XII 2026
 
-30. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    S. 112–113, nr 65: 1011 osób i osady przy wsi. Dobra nr 129 i Hohenkamp nr 113 na dalszych stronach (n69–n70). — Odczyt ze skanu · XII 2026
 
-31. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+32. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
    S. 54–55, nr 65 (n63–n64): 1021 osób, parafie i urząd stanu cywilnego. Nr 129, Pollnitz, Adlig (n65–n66): 51 osób. — Odczyt ze skanu · XII 2026
 
-32. [„Thorner Ostdeutsche Zeitung” nr 62 z 14 III 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) · DE  
+33. [„Thorner Ostdeutsche Zeitung” nr 62 z 14 III 1890](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) · DE  
    Rozprawa przeciw Johannesowi Müllerowi w Chojnicach 11 III 1890: nauczyciel domowy u leśniczego Steltera w Pollnitz. — Odczyt ze skanu · XII 2026
 
-33. [Stenographische Berichte, pruska Izba Deputowanych, 44. posiedzenie, 19 IV 1890](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552) · DE  
+34. [Stenographische Berichte, pruska Izba Deputowanych, 44. posiedzenie, 19 IV 1890](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552) · DE  
    S. 1180: poseł v. Czarliński o nabożeństwie w kościele w Pollnitz. — Odczyt ze skanu · XII 2026
 
-34. [Sprawozdanie gimnazjum w Chojnicach, 1895](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) · DE  
+35. [Sprawozdanie gimnazjum w Chojnicach, 1895](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) · DE  
    Maturzysta Anton Sawatzki, ur. 23 XII 1873 w Pollnitz, katolik, syn nieżyjącego już właściciela dóbr w Pollnitz. — Odczyt ze skanu · XII 2026
 
-35. [Anton Sawatzki, Wikipedia niemiecka](https://de.wikipedia.org/wiki/Anton_Sawatzki) · DE  
+36. [Anton Sawatzki, Wikipedia niemiecka](https://de.wikipedia.org/wiki/Anton_Sawatzki) · DE  
    Życiorys księdza i polityka: 1901–1906 w Pollnitz, potem Gdańsk, senator 1920–1933, wikariusz generalny. Literatura: S. Samerski. — Opracowanie wtórne · odczyt XII 2026
 
-36. [„Thorner Ostdeutsche Zeitung”, 24 VIII 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) · DE  
+37. [„Thorner Ostdeutsche Zeitung”, 24 VIII 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) · DE  
    Od 1 IX 1902 odcinek Schlochau–Zechlau z przystankiem Pollnitz, na razie tylko dla ładunków wagonowych. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Sprawozdanie muzeum prowincjonalnego dla sejmu Prus Zachodnich, ok. 1901](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411) · DE  
-   S. 25: rzadka jemioła drobnolistna z rewiru Pollnitz II, oddział 87, przysłana przez nadleśniczego (nazwisko Henrici z tekstu maszynowego). — Odczyt ze skanu · XII 2026
+38. [Sprawozdanie muzeum prowincjonalnego dla sejmu Prus Zachodnich, ok. 1901](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411) · DE  
+   S. 25: jemioła drobnolistna z rewiru Pollnitz II, oddział 87, przysłana przez nadleśniczego Henriciego z Lindenbergu. — Odczyt ze skanu · XII 2026
 
-38. [„Zeitschrift für Instrumentenbau”, r. 32, 1911/1912](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) · DE  
+39. [„Zeitschrift für Instrumentenbau”, r. 32, 1911/1912](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) · DE  
    Wiadomość: w Pollnitz pod Schlochau położono kamień węgielny kościoła ewangelickiego. — Odczyt ze skanu · XII 2026
 
-39. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreussen, z. IV, Gdańsk 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
+40. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreussen, z. IV, Gdańsk 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
    S. 388 (obraz 160): „Pollnitz h. 1780”, kościół drewniany z 1780 r. — Tekst rozpoznany maszynowo · XII 2026
 
-40. [K. Kościński, Parafia przechlewska w powiecie człuchowskim, Roczniki TNT 16, 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
+41. [K. Kościński, Parafia przechlewska w powiecie człuchowskim, Roczniki TNT 16, 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
    S. 59–60 (obrazy 63–64): filia polenicka, 158 dzieci w szkole w 1867 r. S. 72 (obraz 78): dekret z 26 III 1905 o odłączeniu Kiełpina i Polenicy. — Odczyt ze skanu · XII 2026
 
-41. [Kreis Schlochau: gmina Prechlau i okolice, strona ziomkostwa (za M. Vollackiem, Der Kreis Schlochau, 1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) · DE  
+42. [Kreis Schlochau: gmina Prechlau i okolice, strona ziomkostwa (za M. Vollackiem, Der Kreis Schlochau, 1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) · DE  
    Pollnitz: wielkość gospodarstw, przenosiny chłopów na pola około 1840 r., osady, 1536 ha, 1211 mieszkańców, 316 gospodarstw domowych. — Opracowanie wtórne · odczyt XII 2026
 
-42. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) · DE  
+43. [Spis szkół ludowych w Prusach, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) · DE  
    S. 76, nr 305–306, wydrukowane jako „Pöllnitz”: szkoła katolicka 152 dzieci i ewangelicka 48. — Odczyt ze skanu · XII 2026
 
-43. [Topographische Karte 1:25 000, arkusz 2270 Pollnitz, wydanie 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
+44. [Topographische Karte 1:25 000, arkusz 2270 Pollnitz, wydanie 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) · MAPA  
    Arkusz nosi nazwę wsi. Folwark Adl. Pollnitz, dworzec, tartak, fabryka, dwa wiatraki i Eichberg przecięty torem. — Odczyt ze skanu · XII 2026
 
-44. [Reichs-Telefonbuch 1942, t. IV (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
+45. [Reichs-Telefonbuch 1942, t. IV (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen) · DE  
    Tom czwarty jest w tym samym zbiorze (plik RTB_4_Karbow-Quittainen). Centrala „Pollnitz (Pommern)”: ok. 20 abonentów. — Tekst rozpoznany maszynowo · XII 2026
 
-45. [Głos Koszaliński nr 81 z IV 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806) · PL  
+46. [Głos Koszaliński nr 81 z IV 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806) · PL  
    „Tartaki spisały się na medal”: Polnica wśród najlepszych po trudnej zimie. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Głos Słupski nr 129, V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866) · PL  
+47. [Głos Słupski nr 129, V 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866) · PL  
    „Niebezpieczni traktorzyści”: powrót z zabawy w Polnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-47. [Głos Koszaliński nr 243 z 1 IX 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) · PL  
+48. [Głos Koszaliński nr 243 z 1 IX 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) · PL  
    „Nowa szkoła w Polnicy”: ok. 400 dzieci uczyło się dotąd „w ciasnocie i złych warunkach”. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Głos Słupski nr 48, II 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499) · PL  
-   Nowa kopalnia kredy jeziornej w Polnicy, złoże ok. 500 tys. ton. — Tekst rozpoznany maszynowo · XII 2026
+49. [Głos Słupski nr 40, 9 II 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499) · PL  
+   Nowa kopalnia kredy łąkowej w Polnicy, złoże ok. 500 tys. ton. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Głos Koszaliński/Słupski nr 177, VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836) · PL  
+50. [Głos Koszaliński/Słupski nr 177, VI 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836) · PL  
    Koło ZMW z Polnicy wygrywa konkurs „Wieś z kodeksem drogowym na ty”. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Głos Słupski nr 248, IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) · PL  
+51. [Głos Słupski nr 248, IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) · PL  
    Wczasowicz z Krakowa o opuszczonej leśniczówce koło Polnicy. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Głos Słupski nr 136, V 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042) · PL  
+52. [Głos Słupski nr 136, V 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042) · PL  
    OSP w Polnicy wśród jednostek, które miały dostać sztandar. — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Głos Pomorza nr 224, 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3822) · PL  
+53. [Głos Pomorza nr 224, 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3822) · PL  
    Wytwórnia prefabrykatów żelbetowych: 59 pracowników, wielu od 1963 r. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
+54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 15 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) · PL  
    „To już 40 lat w Polnicy”: ks. Szczepan Kopacz, dzieje parafii według nauczyciela historii J. Domki. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) · PL  
+55. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) · PL  
    „Miłośnicy Mazurka Dąbrowskiego”: szkoła im. J. Wybickiego, 208 dzieci, znani absolwenci. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Roman Krzyżelewski, Wikipedia](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski) · PL  
+56. [Roman Krzyżelewski, Wikipedia](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski) · PL  
    Admirał floty, dowódca Marynarki Wojennej 2003–2007, ur. 1949 w Rzeczenicy. — Opracowanie wtórne · odczyt XII 2026
 
-56. [Fot. Gdaniec, Wikimedia Commons, 26 VI 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Polnica,_kościół_parafialny_pw._Świętej_Trójcy_1427.jpg) · PL  
+57. [Fot. Gdaniec, Wikimedia Commons, 26 VI 2025, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Polnica,_kościół_parafialny_pw._Świętej_Trójcy_1427.jpg) · PL  
    Kościół parafialny pw. Świętej Trójcy w Polnicy. — Sprawdzono ze źródłem · XII 2026
 
-57. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+58. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Polnica: 73 rodziny polskie i 9 ukraińskich. — Odczyt ze skanu · XII 2026
+
+59. [Głos Słupski, nr 333 z 30 XI 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70643) · PL  
+   Plan otwarcia ośrodka zdrowia w Polnicy jeszcze w tym roku. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
