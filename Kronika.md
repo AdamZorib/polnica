@@ -44,7 +44,7 @@ W księdze przywilejów pisarz wydrapał cztery linijki, a następną kartę w
 
 ### Dwie karczmy
 
-W 1570 roku wieś miała 54 łany, rzemieślnika, dwie karczmy i młyn. Osobną część trzymał szlachcic Jerzy Bogusz. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) Drewniany kościół zbudował tu starosta Latalski. W 1653 roku ksiądz przyjeżdżał z Przechlewa co trzecią niedzielę. [17](https://www.digitale-sammlungen.de/de/view/bsb11523038?page=584)
+W 1570 roku wieś miała 54 łany, rzemieślnika, dwie karczmy i młyn. Osobną część trzymał szlachcic Jerzy Bogusz. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) Drewniany kościół zbudował tu starosta Latalski. W 1653 roku ksiądz przyjeżdżał z [Przechlewa](https://adamzorib.github.io/przechlewo/) co trzecią niedzielę. [17](https://www.digitale-sammlungen.de/de/view/bsb11523038?page=584)
 
 ### Semrow bierze ruinę
 
@@ -417,7 +417,7 @@ W 1905 roku 45 domów i 402 osoby. [30](https://archive.org/details/dlibra.bi
 
 W 1570 roku Polnica należała do tutejszej parafii. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-**Kroniki okolicy** [Stołczno](https://adamzorib.github.io/stolczno/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Polnicy z mapy
 
