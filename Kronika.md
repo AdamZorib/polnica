@@ -212,7 +212,7 @@ W 1942 roku około dwudziestu numerów. Miała go gospoda Pauliny Dubberke, rz
 
 ### Ostatni Zawadzki
 
-Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku zabili go radzieccy żołnierze. Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku zabili go radzieccy żołnierze. Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z [Konarzyn](https://adamzorib.github.io/konarzyny/) usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej wskazała je córka dawnej gospodyni Zawadzkich. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
@@ -427,7 +427,7 @@ W 1905 roku 45 domów i 402 osoby. [30](https://archive.org/details/dlibra.bi
 
 W 1570 roku Polnica należała do tutejszej parafii. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Brzeźno](https://adamzorib.github.io/brzezno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Polnicy z mapy
 
