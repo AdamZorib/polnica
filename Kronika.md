@@ -128,7 +128,7 @@ Ogłoszenie w berlińskiej gazecie. [22](https://www.digitale-sammlungen.de/de/
 
 ### Pan młody w gazecie
 
-Osiem lat później majątek miał Eduard Burghalter. We wrześniu 1857 roku ożenił się i razem z żoną Henriette dał o tym ogłoszenie w gazecie w Magdeburgu. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
+W 1857 roku majątek miał Eduard Burghalter. We wrześniu ożenił się i razem z żoną Henriette dał o tym ogłoszenie w gazecie w Magdeburgu. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
 
 Następnym się nie powiodło. W 1868 roku sąd wystawił majątek na przymusową licytację. Należał wtedy do Roberta i Eugenie Hoeferów. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918) Rok później licytację powtórzono. [26](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=533)
 
@@ -186,7 +186,7 @@ Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senat
 
 ### Jemioła dla muzeum
 
-Nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
+Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
@@ -208,7 +208,7 @@ Tor kolejowy okrąża wieś i przecina wzgórze Eichberg. [43](http://maps.mapy
 
 ### Kto miał telefon
 
-W 1942 roku około dwudziestu numerów. Miała go gospoda Pauliny Dubberke, rzeźnik Nimtz, młynarz Lüdtke i położna Hildegard Wollschläger. [44](https://archive.org/details/rtb-1-aach-berlichingen)
+W 1942 roku było we wsi około dwudziestu numerów telefonu. Telefon miała gospoda Pauliny Dubberke, rzeźnik Nimtz, młynarz Lüdtke i położna Hildegard Wollschläger. [44](https://archive.org/details/rtb-1-aach-berlichingen)
 
 ### Ostatni Zawadzki
 
