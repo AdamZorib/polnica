@@ -242,6 +242,10 @@ W grudniu 1897 roku dwór w Polnicy ogłosił w gazecie, że wysyła jabłka
 
 Sam dwór często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
 
+### Pod poduszką
+
+W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Polnicy. Wszedł przez okno i opróżnił kasę w sklepie. Potem poszedł do sypialni starych rodziców gospodzkiego. Wyciągnął im spod poduszki oszczędności, przeszukał ubrania matki i wyszedł drzwiami. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1) Czy go złapano, nie wiemy.
+
 ### Pociąg i drugi kościół
 
 W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W 1912 roku ewangelicy zbudowali własny kościół. Poświęcono go 31 października. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
@@ -397,6 +401,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1895** — Lawrenz drugi w konkursie gospodarstw. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **29 IX 1897** — Gazeta odwołuje opowieść o napadzie na szosie. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
+
+**X 1898** — Włamanie do gospody Zandera. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1)
 
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
@@ -849,6 +855,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 244, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1) · DE  
+   Wiadomość z Człuchowa z 16 października: włamanie do gospody w Polnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
