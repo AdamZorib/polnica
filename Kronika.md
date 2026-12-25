@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Karta, której nie ma
 
-Polnica leży w gminie Człuchów, wśród lasów i jezior. Do 1945 roku nazywała się Pollnitz. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Kilometr dalej jest Polniczka. Kiedyś był to osobny majątek, Adlig Pollnitz, czyli Polnica Szlachecka. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html)
+Polnica leży w gminie [Człuchów](https://adamzorib.github.io/czluchow/), wśród lasów i jezior. Do 1945 roku nazywała się Pollnitz. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Kilometr dalej jest Polniczka. Kiedyś był to osobny majątek, Adlig Pollnitz, czyli Polnica Szlachecka. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html)
 
 ### Skorupy pod torem
 
@@ -427,7 +427,7 @@ W 1905 roku 45 domów i 402 osoby. [30](https://archive.org/details/dlibra.bi
 
 W 1570 roku Polnica należała do tutejszej parafii. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Polnicy z mapy
 
