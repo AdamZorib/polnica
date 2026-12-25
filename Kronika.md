@@ -120,6 +120,12 @@ W 1789 roku królewska wieś miała 28 [dymów](https://adamzorib.github.io/cz
 
 Na północ od wsi stoi karczma Babilon, po niemiecku Krug Babilon. [20](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Pollnitz”, czyli szkoła wiejska w Polnicy. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Osobno zamówił ją podleśniczy Flemming z Polnicy. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Miał więc w lesie własny egzemplarz.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Sprawy rodzinne
 
 W czerwcu 1849 roku pan Schwenke wystawił majątek na sprzedaż. Powód: „zaszłe sprawy rodzinne”. Oddawał las, łąki, młyn wodny, karczmę, cegielnię i piec do smoły. Do tego całe tegoroczne żniwa. Na początek wystarczyło 5–6 tysięcy [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
@@ -349,6 +355,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1780** — Kościół Świętej Trójcy. [39](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
 **1789** — 28 dymów we wsi, 3 w majątku. [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=320)
+
+**1823** — Szkoła w Polnicy zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **VI 1849** — Schwenke sprzedaje majątek. [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
 
@@ -805,6 +813,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [Der Gesellige (Grudziądz), nr 190, 15 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) · DE  
    „Prechlau, 12. August”: komisja z Berlina i Gdańska ogląda miejsca przepraw przez Brdę; trasa Polnica–Płaszczyca–Dąbrowa odpada, trasa przez Przechlewo zostaje zaproponowana komisji. — Odczyt ze skanu · XII 2026
+
+86. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Pollnitz”. — Odczyt ze skanu · XII 2026
+
+87. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Unterförster Flemming zu Pollnitz”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
