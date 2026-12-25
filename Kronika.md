@@ -16,6 +16,8 @@ Notatka ze sprawozdania muzeum w Gdańsku. [10](https://polona.pl/preview/4f9a3
 
 Rzeźnik Nimz też coś znalazł. Na jego polu były stare groby. Podarował muzeum dwie popielnice, czyli naczynia na prochy zmarłych. Pracownik muzeum przyjechał i znalazł trzecią. [11](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4)
 
+Lettau i Nimz trafili tylko na początek. Dziś w Polnicy jest zapisanych ponad siedemdziesiąt stanowisk archeologicznych. Prawie wszystkie to ślady osad. Są wśród nich osady z epoki brązu, z czasów rzymskich i z wczesnego średniowiecza. [65](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Wierny Sławek
 
 21 października 1344 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) w Polnicy „wiernemu naszemu Sławkowi”. Sławek nie płacił czynszu. Miał za to stawić się na wezwanie zbrojnie i z koniem. Koń musiał być wart cztery [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna). Co roku oddawał też funt wosku i pięć drobnych monet. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -254,11 +256,15 @@ Latem 1972 roku w opuszczonej leśniczówce Trzosnowo koło wsi mieszkał z p
 
 13 marca 1962 roku do Polnicy przyszedł ksiądz Szczepan Kopacz. Pochodził spod Wadowic i chodził do tego samego gimnazjum co Karol Wojtyła. Rok później przyjechał biskup Ignacy Jeż. Był to pierwszy taki przyjazd po wojnie. Do bierzmowania stanęło 300 osób, dzieci i starsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
-Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Na tutejszym cmentarzu leży tylko jeden z jego poprzedników, Józef Landmann. Był tu od 1914 do 1941 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 ### Dziś
 
 Na koniec 2025 roku Polnica miała 849 mieszkańców. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) W 1910 roku było ich 1021. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+W 2017 roku do rejestru zabytków wpisano także drugi kościół, świętego Józefa, razem z alejami i szpalerami drzew. W wykazie gminy jest też dawna szkoła, potem przedszkole, i dom z połowy XIX wieku. [65](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
+W lesie, na terenie leśnictwa Kątki, rosną niedaleko siebie dwa stare dęby. Jeden ma około trzystu lat, drugi około dwustu pięćdziesięciu. Oba są pomnikami przyrody. [67](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf)
 
 ## Kalendarium
 
@@ -355,7 +361,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1939 | 1212 | Spis powszechny. Cała gmina. [61](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 1287 | Spis powszechny, najpewniej razem z okolicznymi osadami. [62](https://www.polskawliczbach.pl/wies_Polnica) |
 | 2021 | 1265 | Spis powszechny, najpewniej razem z okolicznymi osadami. [62](https://www.polskawliczbach.pl/wies_Polnica) |
-| 2025 | 849 | Stan na 31 grudnia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) |
+| 2025 | 849 | Zameldowani na stałe, dane gminy. [66](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -427,7 +433,7 @@ W 1905 roku 45 domów i 402 osoby. [30](https://archive.org/details/dlibra.bi
 
 W 1570 roku Polnica należała do tutejszej parafii. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
 
-**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Konarzyny](https://adamzorib.github.io/konarzyny/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Polnicy z mapy
 
@@ -670,6 +676,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+65. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+66. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+67. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
+   Tabela 36 na s. 82: pomniki przyrody, ich obwód, wysokość i wiek. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
