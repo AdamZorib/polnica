@@ -132,8 +132,6 @@ Ogłoszenie w berlińskiej gazecie. [22](https://www.digitale-sammlungen.de/de/
 
 W 1857 roku majątek miał Eduard Burghalter. We wrześniu ożenił się i razem z żoną Henriette dał o tym ogłoszenie w gazecie w Magdeburgu. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
 
-Następnym się nie powiodło. W 1868 roku sąd wystawił majątek na przymusową licytację. Należał wtedy do Roberta i Eugenie Hoeferów. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918) Rok później licytację powtórzono. [26](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=533)
-
 ### Chłopi wychodzą na pola
 
 Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich pól. Najwięcej osiadło na kolonii Sockel. Do starych zagród we wsi wprowadzali się robotnicy i rzemieślnicy. [41](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1905 roku na Sockel mieszkały 402 osoby. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
@@ -143,6 +141,16 @@ Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich p
 W lipcu 1866 roku na liście rannych z wojny z Austrią był żołnierz z Polnicy, Friedrich Plonski. Przy nazwisku stało tylko tyle: „rana i lazaret jeszcze nieznane”. [24](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) Co się z nim stało, nie wiemy.
 
 W grudniu 1867 roku wieś liczyła 851 mieszkańców, a cztery lata później 900. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Większość stanowili katolicy. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
+
+### Chłopiec z licytowanego dworu
+
+Johannes Hoefer urodził się w polnickim majątku 9 września 1864 roku. Jego rodzicami byli Robert i Eugenia. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50) W lutym 1868 roku urzędowa gazeta ogłosiła przymusową sprzedaż ich dóbr. Sąd wycenił je na 27 143 talary. Licytację wyznaczono na 10 września, na jedenastą. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918) Dzień wcześniej Johannes kończył cztery lata. Na wiosnę 1869 roku wyznaczono jeszcze jeden termin. [26](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=533) Kto wtedy kupił dwór, nie wiemy.
+
+Johannes chodził potem do szkoły w Berlinie i tam studiował języki. W 1890 roku wydał doktorat o gramatyce starofrancuskiej. Na końcu, po łacinie, opisał swoje życie. Zaczął od Polnicy. O licytacji nie wspomniał. Książkę zadedykował „moim kochanym rodzicom”. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50)
+
+![Życiorys po łacinie](assets/hoefer1890.webp)
+
+Johannes Hoefer pisze, że urodził się w majątku w Polnicy. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50)
 
 ## 1871–1918 · Fałszywy nauczyciel i prawdziwy ksiądz
 
@@ -156,11 +164,21 @@ Johannesa Müllera wyrzucono ze szkoły dla nauczycieli. W 1887 roku przyjął
 
 Artykuł w gazecie z Torunia, 14 marca 1890 roku. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
-Müller pokazał teściowi pismo o innej posadzie, a potem jeszcze jedno. Oba sam sfałszował. Leśniczy kazał mu napisać do urzędów i sam zaniósł listy na pocztę. Müller uciekł do Ameryki. Potem wrócił i zgłosił się do prokuratora. W marcu 1890 roku sprawę odesłano do sądu przysięgłych. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up) Wyroku nie znaleźliśmy.
+Müller pokazał teściowi pismo o innej posadzie, a potem jeszcze jedno. Oba sam sfałszował. Leśniczy kazał mu napisać do urzędów i sam zaniósł listy na pocztę. Müller uciekł do Ameryki. Potem wrócił i zgłosił się do prokuratora. W marcu 1890 roku sprawę odesłano do sądu przysięgłych. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+10 czerwca 1890 roku sąd w Chojnicach skazał go za oszustwo i fałszowanie dokumentów. Dostał cztery lata ciężkiego więzienia. Na cztery lata stracił też prawa honorowe. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
+
+![Cztery lata więzienia](assets/wyrok1890.webp)
+
+Wyrok na fałszywego nauczyciela w gazecie z Torunia. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
 
 ### Prawdziwi nauczyciele
 
 W samej wsi uczyli tymczasem prawdziwi nauczyciele. W 1887 roku w szkole ewangelickiej Theodor Krämer miał 93 uczniów. W katolickiej 208 dzieci uczyli Peter Vogel i Eduard Rahmel. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
+
+### Co dwudziesty
+
+Karl Kaerger zbadał, ile osób z każdej wsi wyjeżdża co roku na roboty do Saksonii. W 1890 roku wydał o tym książkę. Przy Polnicy zapisał 53 osoby. Wieś miała 1022 mieszkańców, więc wyjeżdżał mniej więcej co dwudziesty. [78](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Osiemnaście książeczek
 
@@ -170,11 +188,27 @@ W samej wsi uczyli tymczasem prawdziwi nauczyciele. W 1887 roku w szkole ewa
 
 Słowa posła Czarlińskiego w protokole pruskiego sejmu. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
-Urzędnicy liczyli inaczej. Według spisu z 1905 roku po polsku mówiło we wsi pięciu katolików. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+Urzędnicy liczyli inaczej. Według spisu z 1905 roku po polsku mówiło we wsi pięciu katolików. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) W 1910 roku 65 na stu mieszkańców to byli katolicy mówiący po niemiecku. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+### Ostatni dzień profesora
+
+Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i stawów powiatu. Ostatnie leżały w lesie przy leśniczówkach Polnicy. 16 września znalazł tam lobelię, roślinę bardzo czystej wody. W jednym jeziorku rosła gęsto pod wodą. Przy drugim wyszła na suchy piasek. „Barwi brzeg na czerwono”, zanotował. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104)
+
+Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [84](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
+
+### Napad, którego nie było
+
+We wrześniu 1897 roku na szosie koło karczmy Babilon zginął [pocztylion Fritz](https://adamzorib.github.io/niezywiec/#poczta). Gazeta z Grudziądza dodała do tego jeszcze jedną historię. Tuż przed pocztą jechał tamtędy gospodarz z Polnicy. Z lasu wyskoczyło na niego dwóch ludzi. Popędził konie i uciekł. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1/mode/1up)
+
+Jedenaście dni później ta sama gazeta wszystko odwołała. Nikt na nikogo nie napadł. Gospodarza i woźnicę zagadnęli „po przyjacielsku” znajomi robotnicy. Potem wóz pojechał dalej. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
+
+![Sprostowanie](assets/napad1897.webp)
+
+Gazeta z Grudziądza odwołuje opowieść o napadzie, 29 września 1897 roku. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
 ### Ksiądz senator
 
-Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i [Kiełpin](https://adamzorib.github.io/kielpin/) odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [69](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i [Kiełpin](https://adamzorib.github.io/kielpin/) odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![Jak odłączono Polnicę](assets/parafia1905.webp)
 
@@ -182,9 +216,15 @@ Opis dekretu w książce Konstantego Kościńskiego z 1909 roku. [40](https:/
 
 Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senatorem Wolnego Miasta. Zmarł w 1934 roku. [35](https://de.wikipedia.org/wiki/Anton_Sawatzki) Rok wcześniej, gdy do władzy w Gdańsku doszli naziści, złożył mandat. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
+### Jabłka pocztą
+
+W grudniu 1897 roku dwór w Polnicy ogłosił w gazecie, że wysyła jabłka. Paczka kosztowała trzy marki razem z opakowaniem i opłatą pocztową. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n9/mode/1up)
+
+Sam dwór często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
+
 ### Pociąg i drugi kościół
 
-1 września 1902 roku ruszyła kolej. Na początku woziła tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W 1912 roku ewangelicy zbudowali własny kościół. Poświęcono go 31 października. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W 1912 roku ewangelicy zbudowali własny kościół. Poświęcono go 31 października. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
@@ -199,6 +239,14 @@ Po pierwszej wojnie światowej niedaleko stąd zaczynała się Polska. W poblis
 ### 200 dzieci
 
 W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W wykazie szkół nazwę wsi wydrukowano z błędem.
+
+### Tysiące kwiatów na wodzie
+
+Na południe od wsi leży małe jezioro. Niemcy nazywali je Kleiner Lodzinsee. Kalendarz na 1938 rok pisał, że mało które jezioro na północy tej prowincji ma tyle rzadkich roślin. Rosły tam mchy, które zwykle żyją daleko na północy. Były też trzy gatunki rosiczki, rośliny łapiącej owady. „W lipcu tysiące łodyg lobelii wznoszą się nad wodę, a ich bladoniebieskie kwiaty świecą z daleka”. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n101/mode/1up) Jak nazywa się to jezioro dzisiaj, nie wiemy.
+
+![Jezioro z lobelią](assets/lodzin1938.webp)
+
+Opis jeziorka koło Polnicy w kalendarzu na 1938 rok. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n101/mode/1up)
 
 ### Dworzec i dwa wiatraki
 
@@ -260,6 +308,10 @@ Latem 1972 roku w opuszczonej leśniczówce Trzosnowo koło wsi mieszkał z p
 
 Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Na tutejszym cmentarzu leży tylko jeden z jego poprzedników, Józef Landmann. Był tu od 1914 do 1941 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
+### Brakowało tylko kobiet
+
+W październiku 2008 roku w Polnicy powstał klub bokserski. 24 stycznia 2009 roku zaprosił do hali na pierwszą galę. Zapowiedziano 25 walk. Założyciele mówili gazecie, że w klubie brakuje na razie tylko kobiet. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) Pod koniec roku był to jedyny klub bokserski w powiecie. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W grudniu 2010 roku w tej samej hali walczyła już dziewczyna z polnickiego klubu. Wygrała przed czasem. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
+
 ### Dziś
 
 Na koniec 2025 roku Polnica miała 849 mieszkańców. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) W 1910 roku było ich 1021. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
@@ -302,15 +354,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1857** — Ślub właściciela majątku w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
 
+**9 IX 1864** — W majątku rodzi się Johannes Hoefer, późniejszy doktor. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50)
+
 **VII 1866** — Friedrich Plonski na liście rannych. [24](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156)
 
 **10 IX 1868** — Termin licytacji majątku Hoeferów. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918)
 
 **23 XII 1873** — Rodzi się Antoni Zawadzki. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27)
 
+**VI 1876** — Dwór sprzedany za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up)
+
 **2 IX 1889** — Ślub córki leśniczego z Johannesem Müllerem. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
 **19 IV 1890** — Poseł Czarliński mówi o Polnicy w sejmie. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
+
+**10 VI 1890** — Johannes Müller skazany na cztery lata więzienia. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
+
+**29 IX 1897** — Gazeta odwołuje opowieść o napadzie na szosie. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
@@ -341,6 +401,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1972** — Turysta z Krakowa chwali ciszę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
 
 **III 2002** — Czterdzieści lat księdza Kopacza we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+**X 2008** — Powstaje klub bokserski. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
 ## Liczby, nazwy, osoby
 
@@ -386,6 +448,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Schwenke** — sprzedawał majątek w 1849 roku
 
 **Friedrich Plonski** — żołnierz ranny w 1866 roku
+
+**Johannes Hoefer** — syn właścicieli majątku, doktor, ur. 1864
 
 **Stelter** — leśniczy, teść fałszywego nauczyciela
 
@@ -690,6 +754,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 68. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Müller, Polom, Sawallisch i Schmidt (n4), Sülz i Wetzel (n5), wszyscy z Pollnitz. — Odczyt ze skanu · XII 2026
+
+69. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1895](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) · DE  
+   S. 27: maturzyści, 1 września 1894 i 20 marca 1895. — Odczyt ze skanu · XII 2026
+
+70. [Thorner Zeitung, nr 136, 14 VI 1890, „Konitz, 10. Juni”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up) · DE  
+   Sąd przysięgłych w Chojnicach: domowy nauczyciel Johannes Müller skazany na cztery lata ciężkiego więzienia i cztery lata utraty praw honorowych za oszustwo u leśniczego Steltera w Pollnitz. — Odczyt ze skanu · XII 2026
+
+71. [J. Hoefer, Über den Gebrauch der Apposition im Altfranzösischen, Halle 1890](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50) · DE  
+   Vita na końcu pracy doktorskiej: urodzony 9 IX 1864 w majątku Pollnitz, syn Roberta i Eugenii z domu Kettner; od 1879 roku szkoła w Berlinie. S. 3: dedykacja dla rodziców. — Odczyt ze skanu · XII 2026
+
+72. [Der Gesellige (Grudziądz), nr 219, 18 IX 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1/mode/1up) · DE  
+   Po zabójstwie pocztyliona: dwaj ludzie mieli wyskoczyć z lasu na wóz gospodarza z Pollnitz między Zechlau a karczmą Babylon. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [Der Gesellige (Grudziądz), nr 228, 29 IX 1897, „Konitz, 26. September”](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up) · DE  
+   Sprostowanie: gospodarza z Pollnitz i woźnicę zagadnęli po przyjacielsku znajomi robotnicy; okolica jest bezpieczna. — Odczyt ze skanu · XII 2026
+
+74. [Danziger Zeitung, nr 9804, 27 VI 1876](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) · DE  
+   Von Lniski sprzedał Adl. Pollnitz za 86 500 marek gospodarzowi Bahrowi z Landsberga nad Wartą. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Die Presse (Toruń), nr 21, 1912, „Schlochau, 23. Januar”](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up) · DE  
+   Adlig Pollnitz sprzedane von Richterowi za 220 000 marek; Peter Lemanczyk kupił je pięć i pół roku wcześniej za 105 000. — Odczyt ze skanu · XII 2026
+
+76. [Der Gesellige (Grudziądz), nr 289, 10 XII 1897, ogłoszenie nr 755](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n9/mode/1up) · DE  
+   Dwór Pollnitz wysyła pocztą jabłka deserowe, paczka za 3 marki z przesyłką i opakowaniem. — Odczyt ze skanu · XII 2026
+
+77. [R. Frase, Grenzmärkische Naturschutzgebiete, w: Heimatkalender 1938 für die Grenzmark Posen-Westpreußen](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n101/mode/1up) · DE  
+   S. 100: małe jezioro Lodzinsee na południe od Pollnitz, rzadkie mchy, lobelia, rosiczki. — Odczyt ze skanu · XII 2026
+
+78. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Pollnitz, 1022 mieszkańców, 53 wyjeżdżających na roboty, 5,1 procent. — Odczyt ze skanu · XII 2026
+
+79. [Dziennik Człuchowski (Dziennik Bałtycki), 23 I 2009, „Pierwsza gala boksu w Polnicy”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) · PL  
+   Klub założony w październiku 2008; 24 stycznia 25 walk po trzy rundy; „na razie brak w nim tylko kobiet”. — Tekst rozpoznany maszynowo · XII 2026
+
+80. [Dziennik Człuchowski, 4 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) · PL  
+   Klub z Polnicy to jedyny klub pięściarski w powiecie; złoty medal na zawodach w Chojnicach. — Tekst rozpoznany maszynowo · XII 2026
+
+81. [Dziennik Człuchowski, 10 XII 2010, „Wygrywali nawet przed czasem”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664) · PL  
+   „Sobota bokserska” w polnickiej hali, pięściarze z czterech okręgów; dziewczyna z klubu wygrywa przed czasem. — Tekst rozpoznany maszynowo · XII 2026
+
+82. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
+   S. VI: Königlich Pollnitz, 65,03 procent mieszkańców to niemieckojęzyczni katolicy (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
+
+83. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) · DE  
+   S. 92: 15 i 16 IX 1887: jeziora przy leśniczówkach Pollnitz I i II, koniec badań. S. 87 (obraz 99): około 120 zbadanych jezior i stawów. — Odczyt ze skanu · XII 2026
+
+84. [Praetorius, spis roślin okolic Chojnic, program gimnazjum w Chojnicach (Konitz), 1889](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) · DE  
+   Wstęp: Caspary w 1887 roku zbadał wody powiatu człuchowskiego; 18 września zginął nagle w wypadku. — Odczyt ze skanu · XII 2026
+
+85. [Der Gesellige (Grudziądz), nr 190, 15 VIII 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) · DE  
+   „Prechlau, 12. August”: komisja z Berlina i Gdańska ogląda miejsca przepraw przez Brdę; trasa Polnica–Płaszczyca–Dąbrowa odpada, trasa przez Przechlewo zostaje zaproponowana komisji. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
