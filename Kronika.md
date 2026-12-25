@@ -218,6 +218,8 @@ Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antonieg
 
 Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej wskazała je córka dawnej gospodyni Zawadzkich. [63](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Polnicy, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Johann Sawallisch i Max Sülz, robotnicy Aloys Müller i Willi Schmidt, robotnik rolny Josef Polom i przedsiębiorca budowlany Josef Wetzel. Najmłodszy miał 35 lat, najstarszy był przed sześćdziesiątką. [68](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · „Taki cichy zakątek”
 
 ### Osiemdziesiąt dwie rodziny
@@ -685,6 +687,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 67. [Program ochrony środowiska dla Gminy Człuchów na lata 2020–2023](https://bip.ugczluchow.pl/files/file_add/download/15_u314-202101.pdf) · PL  
    Tabela 36 na s. 82: pomniki przyrody, ich obwód, wysokość i wiek. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+68. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Müller, Polom, Sawallisch i Schmidt (n4), Sülz i Wetzel (n5), wszyscy z Pollnitz. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
