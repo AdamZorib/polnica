@@ -202,6 +202,20 @@ Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i
 
 Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [84](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
 
+### Pilna prośba
+
+6 maja 1895 roku przed południem do Człuchowa przyszedł telegram z Polnicy. Wieś się pali, potrzebni są ludzie i sikawki. Większość płonących budynków miała słomiane dachy. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n2) Wiał silny wiatr. Spłonęło pięć zagród, razem czternaście budynków. Niektórzy uratowali tylko ubranie, które mieli na sobie. Nic nie było ubezpieczone. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1)
+
+Gazeta z Grudziądza napisała, że dom podpalił robotnik, który dzień wcześniej wyszedł z więzienia. Siedział dziewięć miesięcy za znęcanie się nad żoną. Tej samej nocy znowu ją pobił. Kobieta, u której żona mieszkała, kilka razy kazała mu się uspokoić, a potem posłała po naczelnika okręgu. Wtedy jej dom nagle stanął w ogniu. Spaliły się jej krowa, świnia i wszystko, co miała. Robotnik uciekł. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1)
+
+Kilka dni później pastor Grase z Człuchowa dał do gazety ogłoszenie: „Pilna prośba”. Polnicę nazwał „najbiedniejszą wsią mojej parafii”. W pięciu spalonych domach mieszkało piętnaście rodzin, w tym trzy samotne wdowy. Prosił o pieniądze, ubrania, pościel i meble, a także o Biblie i śpiewniki. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_112_257342/page/n3) Ile zebrał, nie wiemy.
+
+**Pilna prośba** Ogłoszenie pastora Grasego w gazecie z Grudziądza, maj 1895 roku. Prosi o szybką pomoc dla pogorzelców z Polnicy. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_112_257342/page/n3)
+
+### Drugie miejsce
+
+Latem 1895 roku pierwszy raz urządzono w powiecie konkurs dla małych gospodarstw, najwyżej do pięćdziesięciu hektarów. Zgłosiło się dwudziestu czterech właścicieli. Lawrenz z Polnicy dostał 72 punkty i był drugi. Wygrał Klatte z [Kołdowa](https://adamzorib.github.io/koldowo/). W całym powiecie najbardziej chwalono świnie. Komisja objechała wcześniej trzy inne powiaty i uznała, że człuchowski jest pod tym względem najlepszy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
 ### Napad, którego nie było
 
 We wrześniu 1897 roku na szosie koło karczmy Babilon zginął [pocztylion Fritz](https://adamzorib.github.io/niezywiec/#poczta). Gazeta z Grudziądza dodała do tego jeszcze jedną historię. Tuż przed pocztą jechał tamtędy gospodarz z Polnicy. Z lasu wyskoczyło na niego dwóch ludzi. Popędził konie i uciekł. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_219_264738/page/n1/mode/1up)
@@ -377,6 +391,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 IV 1890** — Poseł Czarliński mówi o Polnicy w sejmie. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
 **10 VI 1890** — Johannes Müller skazany na cztery lata więzienia. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
+
+**6 V 1895** — Płonie pięć zagród. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1)
+
+**VIII 1895** — Lawrenz drugi w konkursie gospodarstw. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **29 IX 1897** — Gazeta odwołuje opowieść o napadzie na szosie. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
@@ -819,6 +837,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX: „Unterförster Flemming zu Pollnitz”. — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, Grudziądz, nr 107, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n2) · DE  
+   Wiadomość z Człuchowa z 6 maja: telegram z Polnicy — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 110, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1) · DE  
+   Wiadomość z Człuchowa z 9 maja: przyczyna pożaru i straty — Odczyt ze skanu · XII 2026
+
+90. [„Der Gesellige”, Grudziądz, nr 112, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_112_257342/page/n3) · DE  
+   Ogłoszenie „Dringende Bitte” pastora Grasego z Człuchowa — Odczyt ze skanu · XII 2026
+
+91. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
