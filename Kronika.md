@@ -214,6 +214,10 @@ Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pie
 
 Karl Kaerger zbadał, ile osób z każdej wsi wyjeżdża co roku na roboty do Saksonii. W 1890 roku wydał o tym książkę. Przy Polnicy zapisał 53 osoby. Wieś miała 1022 mieszkańców, więc wyjeżdżał mniej więcej co dwudziesty. [79](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Polnicę połączono z [Sąpolnem](https://adamzorib.github.io/sapolno/), [Konarzynami](https://adamzorib.github.io/konarzyny/) i [Mielnem](https://adamzorib.github.io/konarzyny/#tyfus1878). Zastępcą przewodniczącego został administrator Flöhrke z Polnicy. Administrator prowadził majątek za właściciela. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Listonosz w płonącym domu
 
 28 lutego 1890 roku spalił się dom wójta Weilanda i stojąca obok chata. W ratowaniu pomagał listonosz Jahr z Człuchowa, który nosił do Polnicy pocztę. Wyprowadził z ognia kobietę i dziecko. Potem wszedł jeszcze raz. Kiedy chciał wyjść przez okno, zawalił się dach. Listonosz był ciężko poparzony i nie było pewne, czy będzie widział. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TP2CTKK2O5VDYOF6MYE4IJ7D3ZQNQ4A?issuepage=2) Co było z nim dalej, nie wiemy.
@@ -412,7 +416,7 @@ Na początku czerwca 1930 roku młodzi z katolickiego klubu sportowego w Poln
 
 W Chojnicach trzymano go dwa dni i dokładnie przesłuchano. Potem wrócił do domu. Pierwsza wiadomość mówiła, że go pobito. W następnej, o powrocie, nic o tym nie ma. Napisano za to, że młodzi podeszli za blisko, bo nie znali granicy. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) Niemieckie gazety pisały wtedy o takich sprawach ostro i chętnie. Polskiej relacji o tym zatrzymaniu nie znamy.
 
-Polska gazeta napisała 13 czerwca o niemieckiej karczmie przy szosie z Chojnic do [Konarzyn](https://adamzorib.github.io/konarzyny/). Od polskiej strony była zabita deskami. Tydzień wcześniej Niemcy, którzy pili tam piwo, mieli zrobić awanturę i rzucać kamieniami w polskich strażników. [163](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) Nazwy karczmy gazeta nie podała. W opisie drogi jest ona za Brdą, tuż przed Ciecholewami. Karczma Poggenkrug stała bliżej Chojnic, więc to najpewniej inne miejsce.
+Polska gazeta napisała 13 czerwca o niemieckiej karczmie przy szosie z Chojnic do Konarzyn. Od polskiej strony była zabita deskami. Tydzień wcześniej Niemcy, którzy pili tam piwo, mieli zrobić awanturę i rzucać kamieniami w polskich strażników. [163](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) Nazwy karczmy gazeta nie podała. W opisie drogi jest ona za Brdą, tuż przed Ciecholewami. Karczma Poggenkrug stała bliżej Chojnic, więc to najpewniej inne miejsce.
 
 ### Siedemdziesięcioro słuchaczy
 
@@ -451,6 +455,16 @@ Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześnie
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Polnicy, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Johann Sawallisch i Max Sülz, robotnicy Aloys Müller i Willi Schmidt, robotnik rolny Josef Polom i przedsiębiorca budowlany Josef Wetzel. Najmłodszy miał 35 lat, najstarszy był przed sześćdziesiątką. [69](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · „Taki cichy zakątek”
+
+### Siedem razy inaczej
+
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [168](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up) Polnicę zapisano tam na siedem sposobów: Polnica, Polnice, Polica, Polinica, Polincz, Polnicz i Polmice. [165](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n7/mode/1up) [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up) [168](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up)
+
+![„Polincz” i „Polnicz”](assets/u_polincz1947.webp)
+
+Dwa zapisy nazwy Polnica na jednej stronie, w wierszach 3016 i 3020. Wykaz z 15 marca 1947 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up)
+
+Są tam dwa tartaki, Paula Wiesego i Schultza, młyn elektryczny, dwie piekarnie, dachówczarnia i fabryka cegły z piasku i wapna. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up) [168](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up) Młyn należał do Alberta Lüdtkego. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up) W 1942 roku miał on w książce telefonicznej numer 27. [169](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1324/mode/1up) Jedna piekarnia należała do Paula Rudnika. Przy fabryce cegły nie ma nazwiska. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up) Czy to ta sama, którą założono w 1907 roku, nie wiemy.
 
 ### Osiemdziesiąt dwie rodziny
 
@@ -608,6 +622,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1876** — Skarga: Nieżywięć ma głosować w dalekiej Polnicy. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
 
+**24 I 1889** — Rolnicy z Polnicy, Sąpolna, Konarzyn i Mielna mają razem kupować nawozy. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **2 IX 1889** — Ślub córki leśniczego z Johannesem Müllerem. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
 **28 II 1890** — Listonosz Jahr wyprowadza z pożaru kobietę i dziecko. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TP2CTKK2O5VDYOF6MYE4IJ7D3ZQNQ4A?issuepage=2)
@@ -675,6 +691,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1939** — Mieszkaniec Polnicy skazany na dziewięć miesięcy za kpiny z krzyża dla matek. [164](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3)
 
 **1942** — Około dwudziestu telefonów. [44](https://archive.org/details/rtb-1-aach-berlichingen)
+
+**I–III 1947** — Tartaki, młyn i piekarnie na wykazach przedsiębiorstw, które przejmuje państwo. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up)
 
 **14 IX 1947** — 73 rodziny polskie i 9 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
@@ -1360,6 +1378,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 164. [Dziennik Bydgoski, 19 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) · PL  
    S. 4: trzy wyroki sądu nadzwyczajnego w Pile, za gazetami niemieckimi. — Odczyt ze skanu · XII 2026
+
+165. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n7/mode/1up) · PL  
+   Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 8, nr 1069 i 1070: tartaki, „Polnice”. — Odczyt ze skanu · XII 2026
+
+166. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1635 i 1636: tartaki, Wiese i Schultz, „Polnica”. — Odczyt ze skanu · XII 2026
+
+167. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 123, nr 3016 i 3020: „Polincz” i „Polnicz”; s. 146, nr 3727 i 3728: „Polica” i „Polinica”; s. 158, nr 4147: młyn elektryczny, Ludke Albert. — Odczyt ze skanu · XII 2026
+
+168. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 216, nr 5648: tartak, „Polmice”, Wiese Paul; s. 173: wstęp i termin 30 dni. — Odczyt ze skanu · XII 2026
+
+169. [Reichs-Telefonbuch 1942, t. 4 (Karbow–Quittainen)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n1324/mode/1up) · DE  
+   S. 1297, centrala Pollnitz: „27 Lüdtke, Albert, Mühlenbes.” — Odczyt ze skanu · XII 2026
+
+170. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W ósmym Sąpolno, Konarzyny, Mellno i Polnica. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
