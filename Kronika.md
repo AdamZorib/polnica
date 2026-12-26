@@ -448,9 +448,9 @@ W 1942 roku było we wsi około dwudziestu numerów telefonu. Telefon miała g
 
 ### Ostatni Zawadzki
 
-Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku zabili go radzieccy żołnierze. Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku radzieccy żołnierze pobili go tak ciężko, że umarł. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
-Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej wskazała je córka dawnej gospodyni Zawadzkich. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej opowiedziała o nich córka dawnej gospodyni Zawadzkich. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Polnicy, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Johann Sawallisch i Max Sülz, robotnicy Aloys Müller i Willi Schmidt, robotnik rolny Josef Polom i przedsiębiorca budowlany Josef Wetzel. Najmłodszy miał 35 lat, najstarszy był przed sześćdziesiątką. [69](https://archive.org/details/vc-vermiss/page/n4)
 
