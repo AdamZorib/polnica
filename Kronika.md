@@ -258,6 +258,14 @@ W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja w
 
 Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
 
+### Stare kafle
+
+Na początku stycznia 1911 roku gazeta napisała, że w Polnicy znaleziono stare kafle. Miały wypukłe ozdoby w stylu baroku, podobne do rzeźby w drewnie. Według gazety pochodziły z czasów wojny siedmioletniej, czyli z lat 1756–1763. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) Gdzie dokładnie je znaleziono, gazeta nie podała.
+
+![„In Pollnitz kürzlich alte Kacheln”](assets/u_kafle1911.webp)
+
+Po polsku: w Polnicy niedawno stare kafle. Dalej jest o broni znalezionej w Człuchowie. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
+
 ### Proboszcz otwiera wiec
 
 28 grudnia 1911 roku w Debrznie zebrało się dużo ludzi. Zbliżały się wybory do parlamentu w Berlinie, a zaprosiła ich [partia Centrum](https://adamzorib.github.io/czarne/slownik.html#centrum). Zebranie otworzył proboszcz Hundrieser z Polnicy. Potem kandydat Sawatzki, właściciel majątku Lubianken, opowiedział, co chce zrobić. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) Tak samo nazywał się po niemiecku ksiądz Zawadzki. Czy byli rodziną, nie wiemy. W styczniu 1912 roku Sawatzki dostał 4644 głosy i był trzeci z sześciu kandydatów. W drugiej turze baron Knigge ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#knigge) wygrał z polskim kandydatem, księdzem Pellowskim. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_019_166505/page/n1) [97](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge)
@@ -441,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
 **26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**I 1911** — Gazeta pisze o starych kaflach z Polnicy. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
 
 **27 IX 1911** — Kamień węgielny kościoła ewangelickiego. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6)
 
@@ -930,6 +940,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+103. [„Die Presse”, Toruń, nr 4, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) · DE  
+   Wiadomość z Debrzna z 2 stycznia: stare kafle z Polnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
