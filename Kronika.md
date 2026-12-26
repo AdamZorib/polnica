@@ -472,6 +472,18 @@ We wrześniu 1947 roku mieszkały w Polnicy 73 rodziny polskie i 9 ukraiński
 
 W sierpniu 1948 roku ogłoszono nowe, polskie nazwy osad, które należały do Polnicy. Aschenberg stał się Grzybową Górą, Seeberg Zajączkowem Polnickim, a Niederung Nizinami Polnickimi. Sockel nazwano Koloniami Polnickimi. [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
+### Podkłady i kontyngenty
+
+W maju 1946 roku przyjechał w te strony z Wileńszczyzny dawny kolejarz. W Polnicy zaczął wyrabiać podkłady pod tory, a potem przepracował w tartaku 38 lat. Z żoną, którą poznał na weselu w Rzeczenicy, prowadził jeszcze dwanaście hektarów. W 2000 roku mieszkali w Przechlewie. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
+„Na własnej skórze przeżyłem kolektywizację”, wspominał w 2000 roku. Małżeństwo nie chciało oddawać kontyngentów, czyli obowiązkowych dostaw dla państwa, ani wstąpić do spółdzielni. Jak opowiadał, Urząd Bezpieczeństwa zamknął go za to na cztery miesiące w Potulicach. Roku nie podał. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
+### Od 6 stycznia do 1 kwietnia
+
+Najpóźniej w styczniu 1951 roku przyjechał do Polnicy rolnik z [Olszanowa](https://adamzorib.github.io/olszanowo/), rodem z Wileńszczyzny. „Miałem już 28 lat i chciałem założyć rodzinę”, wspominał po pół wieku. Kolega powiedział mu, że zna tu odpowiednią pannę. Ona też była z Wileńszczyzny. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
+
+„Okres narzeczeństwa trwał dokładnie od 6 stycznia do 1 kwietnia 1951 r.”, powiedziała żona po pięćdziesięciu latach. Po ślubie zamieszkali w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/), a w 1963 roku kupili gospodarstwo w Rzeczenicy. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
+
 ### Tartak na medal
 
 Po ciężkiej zimie 1965 roku tartak w Polnicy pochwalono jako jeden z najlepszych w okręgu. „Tartaki spisały się na medal”, napisała gazeta. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806) W tych latach ruszyła też wytwórnia betonowych słupów. W 1983 roku pracowało w niej 59 osób. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3822)
@@ -722,9 +734,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1942** — Około dwudziestu telefonów. [44](https://archive.org/details/rtb-1-aach-berlichingen)
 
+**V 1946** — Przyjeżdża z Wileńszczyzny człowiek, który przepracuje w tartaku 38 lat. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
 **I–III 1947** — Tartaki, młyn i piekarnie na wykazach przedsiębiorstw, które przejmuje państwo. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up)
 
 **14 IX 1947** — 73 rodziny polskie i 9 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**6 I 1951** — Mieszkanka Polnicy zaręcza się z rolnikiem z Olszanowa. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
 
 **13 III 1962** — Przychodzi ksiądz Szczepan Kopacz. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
@@ -1457,6 +1473,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 177. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) · PL  
    S. 2: myśliwy opowiada o klępie koło Polnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+178. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934) · PL  
+   S. 8: „50 lat razem”, wspomnienie małżeństwa z Wileńszczyzny o pracy w tartaku w Polnicy. W tekście maszynowym polskie litery są zepsute. — Tekst rozpoznany maszynowo · XII 2026
+
+179. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) · PL  
+   S. 8: „Złote wesele”, wspomnienie małżeństwa, które poznało się w Polnicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
