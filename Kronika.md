@@ -410,7 +410,9 @@ W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. 
 
 Na początku czerwca 1930 roku młodzi z katolickiego klubu sportowego w Polnicy poszli na wycieczkę do karczmy Poggenkrug koło [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Granica z Polską biegła tam tuż obok, szosą. Na rowerach nadjechali dwaj Polacy w cywilnych ubraniach. Jedna gazeta uznała ich za straż graniczną, druga za tajną policję. Reszta wycieczki szybko wróciła na niemiecką stronę, a oni zatrzymali Augusta Ballermanna, syna rolnika. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BN6V7RC4574XVRQSRMQSMROLEFHGXRWW?issuepage=3) Młodzi byli więc najpewniej choć przez chwilę w Polsce. Czy sam Ballermann przekroczył granicę, gazeta nie wiedziała. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BN6V7RC4574XVRQSRMQSMROLEFHGXRWW?issuepage=3)
 
-W Chojnicach trzymano go dwa dni i dokładnie przesłuchano. Potem wrócił do domu. Pierwsza wiadomość mówiła, że go pobito. W następnej, o powrocie, nic o tym nie ma. Napisano za to, że młodzi podeszli za blisko, bo nie znali granicy. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) Niemieckie gazety pisały wtedy o takich sprawach ostro i chętnie. Polskiej relacji nie znamy.
+W Chojnicach trzymano go dwa dni i dokładnie przesłuchano. Potem wrócił do domu. Pierwsza wiadomość mówiła, że go pobito. W następnej, o powrocie, nic o tym nie ma. Napisano za to, że młodzi podeszli za blisko, bo nie znali granicy. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) Niemieckie gazety pisały wtedy o takich sprawach ostro i chętnie. Polskiej relacji o tym zatrzymaniu nie znamy.
+
+Polska gazeta napisała 13 czerwca o niemieckiej karczmie przy szosie z Chojnic do [Konarzyn](https://adamzorib.github.io/konarzyny/). Od polskiej strony była zabita deskami. Tydzień wcześniej Niemcy, którzy pili tam piwo, mieli zrobić awanturę i rzucać kamieniami w polskich strażników. [163](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) Nazwy karczmy gazeta nie podała. W opisie drogi jest ona za Brdą, tuż przed Ciecholewami. Karczma Poggenkrug stała bliżej Chojnic, więc to najpewniej inne miejsce.
 
 ### Siedemdziesięcioro słuchaczy
 
@@ -423,6 +425,10 @@ Na południe od wsi leży małe jezioro. Niemcy nazywali je Kleiner Lodzinsee. K
 ![Jezioro z lobelią](assets/lodzin1938.webp)
 
 Opis jeziorka koło Polnicy w kalendarzu na 1938 rok. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n101/mode/1up)
+
+### Dziewięć miesięcy za krzyż dla matek
+
+Hitler ustanowił krzyż dla niemieckich matek, które miały dużo dzieci. Mieszkaniec Polnicy z tego kpił. W sierpniu 1939 roku sąd nadzwyczajny w Pile skazał go za to na dziewięć miesięcy więzienia. Podała to polska gazeta, za gazetami z Niemiec. [164](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) Sądy nadzwyczajne karały przeciwników nazistów. Nazwiska skazanego gazeta nie podała.
 
 ### Dworzec i dwa wiatraki
 
@@ -438,7 +444,7 @@ W 1942 roku było we wsi około dwudziestu numerów telefonu. Telefon miała g
 
 ### Ostatni Zawadzki
 
-Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku zabili go radzieccy żołnierze. Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z [Konarzyn](https://adamzorib.github.io/konarzyny/) usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku zabili go radzieccy żołnierze. Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej wskazała je córka dawnej gospodyni Zawadzkich. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
@@ -665,6 +671,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1930** — Polacy zatrzymują na granicy sportowca z Polnicy. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2)
 
 **IV 1932** — Siedemdziesiąt osób na zebraniu socjaldemokratów. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
+
+**VIII 1939** — Mieszkaniec Polnicy skazany na dziewięć miesięcy za kpiny z krzyża dla matek. [164](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3)
 
 **1942** — Około dwudziestu telefonów. [44](https://archive.org/details/rtb-1-aach-berlichingen)
 
@@ -1346,6 +1354,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [OpenStreetMap, Czosnowo, gmina Przechlewo](https://www.openstreetmap.org/node/692621591) · PL  
    Osada na południowy wschód od Sąpolna, w miejscu, gdzie mapa z 1940 roku ma „Ulrichsdorf Gut”. — Sprawdzono ze źródłem · XII 2026
+
+163. [Dziennik Bydgoski, 13 VI 1930](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) · PL  
+   S. 4: niemiecka karczma przy szosie do Konarzyn. Tydzień wcześniej rzucano stamtąd kamieniami. — Odczyt ze skanu · XII 2026
+
+164. [Dziennik Bydgoski, 19 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) · PL  
+   S. 4: trzy wyroki sądu nadzwyczajnego w Pile, za gazetami niemieckimi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
