@@ -160,6 +160,10 @@ Johannes Hoefer pisze, że urodził się w majątku w Polnicy. [71](https://ww
 
 ## 1871–1918 · Fałszywy nauczyciel i prawdziwy ksiądz
 
+### Dziewięć kilometrów do głosowania
+
+Jesienią 1876 roku zbliżały się wybory do pruskiego sejmu. Katolicka gazeta wydrukowała skargę z powiatu człuchowskiego. [Nieżywięć](https://adamzorib.github.io/niezywiec/) i [Brzeźno](https://adamzorib.github.io/brzezno/) leżą niecałe pół mili od siebie, czyli niecałe cztery kilometry. Mogły głosować razem. Urząd dołączył jednak Nieżywięć do Polnicy, choć Polnica miała już 1069 mieszkańców. Droga prowadziła przez środek innego okręgu. Miała co najmniej pięć czwartych mili, czyli ponad dziewięć kilometrów. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) Czy coś zmieniono, nie wiemy.
+
 ### Posada, której nie było
 
 Johannesa Müllera wyrzucono ze szkoły dla nauczycieli. W 1887 roku przyjął go leśniczy Stelter z Polnicy. Müller uczył jego dzieci. W 1889 roku ogłosił, że zdał egzamin i dostał posadę w [Strzeczonie](https://adamzorib.github.io/strzeczona/). Poprosił o rękę osiemnastoletniej córki leśniczego. Ojciec najpierw odmówił, potem ustąpił. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
@@ -186,6 +190,14 @@ W samej wsi uczyli tymczasem prawdziwi nauczyciele. W 1887 roku w szkole ewa
 
 Karl Kaerger zbadał, ile osób z każdej wsi wyjeżdża co roku na roboty do Saksonii. W 1890 roku wydał o tym książkę. Przy Polnicy zapisał 53 osoby. Wieś miała 1022 mieszkańców, więc wyjeżdżał mniej więcej co dwudziesty. [78](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+### Listonosz w płonącym domu
+
+28 lutego 1890 roku spalił się dom wójta Weilanda i stojąca obok chata. W ratowaniu pomagał listonosz Jahr z Człuchowa, który nosił do Polnicy pocztę. Wyprowadził z ognia kobietę i dziecko. Potem wszedł jeszcze raz. Kiedy chciał wyjść przez okno, zawalił się dach. Listonosz był ciężko poparzony i nie było pewne, czy będzie widział. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TP2CTKK2O5VDYOF6MYE4IJ7D3ZQNQ4A?issuepage=2) Co było z nim dalej, nie wiemy.
+
+![Listonosz Jahr](assets/u_listonosz1890.webp)
+
+Wiadomość o pożarze w Polnicy 28 lutego 1890 roku. Gazeta z Królewca, 5 marca. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TP2CTKK2O5VDYOF6MYE4IJ7D3ZQNQ4A?issuepage=2)
+
 ### Osiemnaście książeczek
 
 19 kwietnia 1890 roku poseł Czarliński mówił w pruskim sejmie o Polakach i języku w kościołach. Był w kościele w Polnicy. Nie padło tam „ani jedno polskie słowo”. A on ze swojej ławki naliczył osiemnaście polskich modlitewników. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
@@ -211,6 +223,14 @@ Przy chlewie wyrobnika Schulza leżał stos suchych gałęzi. Podpaliło go kilk
 ![„In dem Dorfe Pollnitz ein großes Feuer”](assets/u_pozar1892.webp)
 
 Po polsku: w Polnicy wielki pożar. Wiadomość z 28 lipca wylicza, co kto stracił. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2)
+
+### Masło pocztą
+
+W styczniu 1895 roku dwór w Polnicy dał ogłoszenie do gazety w Kolonii. Wysyłał pocztą masło stołowe, po 1,05 marki za funt, razem z opłatą za przesyłkę. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOR2C43VCOB2ERJKYERCQUIA36CVI35V?issuepage=8) Pięć lat później funt kosztował 1,10 marki. W ofercie była też wędzona kiełbasa, po 1,25 marki. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YJKVTX5OZ6IUTW3XJKIMP6MVGOBJ46WA?issuepage=4)
+
+![„Tafelbutter”](assets/u_maslo1895.webp)
+
+Po polsku: masło stołowe. Ogłoszenie dworu w Polnicy w gazecie z Kolonii, styczeń 1895 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOR2C43VCOB2ERJKYERCQUIA36CVI35V?issuepage=8)
 
 ### Wykład o kłamaniu
 
@@ -270,11 +290,21 @@ W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Po
 
 ### Pociąg i drugi kościół
 
-O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
 Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
+
+### Spadek, którego nie było
+
+Na Boże Narodzenie 1903 roku wdowa R. z Polnicy dostała dużą paczkę z Eckernförde, miasta nad Bałtykiem. W środku była książeczka oszczędnościowa na jej nazwisko, a na niej ponad dwa tysiące marek. Wdowa pomyślała, że to spadek po krewnym z Ameryki. Odesłała podpisaną książeczkę i dostała pieniądze. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4)
+
+![„Eine amerikanische Erbschaft”](assets/u_paczka1904.webp)
+
+Po polsku: spadek z Ameryki. Wiadomość o wdowie R. z Polnicy w gazecie z Kolonii, 28 lutego 1904 roku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4)
+
+Potem przyszło rozczarowanie. Paczkę wysłała teściowa majstra o tym samym nazwisku. Majster mieszkał w Polnicy, ale tuż przed świętami się wyprowadził. Wdowa była więc jedyną osobą we wsi o tym nazwisku i poczta oddała paczkę jej. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4) Czy wdowa oddała pieniądze, gazeta nie napisała.
 
 ### Awantura na stacji
 
@@ -283,6 +313,12 @@ W sierpniu 1906 roku, w niedzielę o wpół do piątej po południu, na stac
 Pociąg ruszył z półgodzinnym opóźnieniem. Według gazety uderzano wtedy w niego siekierami i innymi przedmiotami. Przez telefon wezwano żandarmów. Ustalili nazwiska sprawców. Pracowali oni w żwirowniach koło Polnicy. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
 
 Gazeta podkreśliła, że robotnicy byli z Galicji. Tak nazywano ziemie dawnej Polski pod władzą Austrii. O co poszło i czy ktoś był ranny, gazeta nie napisała. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4) Znamy tylko jej wersję. Co mówili sami robotnicy, nie wiemy.
+
+### Fabryka twardej cegły
+
+1 stycznia 1907 roku zaczęła działać firma „Westpreußische Hartsteinwerke Pollnitz”. „Hartstein” to twardy kamień, najpewniej cegła z piasku i wapna. Założyli ją dwaj właściciele ziemi: Ambrosius Janowitz z Deutsch Cekzin i Johannes Sawatzki z Polnicy. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVAD7QRDOOKLXYDGAV6ZX56V5I3FPDBE?issuepage=44) W sierpniu 1908 roku Janowitz był już jedynym właścicielem. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P6KLNIPTLFJGDJG2T4TL76VZKZ6M42XJ?issuepage=26)
+
+W 1938 roku w Polnicy był zakład materiałów budowlanych. Po Auguście von Piotrowskim przejęła go Eva von Piotrowski z Człuchowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PY3YC47G5XEN4KHPXCIAEMCWTJMX67E?issuepage=15) Czy to ta sama fabryka, nie wiemy.
 
 ### Stare kafle
 
@@ -337,6 +373,16 @@ Po pierwszej wojnie światowej niedaleko stąd zaczynała się Polska. W poblis
 ### 200 dzieci
 
 W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W wykazie szkół nazwę wsi wydrukowano z błędem.
+
+### Wycieczka do karczmy na granicy
+
+Na początku czerwca 1930 roku młodzi z katolickiego klubu sportowego w Polnicy poszli na wycieczkę do karczmy Poggenkrug koło [Nieżywięcia](https://adamzorib.github.io/niezywiec/). Granica z Polską biegła tam tuż obok, szosą. Na rowerach nadjechali dwaj Polacy w cywilnych ubraniach. Jedna gazeta uznała ich za straż graniczną, druga za tajną policję. Reszta wycieczki szybko wróciła na niemiecką stronę, a oni zatrzymali Augusta Ballermanna, syna rolnika. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BN6V7RC4574XVRQSRMQSMROLEFHGXRWW?issuepage=3) Młodzi byli więc najpewniej choć przez chwilę w Polsce. Czy sam Ballermann przekroczył granicę, gazeta nie wiedziała. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BN6V7RC4574XVRQSRMQSMROLEFHGXRWW?issuepage=3)
+
+W Chojnicach trzymano go dwa dni i dokładnie przesłuchano. Potem wrócił do domu. Pierwsza wiadomość mówiła, że go pobito. W następnej, o powrocie, nic o tym nie ma. Napisano za to, że młodzi podeszli za blisko, bo nie znali granicy. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) Niemieckie gazety pisały wtedy o takich sprawach ostro i chętnie. Polskiej relacji nie znamy.
+
+### Siedemdziesięcioro słuchaczy
+
+W kwietniu 1932 roku, najpewniej szóstego, przyjechał do Polnicy pociągiem mówca socjaldemokratów. Wieczorem słuchało go siedemdziesięciu mężczyzn i kobiet. Opisał ich w swojej gazecie: „uważni i wdzięczni słuchacze”. Pisał, że partia musi jeździć na wieś dużo częściej, nie tylko przed wyborami. Zauważył też, że ludzi na zebraniach prawie nie stać już na piwo. Radził pokazywać im dobre filmy. Potem pojechał do [Sąpolna](https://adamzorib.github.io/sapolno/). [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
 ### Tysiące kwiatów na wodzie
 
@@ -470,13 +516,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1876** — Dwór sprzedany za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up)
 
+**X 1876** — Skarga: Nieżywięć ma głosować w dalekiej Polnicy. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1)
+
 **2 IX 1889** — Ślub córki leśniczego z Johannesem Müllerem. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
+
+**28 II 1890** — Listonosz Jahr wyprowadza z pożaru kobietę i dziecko. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TP2CTKK2O5VDYOF6MYE4IJ7D3ZQNQ4A?issuepage=2)
 
 **19 IV 1890** — Poseł Czarliński mówi o Polnicy w sejmie. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
 **10 VI 1890** — Johannes Müller skazany na cztery lata więzienia. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
 
 **27 VII 1892** — Płoną trzy stodoły i sześć budynków dla zwierząt. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2)
+
+**I 1895** — Dwór sprzedaje masło pocztą aż do Kolonii. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOR2C43VCOB2ERJKYERCQUIA36CVI35V?issuepage=8)
 
 **28 III 1895** — Nauczyciel Schütt mówi na naradzie o kłamaniu dzieci. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5)
 
@@ -492,9 +544,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
+**XII 1903** — Wdowa dostaje cudzą paczkę z książeczką oszczędnościową. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4)
+
 **26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **VIII 1906** — Gazeta pisze o awanturze robotników ze żwirowni na stacji. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
+
+**1 I 1907** — Zaczyna działać fabryka twardej cegły. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVAD7QRDOOKLXYDGAV6ZX56V5I3FPDBE?issuepage=44)
 
 **IV 1910** — Gazeta pisze o dużym cmentarzysku z pradziejów. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_096_165121/page/n5)
 
@@ -515,6 +571,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1915** — W Gostudzie pali się gospodarstwo. Gospodarz jest na froncie. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2)
 
 **1927** — Dwie szkoły i 200 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**VI 1930** — Polacy zatrzymują na granicy sportowca z Polnicy. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2)
+
+**IV 1932** — Siedemdziesiąt osób na zebraniu socjaldemokratów. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
 **1942** — Około dwudziestu telefonów. [44](https://archive.org/details/rtb-1-aach-berlichingen)
 
@@ -1035,6 +1095,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
    Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
+
+116. [„Gladbacher Volkszeitung”, 5 X 1876](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FE6XEBC4TZZRVY4JJV4CRWIH7MN3P2DU?issuepage=1) · DE  
+   S. 1: skarga na okręgi wyborcze w powiecie człuchowskim. Gazeta katolicka — Odczyt ze skanu · XII 2026
+
+117. [„Königsberger Hartungsche Zeitung”, 5 III 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TP2CTKK2O5VDYOF6MYE4IJ7D3ZQNQ4A?issuepage=2) · DE  
+   S. 2: pożar w Polnicy 28 lutego — Odczyt ze skanu · XII 2026
+
+118. [„Kölnische Zeitung”, 30 I 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOR2C43VCOB2ERJKYERCQUIA36CVI35V?issuepage=8) · DE  
+   S. 8: ogłoszenie dworu w Polnicy o maśle — Odczyt ze skanu · XII 2026
+
+119. [„Der Reichsbote”, 15 II 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YJKVTX5OZ6IUTW3XJKIMP6MVGOBJ46WA?issuepage=4) · DE  
+   S. 4: ogłoszenie dworu w Polnicy o maśle i kiełbasie — Odczyt ze skanu · XII 2026
+
+120. [„Kölner Local-Anzeiger”, 28 II 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4) · DE  
+   S. 4: „Eine amerikanische Erbschaft” — Odczyt ze skanu · XII 2026
+
+121. [„Deutscher Reichsanzeiger”, 26 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVAD7QRDOOKLXYDGAV6ZX56V5I3FPDBE?issuepage=44) · DE  
+   S. 44: rejestr handlowy, „Westpreußische Hartsteinwerke Pollnitz” — Odczyt ze skanu · XII 2026
+
+122. [„Deutscher Reichsanzeiger”, 19 XI 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P6KLNIPTLFJGDJG2T4TL76VZKZ6M42XJ?issuepage=26) · DE  
+   S. 26: zmiana właściciela firmy, wpis z 22 sierpnia — Odczyt tekstu maszynowego · XII 2026
+
+123. [„Deutscher Reichsanzeiger”, 1 VIII 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PY3YC47G5XEN4KHPXCIAEMCWTJMX67E?issuepage=15) · DE  
+   S. 15: „Westpreußische Industrie- und Baustoffwerke Pollnitz”, zmiana właściciela — Odczyt tekstu maszynowego · XII 2026
+
+124. [„Dortmunder Zeitung”, 6 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2) · DE  
+   S. 2: dwie wiadomości o zatrzymaniu na granicy — Odczyt ze skanu · XII 2026
+
+125. [„Schwäbischer Merkur”, 7 VI 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BN6V7RC4574XVRQSRMQSMROLEFHGXRWW?issuepage=3) · DE  
+   S. 3: to samo zdarzenie, według gazety „Geselliger” — Odczyt ze skanu · XII 2026
+
+126. [„Vorwärts”, 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
+   S. 5: relacja mówcy z kampanii wyborczej. Gazeta socjaldemokratów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
