@@ -150,7 +150,7 @@ W grudniu 1867 roku wieś liczyła 851 mieszkańców, a cztery lata później
 
 ### Chłopiec z licytowanego dworu
 
-Johannes Hoefer urodził się w polnickim majątku 9 września 1864 roku. Jego rodzicami byli Robert i Eugenia. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50) W lutym 1868 roku urzędowa gazeta ogłosiła przymusową sprzedaż ich dóbr. Sąd wycenił je na 27 143 talary. Licytację wyznaczono na 10 września, na jedenastą. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918) Dzień wcześniej Johannes kończył cztery lata. Na wiosnę 1869 roku wyznaczono jeszcze jeden termin. [26](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=533) Kto wtedy kupił dwór, nie wiemy.
+Johannes Hoefer urodził się w polnickim majątku 9 września 1864 roku. Jego rodzicami byli Robert i Eugenia. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50) W lutym 1868 roku urzędowa gazeta ogłosiła przymusową sprzedaż ich dóbr. Sąd wycenił je na 27 143 talary. Licytację wyznaczono na 10 września, na jedenastą. [25](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918) Dzień wcześniej Johannes kończył cztery lata. Na wiosnę 1869 roku wyznaczono jeszcze jeden termin. [26](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=533) Kto wtedy kupił dwór, nie wiemy.
 
 Johannes chodził potem do szkoły w Berlinie i tam studiował języki. W 1890 roku wydał doktorat o gramatyce starofrancuskiej. Na końcu, po łacinie, opisał swoje życie. Zaczął od Polnicy. O licytacji nie wspomniał. Książkę zadedykował „moim kochanym rodzicom”. [71](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50)
 
@@ -240,7 +240,7 @@ Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senat
 
 W grudniu 1897 roku dwór w Polnicy ogłosił w gazecie, że wysyła jabłka. Paczka kosztowała trzy marki razem z opakowaniem i opłatą pocztową. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n9/mode/1up)
 
-Sam dwór często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
+Sam dwór często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
 
 ### Pod poduszką
 
@@ -253,6 +253,16 @@ W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja w
 ### Jemioła dla muzeum
 
 Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
+
+### Proboszcz otwiera wiec
+
+28 grudnia 1911 roku w Debrznie zebrało się dużo ludzi. Zbliżały się wybory do parlamentu w Berlinie, a zaprosiła ich [partia Centrum](https://adamzorib.github.io/czarne/slownik.html#centrum). Zebranie otworzył proboszcz Hundrieser z Polnicy. Potem kandydat Sawatzki, właściciel majątku Lubianken, opowiedział, co chce zrobić. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) Tak samo nazywał się po niemiecku ksiądz Zawadzki. Czy byli rodziną, nie wiemy. W styczniu 1912 roku Sawatzki dostał 4644 głosy i był trzeci z sześciu kandydatów. W drugiej turze baron Knigge ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#knigge) wygrał z polskim kandydatem, księdzem Pellowskim. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_019_166505/page/n1) [97](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge)
+
+![„Aus der Wahlbewegung”](assets/u_wiec1911.webp)
+
+Po polsku: z walki przed wyborami. Friedland to Debrzno, a „Pfarrer Hundrieser aus Pollnitz” to proboszcz z Polnicy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
+
+Dwa lata później ksiądz Hundrieser był już w Debrznie. Od stycznia 1914 roku uczył tam religii. [98](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) W lutym 1945 roku radzieccy żołnierze zastrzelili w [Debrznie](https://adamzorib.github.io/debrzno/#proboszcz1945) proboszcza Pawła Hundriesera. [99](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) Najpewniej we wszystkich trzech wiadomościach chodzi o tego samego księdza.
 
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
@@ -388,7 +398,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 XII 1873** — Rodzi się Antoni Zawadzki. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27)
 
-**VI 1876** — Dwór sprzedany za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up)
+**VI 1876** — Dwór sprzedany za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up)
 
 **2 IX 1889** — Ślub córki leśniczego z Johannesem Müllerem. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72212836/page/n1/mode/1up)
 
@@ -409,6 +419,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **27 IX 1911** — Kamień węgielny kościoła ewangelickiego. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6)
+
+**28 XII 1911** — Proboszcz Hundrieser otwiera w Debrznie zebranie wyborcze. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
 
 **31 X 1912** — Poświęcenie kościoła ewangelickiego. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
@@ -658,7 +670,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 152 listy: fizylier Friedrich Plonski z Pollnitz, „Verw. und Laz. noch unb.”, rana i lazaret nieznane. — Odczyt ze skanu · XII 2026
 
 25. [Königlich Preußischer Staats-Anzeiger, 1868](https://www.digitale-sammlungen.de/de/view/bsb10486502?page=918) · DE  
-   S. 880: przymusowa sprzedaż dóbr Pollnitz nr 34 Roberta i Eugenie Hoeferów, 27 143 talary, termin 10 IX 1868. — Odczyt ze skanu · XII 2026
+   S. 880: przymusowa sprzedaż dóbr Pollnitz nr 34 Roberta i Eugenie Hoeferów, 27 143 talary, termin 10 IX 1868. — Odczyt ze skanu · XII 2026
 
 26. [Königlich Preußischer Staats-Anzeiger, 1869](https://www.digitale-sammlungen.de/de/view/bsb10486510?page=533) · DE  
    Drugi termin licytacji dóbr Hoeferów, 19 IV 1869. — Odczyt ze skanu · XII 2026
@@ -805,10 +817,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Sprostowanie: gospodarza z Pollnitz i woźnicę zagadnęli po przyjacielsku znajomi robotnicy; okolica jest bezpieczna. — Odczyt ze skanu · XII 2026
 
 74. [Danziger Zeitung, nr 9804, 27 VI 1876](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) · DE  
-   Von Lniski sprzedał Adl. Pollnitz za 86 500 marek gospodarzowi Bahrowi z Landsberga nad Wartą. — Tekst rozpoznany maszynowo · XII 2026
+   Von Lniski sprzedał Adl. Pollnitz za 86 500 marek gospodarzowi Bahrowi z Landsberga nad Wartą. — Tekst rozpoznany maszynowo · XII 2026
 
 75. [Die Presse (Toruń), nr 21, 1912, „Schlochau, 23. Januar”](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up) · DE  
-   Adlig Pollnitz sprzedane von Richterowi za 220 000 marek; Peter Lemanczyk kupił je pięć i pół roku wcześniej za 105 000. — Odczyt ze skanu · XII 2026
+   Adlig Pollnitz sprzedane von Richterowi za 220 000 marek; Peter Lemanczyk kupił je pięć i pół roku wcześniej za 105 000. — Odczyt ze skanu · XII 2026
 
 76. [Der Gesellige (Grudziądz), nr 289, 10 XII 1897, ogłoszenie nr 755](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n9/mode/1up) · DE  
    Dwór Pollnitz wysyła pocztą jabłka deserowe, paczka za 3 marki z przesyłką i opakowaniem. — Odczyt ze skanu · XII 2026
@@ -866,6 +878,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Die Presse”, Toruń, nr 232, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) · DE  
    Wiadomość z Człuchowa z 27 września: kamień węgielny w Polnicy — Odczyt ze skanu · XII 2026
+
+95. [„Die Presse”, Toruń, nr 1, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3) · DE  
+   Wiadomość z Debrzna z 29 grudnia 1911: zebranie partii Centrum — Odczyt ze skanu · XII 2026
+
+96. [„Die Presse”, Toruń, nr 19, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_019_166505/page/n1) · DE  
+   Wyniki wyborów ze stycznia 1912 w okręgu Człuchów i Złotów, obie tury. Że Sedlatzek był redaktorem, a Pellowski księdzem, podaje nr 11 — Odczyt ze skanu · XII 2026
+
+97. [Wikipedia (de), Wilhelm Freiherr Knigge](https://de.wikipedia.org/wiki/Wilhelm_Freiherr_Knigge) · DE  
+   Poseł z okręgu Człuchów i Złotów w latach 1912–1918, konserwatysta, właściciel Grunau — Opracowanie wtórne · odczyt XII 2026
+
+98. [Program szkolny progimnazjum w Pr. Friedland, 1914](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) · DE  
+   Kronika 1913/14: śmierć proboszcza Konitzera i następca, ksiądz Hundrieser — Tekst maszynowy (OCR) · XII 2026
+
+99. [ks. Jan Pietrzykowski, „Początki pracy salezjanów na Pomorzu Zachodnim. Na przykładzie Debrzna”, „Seminare” 19, 2003, s. 411–420](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) · PL  
+   Śmierć ks. Hundriesera i ks. Michalika w 1945, proboszczowie Schultz i Konnak, salezjanie od 1 XI 1952, ks. Jan Woś, skład ludności, liczby wiernych — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
