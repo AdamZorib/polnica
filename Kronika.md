@@ -721,7 +721,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 240 | W majątku 24 osoby, w młynie 3. [21](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=73) |
-| przed 1867 | 793 | 76 domów. W majątku 55 osób. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1864 | 793 | 76 domów. W majątku 55 osób. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
 | 1867 | 851 | Spis powszechny. W majątku 41 osób. [60](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 900 | 93 domy. W majątku 48 osób. 552 katolików, 341 ewangelików, 7 Żydów. [60](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 1022 | 670 katolików, 346 ewangelików, 6 Żydów. W majątku 69 osób. [28](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
