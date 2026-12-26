@@ -266,7 +266,7 @@ Gazeta z Grudziądza odwołuje opowieść o napadzie, 29 września 1897 roku.
 
 ### Ksiądz senator
 
-Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [69](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i [Kiełpin](https://adamzorib.github.io/kielpin/) odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [69](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![Jak odłączono Polnicę](assets/parafia1905.webp)
 
@@ -438,6 +438,8 @@ Pod koniec 1970 roku w Polnicy miał ruszyć ośrodek zdrowia. Chodziło o to
 
 W 1972 roku młodzież z Polnicy wygrała wojewódzki konkurs ze znajomości przepisów drogowych. Startowało 169 kół. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836) Rok wcześniej strażacy z Polnicy mieli dostać sztandar. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
 
+W grudniu 1972 roku gazeta podała wyniki konkursu na najlepsze wiejskie kluby w województwie. Stanęło do niego 350 klubów, w tym 226 prowadzonych przez przedsiębiorstwo „Ruch”. Klub „Ruchu” z Polnicy zajął trzecie miejsce w swojej grupie. Liczyło się to, co klub robi dla wsi, zajęcia dla mieszkańców i porządek w środku. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439)
+
 ### Kreda spod łąki
 
 W lutym 1972 roku gazeta pisała o nowej kopalni. Pod łąką, na głębokości 30–40 centymetrów, leżała kreda. Złoże liczono na 500 tysięcy ton. Po przerobieniu szła na pola jako wapno. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
@@ -457,6 +459,32 @@ Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i 
 W lipcu 2001 roku woda zalała część Gdańska. Przez kilka dni walczyli z nią strażacy ochotnicy z Polnicy, razem z kolegami z Czarnego, [Bińcza](https://adamzorib.github.io/bincze/), [Debrzna](https://adamzorib.github.io/debrzno/) i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Prawie nie spali. Przerzucali tysiące worków z piaskiem. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 W grudniu ta sama gazeta opisała spotkanie z Mikołajem w Polnicy. Blisko sto paczek dostały dzieci z mniej zamożnych rodzin. Paczki przyjechały głównie z Niemiec. Zabawę urządzili protestancki Kościół Zielonoświątkowy z Człuchowa, szkoła w Polnicy i gminny ośrodek pomocy społecznej. Śpiewano kolędy, były konkursy i zgadywanki. Słodycze długo leżały na stołach nietknięte, bo dzieci bawiły się pod sceną. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
+
+### Czyj jest sprzęt?
+
+W maju 2002 roku z ośrodka zdrowia w Polnicy wywieziono aparat do badania serca i materace do leczenia polem magnetycznym. Mieszkańcy bali się, że ośrodek zniknie. Wójt mówił, że sprzęt kupiła gmina. „Prezentami się nie handluje”, dodał. Sołtys pamiętał, że składali się na niego także mieszkańcy. Sprzęt zabrał szpital z Człuchowa. Odpowiadał, że tylko go wydzierżawił firmie, która prowadzi ośrodek, że firma ma u niego długi i że sprzęt jest mu potrzebny. Gazeta podała, że ośrodek zostaje. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384)
+
+Pod koniec sierpnia skończyła się umowa z tą firmą. Budynek zamknięto. W ciągu kilku dni wyposażenie dwa razy przejechało drogę między Polnicą a Człuchowem. 9 września ośrodek znów przyjmował chorych, ale najcenniejszych rzeczy brakowało. „Nie wy ten sprzęt kupowaliście, więc jakie macie do niego prawo?”, krzyczeli mieszkańcy do starosty na zebraniu. Uważali, że brakujące rzeczy są w szpitalu. Starosta zaprzeczył i polecił szpitalowi wyjaśnić sprawę. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jak się skończyła, nie wiemy.
+
+### Druga urna
+
+Pod koniec października 2002 roku wybierano wójta i radnych. W Polnicy głosowało tylu ludzi, że w urnie zabrakło miejsca. „Trzeba było dowozić drugą”, napisała gazeta. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+W tym samym numerze gazeta opisała szkołę w Polnicy. Uczyło się w niej 208 dzieci i trzydzieści maluchów z zerówki. Niektóre dojeżdżały z [Kiełpina](https://adamzorib.github.io/kielpin/), Kiełpinka i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Od 1970 roku szkoła nosi imię Józefa Wybickiego, autora słów hymnu. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) Należała do stowarzyszenia miłośników Mazurka Dąbrowskiego. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+### 45 godzin internetu
+
+W maju 2004 roku gazeta napisała o trzech nowych komputerach w bibliotece w Polnicy. Mógł z nich korzystać za darmo każdy mieszkaniec gminy. Stałego łącza nie dało się jeszcze podłączyć, więc gmina kupiła 45 godzin internetu. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
+### Stary silnik, nowa kabina
+
+Na początku 2005 roku wrócił z remontu wóz strażaków, jelcz. Ze starego zostały tylko podwozie i silnik. W dawnej kabinie mieściły się cztery osoby, w nowej sześć. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
+
+### Sala, na którą czekano
+
+Kiedy w 1970 roku otwierano szkołę, kierownik budowy obiecywał, że za rok zacznie stawiać salę gimnastyczną. „Pomylił się o trzydzieści pięć lat”, wspominał dawny nauczyciel wychowania fizycznego. We wrześniu 2006 roku gazeta opisała wmurowanie aktu erekcyjnego, czyli dokumentu o początku budowy. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) 20 października szkoła dostała sztandar z wizerunkiem Wybickiego. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
+Salę odebrano 23 stycznia 2008 roku. Ma 48 metrów długości i 24 metry szerokości. Na widowni jest 170 miejsc. Budowa kosztowała 4,5 miliona złotych. Tablice do koszykówki opuszcza się pilotem. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
 ### Brakowało tylko kobiet
 
@@ -598,9 +626,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1972** — Turysta z Krakowa chwali ciszę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
 
+**XII 1972** — Klub „Ruchu” trzeci w swojej grupie w województwie. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439)
+
 **VII 2001** — Strażacy z Polnicy walczą z powodzią w Gdańsku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 **III 2002** — Czterdzieści lat księdza Kopacza we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+**9 IX 2002** — Ośrodek zdrowia znów przyjmuje chorych. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+
+**27 X 2002** — W wyborach brakuje miejsca w urnie. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+
+**V 2004** — Trzy komputery w bibliotece. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
+**II 2005** — Gazeta pisze o wyremontowanym wozie strażaków. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
+
+**20 X 2006** — Szkoła dostaje sztandar. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
+**23 I 2008** — Odbiór sali gimnastycznej. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
 **X 2008** — Powstaje klub bokserski. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
@@ -1128,6 +1170,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [„Vorwärts”, 13 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5) · DE  
    S. 5: relacja mówcy z kampanii wyborczej. Gazeta socjaldemokratów — Odczyt ze skanu · XII 2026
+
+127. [Głos Koszaliński / Głos Słupski, 18 XII 1972, nr 353 (6474)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439) · PL  
+   S. 3: wyniki konkursu wiejskich klubów kultury, 521 klubów, 350 w konkursie, w grupie pierwszej trzecie miejsce klubu „Ruchu” z Polnicy, powiat człuchowski. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 V 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384) · PL  
+   S. 6: „Konflikt wokół ośrodka zdrowia”, wywieziony sprzęt, wypowiedzi wójta, dzierżawcy i szpitala. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
+   S. 1: „Finał walki o ośrodek zdrowia”, zebranie wiejskie w Polnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 X 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) · PL  
+   S. 3: druga urna w Polnicy. S. 7: „Miłośnicy Mazurka Dąbrowskiego”, opis szkoły. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+   S. 3: „Biblioteka z oknem na świat”, trzy komputery i 45 godzin internetu. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768) · PL  
+   S. 6: „Wóz bojowy jak nowy”, jelcz strażaków z Polnicy po remoncie. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 IX 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81632) · PL  
+   S. 3: „Sala po 35 latach”, wmurowanie aktu erekcyjnego. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) · PL  
+   S. 5: sztandar dla Szkoły Podstawowej w Polnicy, przekazany 20 października. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) · PL  
+   S. 2: „Sala jak się patrzy”, wymiary, koszt i odbiór techniczny 23 stycznia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
