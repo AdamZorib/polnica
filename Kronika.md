@@ -460,6 +460,14 @@ W lipcu 2001 roku woda zalała część Gdańska. Przez kilka dni walczyli z 
 
 W grudniu ta sama gazeta opisała spotkanie z Mikołajem w Polnicy. Blisko sto paczek dostały dzieci z mniej zamożnych rodzin. Paczki przyjechały głównie z Niemiec. Zabawę urządzili protestancki Kościół Zielonoświątkowy z Człuchowa, szkoła w Polnicy i gminny ośrodek pomocy społecznej. Śpiewano kolędy, były konkursy i zgadywanki. Słodycze długo leżały na stołach nietknięte, bo dzieci bawiły się pod sceną. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
+### Garncarze z Sokola
+
+[Sokole](https://adamzorib.github.io/sokole/) to wieś w sołectwie Polnica. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) W lutym 2002 roku gazeta wspomniała o garncarzu z Sokola. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) Miesiąc później pisała o klubie w Człuchowie, w którym mieszkańcy pokazywali, co robią. Pierwszy był właśnie ten garncarz. „Każde dziecko mogło z jego pomocą zrobić coś w glinie”, opowiadał prowadzący klub. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67393)
+
+W 2006 roku piąta klasa z Człuchowa obejrzała na wycieczce rowerowej, jak dwaj garncarze o tym samym nazwisku lepią naczynia. Gdzie to było, gazeta nie podała. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637) W 2007 roku zapowiadała zwiedzanie zakładu garncarskiego w Polnicy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+Pod koniec 2026 roku w internecie były opisy dwóch pracowni w Sokolu. Jedna podaje, że pradziadek właściciela był garncarzem w Dąbrowie nad Czarną, a dziadkowie i rodzice mieli warsztat koło Człuchowa. [140](https://zamkigotyckie.org.pl/en/offer/artistic-pottery-jaroslaw-arkuszynski/4829.htm) Druga pisze, że w jej rodzinie są garncarze od XVII wieku. Pokazuje gościom, jak pracuje się na kole. [141](https://zamkigotyckie.org.pl/en/offer/educational-farm-at-the-szyszka-potter/4834.htm) To opowieści samych rodzin. Dokumentów nie widzieliśmy.
+
 ### Czyj jest sprzęt?
 
 W maju 2002 roku z ośrodka zdrowia w Polnicy wywieziono aparat do badania serca i materace do leczenia polem magnetycznym. Mieszkańcy bali się, że ośrodek zniknie. Wójt mówił, że sprzęt kupiła gmina. „Prezentami się nie handluje”, dodał. Sołtys pamiętał, że składali się na niego także mieszkańcy. Sprzęt zabrał szpital z Człuchowa. Odpowiadał, że tylko go wydzierżawił firmie, która prowadzi ośrodek, że firma ma u niego długi i że sprzęt jest mu potrzebny. Gazeta podała, że ośrodek zostaje. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67384)
@@ -489,6 +497,16 @@ Salę odebrano 23 stycznia 2008 roku. Ma 48 metrów długości i 24 metry szer
 ### Brakowało tylko kobiet
 
 W październiku 2008 roku w Polnicy powstał klub bokserski. 24 stycznia 2009 roku zaprosił do hali na pierwszą galę. Zapowiedziano 25 walk. Założyciele mówili gazecie, że w klubie brakuje na razie tylko kobiet. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) Pod koniec roku był to jedyny klub bokserski w powiecie. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W grudniu 2010 roku w tej samej hali walczyła już dziewczyna z polnickiego klubu. Wygrała przed czasem. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
+
+### Osiedle „Ameryka”
+
+W lipcu 2010 roku gazeta opisała sołectwo Polnica. Zameldowanych było 1280 osób: 894 w samej wsi, 171 w Sokolu, 152 w Polniczce, 52 w Grzybowie, dziewięć w Gostudnie i dwie w Jeziornie. Sołtys Ireneusz Niegrzybowski był na urzędzie od dziewiętnastu lat. Większość ludzi żyła z drewna. Sam tartak zatrudniał 140 osób. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+W lutym otwarto przedszkole, wyremontowane w budynku dawnego gimnazjum. Trwała przebudowa stadionu i budowa kanalizacji. Ludzie z Człuchowa i Chojnic stawiali domy w Sokolu i na osiedlu, które miejscowi nazywali „Ameryką”. Sołtys skarżył się na świetlicę: „ściany są stare, zgrzybiałe, a dach do remontu”. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+Nad jeziorem Gostudno jeszcze dwa lata wcześniej było strzeżone kąpielisko. Sołtys chciał je przywrócić, ale jezioro objęto ochroną Natura 2000. „Wszystko ma zostać tak, jak jest”, mówił. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+Na remont kościoła Świętej Trójcy zaplanowano w 2009 roku około 245 tysięcy złotych, w większości z Unii Europejskiej. Plan obejmował między innymi okna, wieżę i drewniane części ścian. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) W lipcu 2010 roku sołtys mówił, że prace niedługo się zaczną. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) Broszura województwa z 2014 roku wymienia Polnicę wśród miejscowości, w których kościoły odnowiono. [144](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf)
 
 ### Dziś
 
@@ -632,6 +650,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 2002** — Czterdzieści lat księdza Kopacza we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
+**III 2002** — Gazeta o garncarzu z Sokola, który uczy dzieci lepić z gliny. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67393)
+
 **9 IX 2002** — Ośrodek zdrowia znów przyjmuje chorych. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **27 X 2002** — W wyborach brakuje miejsca w urnie. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
@@ -645,6 +665,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 I 2008** — Odbiór sali gimnastycznej. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
 **X 2008** — Powstaje klub bokserski. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
+
+**VII 2010** — Gazeta opisuje sołectwo: 1280 osób w sześciu miejscowościach. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 ## Liczby, nazwy, osoby
 
@@ -1197,6 +1219,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) · PL  
    S. 2: „Sala jak się patrzy”, wymiary, koszt i odbiór techniczny 23 stycznia. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 II 2002, nr 5 (170)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67388) · PL  
+   S. 3: podtopienia w Kiełpinku, wzmianka o garncarzu z Sokola. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67393) · PL  
+   S. 2: klub w Człuchowie i cykl „Twórczość mieszkańców”, wypowiedź prowadzącego. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637) · PL  
+   S. 12: wycieczka rowerowa uczniów z Człuchowa, pokaz lepienia naczyń. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 4: zapowiedź kursu w Grzybowie i zwiedzania zakładu garncarskiego w Polnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Polskie Zamki Gotyckie, oferta pracowni garncarskiej w Sokolu](https://zamkigotyckie.org.pl/en/offer/artistic-pottery-jaroslaw-arkuszynski/4829.htm) · EN  
+   Historia rodziny i opis pracowni, podane przez właściciela. — Strona internetowa · XII 2026
+
+141. [Polskie Zamki Gotyckie, oferta zagrody edukacyjnej u garncarza w Sokolu](https://zamkigotyckie.org.pl/en/offer/educational-farm-at-the-szyszka-potter/4834.htm) · EN  
+   Historia rodziny i opis zagrody, podane przez właścicieli. — Strona internetowa · XII 2026
+
+142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) · PL  
+   S. 7: opis sołectwa Polnica i rozmowa z sołtysem. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) · PL  
+   S. 6: plan remontu jedenastu kościołów powiatu. Polnica: okna, podwalina, tynki i wieża, 245 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [„Skarby Pomorza”, broszura samorządu województwa pomorskiego z 2014 roku](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) · PL  
+   S. 18: Polnica na liście miejscowości, w których odnowiono kościoły. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
