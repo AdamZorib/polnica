@@ -14,7 +14,7 @@ Na początku XX wieku budowano kolej z Człuchowa. Robotnicy wcięli się w Ei
 
 Notatka ze sprawozdania muzeum w Gdańsku. [10](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
 
-Rzeźnik Nimz też coś znalazł. Na jego polu były stare groby. Podarował muzeum dwie popielnice, czyli naczynia na prochy zmarłych. Pracownik muzeum przyjechał i znalazł trzecią. [11](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4)
+Rzeźnik Nimz też coś znalazł. Na jego polu były stare groby. Podarował muzeum dwie popielnice, czyli naczynia na prochy zmarłych. Pracownik muzeum przyjechał i znalazł trzecią. [11](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) W kwietniu 1910 roku gazeta z Torunia napisała, że w Polnicy odkryto duże cmentarzysko z pradziejów. Odsłonięto trzy dobrze zachowane urny i oddano je muzeum w Gdańsku. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_096_165121/page/n5) To najpewniej te same groby. Zgadzają się liczba naczyń i muzeum, a muzeum opisało dar rzeźnika w sprawozdaniu za lata 1910 i 1911. [11](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) Nazwiska Nimza w gazecie nie ma.
 
 Lettau i Nimz trafili tylko na początek. Dziś w Polnicy jest zapisanych ponad siedemdziesiąt stanowisk archeologicznych. Prawie wszystkie to ślady osad. Są wśród nich osady z epoki brązu, z czasów rzymskich i z wczesnego średniowiecza. [65](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
@@ -202,6 +202,14 @@ Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i
 
 Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [84](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
 
+### Wykład o kłamaniu
+
+28 marca 1895 roku mieli naradę nauczyciele z części powiatu człuchowskiego. Odbyła się najpewniej w Człuchowie, bo stamtąd przyszła wiadomość. Nauczyciel Schütt z Polnicy dokładnie przedstawił dalszy ciąg swojej pracy. Miała tytuł „Postępowanie z kłamliwością dzieci i wychowanie ich do miłości prawdy”. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5) Co radził i w której z dwóch szkół uczył, nie wiemy.
+
+![„Lehrer Schütt-Pollnitz”](assets/u_klamstwa1895.webp)
+
+Wiadomość o naradzie nauczycieli i pracy Schütta z Polnicy. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5)
+
 ### Pilna prośba
 
 6 maja 1895 roku przed południem do Człuchowa przyszedł telegram z Polnicy. Wieś się pali, potrzebni są ludzie i sikawki. Większość płonących budynków miała słomiane dachy. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_107_257337/page/n2) Wiał silny wiatr. Spłonęło pięć zagród, razem czternaście budynków. Niektórzy uratowali tylko ubranie, które mieli na sobie. Nic nie było ubezpieczone. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1)
@@ -258,6 +266,14 @@ W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja w
 
 Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
 
+### Awantura na stacji
+
+W sierpniu 1906 roku, w niedzielę o wpół do piątej po południu, na stację w Polnicy wjechał pociąg osobowy. Gazeta z Torunia podała, że robotnicy ze żwirowni wszczęli awanturę z pasażerami. Kiedy wtrąciła się obsługa pociągu, rzucili się na nią z kijami. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
+
+Pociąg ruszył z półgodzinnym opóźnieniem. Według gazety uderzano wtedy w niego siekierami i innymi przedmiotami. Przez telefon wezwano żandarmów. Ustalili nazwiska sprawców. Pracowali oni w żwirowniach koło Polnicy. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
+
+Gazeta podkreśliła, że robotnicy byli z Galicji. Tak nazywano ziemie dawnej Polski pod władzą Austrii. O co poszło i czy ktoś był ranny, gazeta nie napisała. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4) Znamy tylko jej wersję. Co mówili sami robotnicy, nie wiemy.
+
 ### Stare kafle
 
 Na początku stycznia 1911 roku gazeta napisała, że w Polnicy znaleziono stare kafle. Miały wypukłe ozdoby w stylu baroku, podobne do rzeźby w drewnie. Według gazety pochodziły z czasów wojny siedmioletniej, czyli z lat 1756–1763. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) Gdzie dokładnie je znaleziono, gazeta nie podała.
@@ -283,6 +299,14 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1914 roku: Paul Fach, Alexander Kopitza. Z 1915 roku: Wrobel (bez imienia), Bernhard Fach, Aug. Fach, Leo Schmanteck, Hermann Sawallich, Martin Reinke, Otto Koths, Simon Ballermann. Z 1916 roku: Paul von Rekowski, Paul Schmidt, Otto Papke, Paul Loeper, Franz Sawallich. Z 1917 roku: Albert Ballermann, Friedrich Nims, Leo Wiekus, Franz Klosowski. Z 1918 roku: Otto Gospodarek, Paul Wollschläger, Leo Sieg, Gustav Ziebell, Franz Jerschke. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Otto Gospodarek był na listach trzy razy. W październiku 1915 i w kwietniu 1917 roku był ranny. W maju 1918 roku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Sąsiednia Polniczka nazywała się Adlig Pollnitz. Pod tą nazwą jest na listach jeden żołnierz i nie liczono go tutaj. Część zapisanych jako Pollnitz też mogła być stamtąd. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Trzej synowie
+
+W połowie kwietnia 1915 roku gazeta z Torunia wymieniła poległych „z naszego Wschodu”. Są wśród nich trzej synowie robotnika Facha z Polnicy: August, Paul i Bernhard. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_087_168967/page/n2) Od początku wojny nie minęło jeszcze dziewięć miesięcy.
+
+Trzej żołnierze o tych imionach są też na listach strat. To najpewniej oni. Paul jest na liście z 24 października 1914 roku, Bernhard z 26 stycznia 1915 roku, a Aug. Fach z 5 lutego 1915 roku. Każdy był w innym oddziale. Przy każdym stoi „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751) Kiedy i gdzie zginęli, nie wiemy.
+
+W czerwcu 1917 roku na liście rannych jest jeszcze Leo Fach z Polnicy. [101](https://doi.org/10.5281/zenodo.18330751) Czy był z tej samej rodziny, nie wiemy.
 
 ### Gospodarz był na froncie
 
@@ -348,7 +372,7 @@ W maju 1969 roku traktorzysta z Kiełpina został po pracy na zabawie w Poln
 
 ### Nowa szkoła
 
-W niedzielę 30 sierpnia 1970 roku otwarto nową szkołę. Około czterystu dzieci uczyło się dotąd „w ciasnocie i złych warunkach”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Kierownikiem był Edmund Kłoskowski. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Jednym z absolwentów szkoły w Polnicy był Roman Krzyżelewski. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) W 2003 roku został dowódcą Marynarki Wojennej. [55](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski)
+W niedzielę 30 sierpnia 1970 roku otwarto nową szkołę. Około czterystu dzieci uczyło się dotąd „w ciasnocie i złych warunkach”. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Kierownikiem był Edmund Kłoskowski. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) W 1971 roku w koszalińskim konkursie uznano nową szkołę za jeden z najlepiej i najstaranniej wykonanych budynków. Nagrody dostali kierownicy robót, majstrowie i brygadziści. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71078) Jednym z absolwentów szkoły w Polnicy był Roman Krzyżelewski. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) W 2003 roku został dowódcą Marynarki Wojennej. [55](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski)
 
 ### Lekarz bliżej
 
@@ -371,6 +395,12 @@ Latem 1972 roku w opuszczonej leśniczówce Trzosnowo koło wsi mieszkał z p
 13 marca 1962 roku do Polnicy przyszedł ksiądz Szczepan Kopacz. Pochodził spod Wadowic i chodził do tego samego gimnazjum co Karol Wojtyła. Rok później przyjechał biskup Ignacy Jeż. Był to pierwszy taki przyjazd po wojnie. Do bierzmowania stanęło 300 osób, dzieci i starsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Na tutejszym cmentarzu leży tylko jeden z jego poprzedników, Józef Landmann. Był tu od 1914 do 1941 roku. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+### Worki z piaskiem i paczki
+
+W lipcu 2001 roku woda zalała część Gdańska. Przez kilka dni walczyli z nią strażacy ochotnicy z Polnicy, razem z kolegami z Czarnego, [Bińcza](https://adamzorib.github.io/bincze/), [Debrzna](https://adamzorib.github.io/debrzno/) i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Prawie nie spali. Przerzucali tysiące worków z piaskiem. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
+
+W grudniu ta sama gazeta opisała spotkanie z Mikołajem w Polnicy. Blisko sto paczek dostały dzieci z mniej zamożnych rodzin. Paczki przyjechały głównie z Niemiec. Zabawę urządzili protestancki Kościół Zielonoświątkowy z Człuchowa, szkoła w Polnicy i gminny ośrodek pomocy społecznej. Śpiewano kolędy, były konkursy i zgadywanki. Słodycze długo leżały na stołach nietknięte, bo dzieci bawiły się pod sceną. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 ### Brakowało tylko kobiet
 
@@ -436,6 +466,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 VI 1890** — Johannes Müller skazany na cztery lata więzienia. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
 
+**28 III 1895** — Nauczyciel Schütt mówi na naradzie o kłamaniu dzieci. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5)
+
 **6 V 1895** — Płonie pięć zagród. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1)
 
 **VIII 1895** — Lawrenz drugi w konkursie gospodarstw. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
@@ -450,6 +482,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
+**VIII 1906** — Gazeta pisze o awanturze robotników ze żwirowni na stacji. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
+
+**IV 1910** — Gazeta pisze o dużym cmentarzysku z pradziejów. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_096_165121/page/n5)
+
 **I 1911** — Gazeta pisze o starych kaflach z Polnicy. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
 
 **27 IX 1911** — Kamień węgielny kościoła ewangelickiego. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6)
@@ -459,6 +495,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 X 1912** — Poświęcenie kościoła ewangelickiego. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 **1914–1919** — Listy strat z wojny. Przy 24 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+**IV 1915** — Gazeta podaje, że polegli trzej synowie robotnika Facha. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_087_168967/page/n2)
 
 **IV 1915** — W Gostudzie pali się gospodarstwo. Gospodarz jest na froncie. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2)
 
@@ -478,11 +516,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1971** — Zapowiedź sztandaru dla strażaków. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
 
+**VI 1971** — Szkoła wyróżniona w konkursie na najlepiej wykonane budynki. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71078)
+
 **II 1972** — Nowa kopalnia kredy łąkowej. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
 **VI 1972** — Młodzież wygrywa konkurs o przepisach. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836)
 
 **IX 1972** — Turysta z Krakowa chwali ciszę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
+
+**VII 2001** — Strażacy z Polnicy walczą z powodzią w Gdańsku. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 **III 2002** — Czterdzieści lat księdza Kopacza we wsi. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
@@ -665,7 +707,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 10. [Amtlicher Bericht über die Verwaltung der … Sammlungen des Westpreussischen Provinzial-Museums, Gdańsk](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044) · DE  
    S. 41 (obraz 42): przy budowie kolei przecięto Eichberg i odsłonięto warstwę z czasów grodów. S. 22 (obraz 23): kamienny topór z Pollnitz, tylko tekst maszynowy. — Odczyt ze skanu · XII 2026
 
-11. [Amtlicher Bericht … des Westpreussischen Provinzial-Museums, późniejszy rocznik](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) · DE  
+11. [Amtlicher Bericht … des Westpreussischen Provinzial-Museums, rocznik 31/32, za lata 1910 i 1911](https://polona.pl/preview/5488841b-0529-4046-91ee-e07c4be7f5f4) · DE  
    S. 25: dwie popielnice od rzeźnika Nimza z grobów skrzynkowych na jego polu, trzecia z grobu odkrytego przez preparatora, pokrywa od nauczyciela Ruttkowskiego. S. 27: przęśliki i skorupy z grodzisk w Pollnitz i Kramsku. — Odczyt ze skanu · XII 2026
 
 12. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) · ŁAC  
@@ -943,6 +985,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [„Die Presse”, Toruń, nr 4, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) · DE  
    Wiadomość z Debrzna z 2 stycznia: stare kafle z Polnicy — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 76, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5) · DE  
+   Wiadomość z Człuchowa z 28 marca: konferencja nauczycieli z referatem Schütta z Polnicy — Odczyt ze skanu · XII 2026
+
+105. [Thorner Zeitung, 16 VIII 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4) · DE  
+   Wiadomość z Człuchowa z 14 sierpnia: robotnicy ze żwirowni i pociąg w Polnicy — Odczyt ze skanu · XII 2026
+
+106. [„Die Presse”, Toruń, nr 96, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_096_165121/page/n5) · DE  
+   Wiadomość z Człuchowa z 21 kwietnia: cmentarzysko i trzy urny w Polnicy — Odczyt ze skanu · XII 2026
+
+107. [„Die Presse”, Toruń, nr 87, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_087_168967/page/n2) · DE  
+   Wykaz poległych z 14 kwietnia: August, Paul i Bernhard, synowie robotnika Facha z „Pollnitz, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+108. [Głos Słupski, nr 168 z 17 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71078) · PL  
+   Wyniki konkursu na najlepiej wykonane budynki: Szkoła Podstawowa w Polnicy w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+   S. 9, przegląd roku, lipiec: strażacy ochotnicy na powodzi w Gdańsku — Odczyt ze skanu · XII 2026
+
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+   Spotkanie mikołajkowe w Polnicy i paczki dla dzieci — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
