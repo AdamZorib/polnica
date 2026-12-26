@@ -46,7 +46,7 @@ W księdze przywilejów pisarz wydrapał cztery linijki, a następną kartę w
 
 ### Dwie karczmy
 
-W 1570 roku wieś miała 54 łany, rzemieślnika, dwie karczmy i młyn. Osobną część trzymał szlachcic Jerzy Bogusz. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) Drewniany kościół zbudował tu starosta Latalski. W 1653 roku ksiądz przyjeżdżał z [Przechlewa](https://adamzorib.github.io/przechlewo/) co trzecią niedzielę. [17](https://www.digitale-sammlungen.de/de/view/bsb11523038?page=584)
+W 1570 roku wieś miała 54 łany, rzemieślnika, dwie karczmy i młyn. Osobną część trzymał szlachcic Jerzy Bogusz. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up) Drewniany kościół zbudował tu starosta Latalski. W 1653 roku ksiądz przyjeżdżał z Przechlewa co trzecią niedzielę. [17](https://www.digitale-sammlungen.de/de/view/bsb11523038?page=584)
 
 ### Semrow bierze ruinę
 
@@ -242,6 +242,10 @@ W grudniu 1897 roku dwór w Polnicy ogłosił w gazecie, że wysyła jabłka
 
 Sam dwór często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [75](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
 
+### Trzy minuty z Człuchowem
+
+We wrześniu 1898 roku gazeta z Grudziądza napisała, że z Polnicy można już zadzwonić do Człuchowa, [Przechlewa](https://adamzorib.github.io/przechlewo/) i ponad trzydziestu innych miejscowości. Rozmawiało się z miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) Kto miał telefon w 1942 roku, piszemy dalej.
+
 ### Pod poduszką
 
 W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Polnicy. Wszedł przez okno i opróżnił kasę w sklepie. Potem poszedł do sypialni starych rodziców gospodzkiego. Wyciągnął im spod poduszki oszczędności, przeszukał ubrania matki i wyszedł drzwiami. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1) Czy go złapano, nie wiemy.
@@ -429,6 +433,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1895** — Lawrenz drugi w konkursie gospodarstw. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **29 IX 1897** — Gazeta odwołuje opowieść o napadzie na szosie. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
+
+**30 IX 1898** — Gazeta: z Polnicy można już zadzwonić do Człuchowa. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **X 1898** — Włamanie do gospody Zandera. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1)
 
@@ -921,6 +927,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 156 wpisów z miejscem Pollnitz, Kreis Schlochau, 132 różne nazwiska z imieniem, 24 ze słowem „tot”. Także z przekręconą nazwą, na przykład Pollwitz. Wpisów bez nazwy powiatu nie liczono. Osobno: Hermann Schülke, Gostude, 375. pułk piechoty, ranny, lista z 1 listopada 1915. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
