@@ -186,6 +186,12 @@ Wyrok na fałszywego nauczyciela w gazecie z Torunia. [70](https://archive.org
 
 W samej wsi uczyli tymczasem prawdziwi nauczyciele. W 1887 roku w szkole ewangelickiej Theodor Krämer miał 93 uczniów. W katolickiej 208 dzieci uczyli Peter Vogel i Eduard Rahmel. [60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n132/mode/1up)
 
+### Ostatni dzień profesora
+
+Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i stawów powiatu. Ostatnie leżały w lesie przy leśniczówkach Polnicy. 16 września znalazł tam lobelię, roślinę bardzo czystej wody. W jednym jeziorku rosła gęsto pod wodą. Przy drugim wyszła na suchy piasek. „Barwi brzeg na czerwono”, zanotował. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104)
+
+Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [84](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
+
 ### Co dwudziesty
 
 Karl Kaerger zbadał, ile osób z każdej wsi wyjeżdża co roku na roboty do Saksonii. W 1890 roku wydał o tym książkę. Przy Polnicy zapisał 53 osoby. Wieś miała 1022 mieszkańców, więc wyjeżdżał mniej więcej co dwudziesty. [78](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
@@ -207,12 +213,6 @@ Wiadomość o pożarze w Polnicy 28 lutego 1890 roku. Gazeta z Królewca, 5 
 Słowa posła Czarlińskiego w protokole pruskiego sejmu. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
 Urzędnicy liczyli inaczej. Według spisu z 1905 roku po polsku mówiło we wsi pięciu katolików. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) W 1910 roku 65 na stu mieszkańców to byli katolicy mówiący po niemiecku. [82](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
-
-### Ostatni dzień profesora
-
-Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i stawów powiatu. Ostatnie leżały w lesie przy leśniczówkach Polnicy. 16 września znalazł tam lobelię, roślinę bardzo czystej wody. W jednym jeziorku rosła gęsto pod wodą. Przy drugim wyszła na suchy piasek. „Barwi brzeg na czerwono”, zanotował. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104)
-
-Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [84](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
 
 ### Chłopcy i suche gałęzie
 
