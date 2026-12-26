@@ -202,6 +202,16 @@ Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i
 
 Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [83](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [84](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
 
+### Chłopcy i suche gałęzie
+
+27 lipca 1892 roku po południu przyszedł do Człuchowa telegram, że w Polnicy się pali. Pół godziny później przyszedł drugi. Ogień był już w czterech miejscach i proszono o pomoc. Straż z Człuchowa wyjechała z sikawką. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_175_245927/page/n1)
+
+Przy chlewie wyrobnika Schulza leżał stos suchych gałęzi. Podpaliło go kilku chłopców. Silny wiatr zaniósł iskry na stodołę gospodarza Lawrenza, ponad sto metrów dalej. Spłonęły trzy stodoły i sześć budynków dla zwierząt, a z nimi siedemdziesiąt pięć fur żyta. Zginęły świnia i trzy kozy Schulza. Wszystkie te budynki miały dachy ze słomy. Murowane domy ocalały. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2) Trzy lata później Polnica paliła się znowu.
+
+![„In dem Dorfe Pollnitz ein großes Feuer”](assets/u_pozar1892.webp)
+
+Po polsku: w Polnicy wielki pożar. Wiadomość z 28 lipca wylicza, co kto stracił. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2)
+
 ### Wykład o kłamaniu
 
 28 marca 1895 roku mieli naradę nauczyciele z części powiatu człuchowskiego. Odbyła się najpewniej w Człuchowie, bo stamtąd przyszła wiadomość. Nauczyciel Schütt z Polnicy dokładnie przedstawił dalszy ciąg swojej pracy. Miała tytuł „Postępowanie z kłamliwością dzieci i wychowanie ich do miłości prawdy”. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5) Co radził i w której z dwóch szkół uczył, nie wiemy.
@@ -260,7 +270,7 @@ W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Po
 
 ### Pociąg i drugi kościół
 
-W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
@@ -465,6 +475,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 IV 1890** — Poseł Czarliński mówi o Polnicy w sejmie. [33](https://www.digitale-sammlungen.de/de/view/bsb11502397?page=552)
 
 **10 VI 1890** — Johannes Müller skazany na cztery lata więzienia. [70](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77392072/page/n1/mode/1up)
+
+**27 VII 1892** — Płoną trzy stodoły i sześć budynków dla zwierząt. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2)
 
 **28 III 1895** — Nauczyciel Schütt mówi na naradzie o kłamaniu dzieci. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5)
 
@@ -1014,6 +1026,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [„Die Presse”, Toruń, nr 150, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) · DE  
    Zapowiedź osobnej parafii ewangelickiej w Polnicy — Odczyt ze skanu · XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 175, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_175_245927/page/n1) · DE  
+   Wiadomość z 27 lipca: telegramy o pożarze w Polnicy — Odczyt ze skanu · XII 2026
+
+114. [„Der Gesellige”, Grudziądz, nr 176, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2) · DE  
+   Wiadomość z 28 lipca: co spłonęło w Polnicy — Odczyt ze skanu · XII 2026
+
+115. [„Der Gesellige”, Grudziądz, nr 251, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) · DE  
+   Wiadomość z 23 października: sejmik powiatowy o małych kolejach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
