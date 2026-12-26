@@ -134,6 +134,10 @@ W czerwcu 1849 roku pan Schwenke wystawił majątek na sprzedaż. Powód: „z
 
 Ogłoszenie w berlińskiej gazecie. [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
 
+### Prośba numer 301
+
+We wrześniu 1849 roku sejm w Berlinie wydrukował spis próśb. Pod numerem 301 jest „Kusch i towarzysze” z Polnicy. Chcieli zmiany ustawy o nadawaniu ziemi na własność. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SUSYT7MGMKWDI52XMTHDZC4X3OYFZBP7?issuepage=20) Co dokładnie im się nie podobało, spis nie mówi. O podobnej prośbie pisze [kronika Kiełpina](https://adamzorib.github.io/kielpin/).
+
 ### Pan młody w gazecie
 
 W 1857 roku majątek miał Eduard Burghalter. We wrześniu ożenił się i razem z żoną Henriette dał o tym ogłoszenie w gazecie w Magdeburgu. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
@@ -147,6 +151,10 @@ Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich p
 W lipcu 1866 roku na liście rannych z wojny z Austrią był żołnierz z Polnicy, Friedrich Plonski. Przy nazwisku stało tylko tyle: „rana i lazaret jeszcze nieznane”. [24](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) Co się z nim stało, nie wiemy.
 
 W grudniu 1867 roku wieś liczyła 851 mieszkańców, a cztery lata później 900. [59](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Większość stanowili katolicy. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
+
+### Bydło w lesie Lindenberg
+
+W 1867 roku trwała sprawa o prawo wypasu w lesie Lindenberg. Prawo to miała Polnica, osobno wolny sołtys von Rekowski ze wspólnikami. Urząd chciał je ograniczyć i spłacić. Kto miał jeszcze jakieś prawa, mógł się zgłosić do 2 września. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11)
 
 ### Chłopiec z licytowanego dworu
 
@@ -549,6 +557,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1823** — Szkoła w Polnicy zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **VI 1849** — Schwenke sprzedaje majątek. [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
+
+**IX 1849** — Prośba Kuscha i towarzyszy w sejmie. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SUSYT7MGMKWDI52XMTHDZC4X3OYFZBP7?issuepage=20)
 
 **IX 1857** — Ślub właściciela majątku w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
 
@@ -1246,6 +1256,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [„Skarby Pomorza”, broszura samorządu województwa pomorskiego z 2014 roku](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf) · PL  
    S. 18: Polnica na liście miejscowości, w których odnowiono kościoły. — Strona internetowa · XII 2026
+
+145. [Verhandlungen der Zweiten Kammer, Berlin, 11 IX 1849](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SUSYT7MGMKWDI52XMTHDZC4X3OYFZBP7?issuepage=20) · DE  
+   spis próśb do sejmu, numer 301 — Odczyt ze skanu · XII 2026
+
+146. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
+   spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
