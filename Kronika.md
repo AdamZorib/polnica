@@ -554,9 +554,21 @@ Kiedy w 1970 roku otwierano szkołę, kierownik budowy obiecywał, że za rok 
 
 Salę odebrano 23 stycznia 2008 roku. Ma 48 metrów długości i 24 metry szerokości. Na widowni jest 170 miejsc. Budowa kosztowała 4,5 miliona złotych. Tablice do koszykówki opuszcza się pilotem. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
+### Równe ramki
+
+W kwietniu 2008 roku gazeta opisała spotkanie w bibliotece w Polnicy. Do uczniów piątej klasy przyjechał Edward Lutczyn, rysownik, który zilustrował ponad 130 książek. Studiował elektrotechnikę na Akademii Górniczo-Hutniczej. Czy takie studia przydają się rysownikowi? „Przynajmniej ramki wokół moich rysunków są równe”, odpowiedział. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+
+Opowiadał, że rysuje od trzeciego roku życia. Talent to według niego tylko pięć procent, reszta to praca. Żeby zrobić dobre ilustracje, czasem trzeba przeczytać książkę dziesięć razy. Jeden rysunek powstaje od tygodnia do dziesięciu dni. Niektórzy uczniowie mogli nawet narysować słonia i podpisać się razem z gościem. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+
 ### Brakowało tylko kobiet
 
 W październiku 2008 roku w Polnicy powstał klub bokserski. 24 stycznia 2009 roku zaprosił do hali na pierwszą galę. Zapowiedziano 25 walk. Założyciele mówili gazecie, że w klubie brakuje na razie tylko kobiet. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) Pod koniec roku był to jedyny klub bokserski w powiecie. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W grudniu 2010 roku w tej samej hali walczyła już dziewczyna z polnickiego klubu. Wygrała przed czasem. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
+
+### Klępa przed amboną
+
+W lutym 2009 roku myśliwy z koła „Orzeł” siedział wieczorem w okolicy Polnicy na ambonie, czyli w wysokiej budce myśliwskiej, i czekał na jelenia. Z krzaków wyszła klępa, czyli samica łosia. Polował od dwudziestu pięciu lat, a żywego łosia na wolności jeszcze nie widział. Stała około dwudziestu metrów od niego. Chciał zrobić zdjęcie. „Wystarczyło, że ruszyłem ręką i zwierzę uciekło”, opowiadał. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
+
+Myśliwy mówił, że łosie tu nie żyją i że o takim przypadku słyszy pierwszy raz. Przypuszczał, że klępa przyszła spod Tucholi albo od strony Mazur i szuka nowego miejsca. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
 
 ### Puma czy daniel?
 
@@ -754,7 +766,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 I 2008** — Odbiór sali gimnastycznej. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
+**IV 2008** — Gazeta opisuje spotkanie piątej klasy z rysownikiem Edwardem Lutczynem. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
+
 **X 2008** — Powstaje klub bokserski. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
+
+**II 2009** — Myśliwy spotyka klępę koło Polnicy. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
 
 **VII 2009** — Rowerzysta opowiada o dziwnym zwierzęciu na drodze do Polnicy. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
@@ -1435,6 +1451,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 175. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666) · PL  
    S. 6: o koniu z bryczką, który uciekł spod Polnicy do Człuchowa. Rozmowa z właścicielem i policją. — Tekst rozpoznany maszynowo · XII 2026
+
+176. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504) · PL  
+   S. 9: spotkanie z Edwardem Lutczynem w bibliotece w Polnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+177. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 II 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343) · PL  
+   S. 2: myśliwy opowiada o klępie koło Polnicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
