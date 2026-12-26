@@ -248,7 +248,7 @@ W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Po
 
 ### Pociąg i drugi kościół
 
-W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W 1912 roku ewangelicy zbudowali własny kościół. Poświęcono go 31 października. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
@@ -408,7 +408,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
-**1912** — Powstaje kościół ewangelicki. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+**27 IX 1911** — Kamień węgielny kościoła ewangelickiego. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6)
+
+**31 X 1912** — Poświęcenie kościoła ewangelickiego. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 **1927** — Dwie szkoły i 200 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -861,6 +863,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Der Gesellige”, Grudziądz, nr 75, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) · DE  
    Wiadomość z Człuchowa z 26 marca: spór o początek nowej kolei — Odczyt ze skanu · XII 2026
+
+94. [„Die Presse”, Toruń, nr 232, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) · DE  
+   Wiadomość z Człuchowa z 27 września: kamień węgielny w Polnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
