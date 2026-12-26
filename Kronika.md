@@ -130,13 +130,17 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [87](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Chłopi wychodzą na pola
+
+Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich pól. Najwięcej osiadło na kolonii Sockel. Do starych zagród we wsi wprowadzali się robotnicy i rzemieślnicy. [41](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1905 roku na Sockel mieszkały 402 osoby. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
 ### Młyn w lesie
 
 W 1842 roku urząd wydrukował listę odszkodowań za pożary. Jest na niej Michael Klemp, właściciel młyna w Rögnitz. Spłonęły mu dom, dwa budynki dla zwierząt, młyn i domek w ogrodzie. Przyznano mu 480 talarów. [149](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up)
 
 Na mapie z 1940 roku Alt Rögnitz leży w lesie, niecałe trzy kilometry na północny wschód od Polnicy. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) To dzisiejsza Stara Rogoźnica. Kiedy młyn spłonął i czy go odbudowano, nie wiemy.
 
-### Sprawy rodzinne
+### Majątek na sprzedaż
 
 W czerwcu 1849 roku pan Schwenke wystawił majątek na sprzedaż. Powód: „zaszłe sprawy rodzinne”. Oddawał las, łąki, młyn wodny, karczmę, cegielnię i piec do smoły. Do tego całe tegoroczne żniwa. Na początek wystarczyło 5–6 tysięcy [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
 
@@ -144,7 +148,7 @@ W czerwcu 1849 roku pan Schwenke wystawił majątek na sprzedaż. Powód: „z
 
 Ogłoszenie w berlińskiej gazecie. [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
 
-### Prośba numer 301
+### Prośba do sejmu w Berlinie
 
 We wrześniu 1849 roku sejm w Berlinie wydrukował spis próśb. Pod numerem 301 jest „Kusch i towarzysze” z Polnicy. Chcieli zmiany ustawy o nadawaniu ziemi na własność. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SUSYT7MGMKWDI52XMTHDZC4X3OYFZBP7?issuepage=20) Co dokładnie im się nie podobało, spis nie mówi. O podobnej prośbie pisze [kronika Kiełpina](https://adamzorib.github.io/kielpin/).
 
@@ -152,13 +156,11 @@ We wrześniu 1849 roku sejm w Berlinie wydrukował spis próśb. Pod numerem 3
 
 W 1857 roku majątek miał Eduard Burghalter. We wrześniu ożenił się i razem z żoną Henriette dał o tym ogłoszenie w gazecie w Magdeburgu. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
 
-### Chłopi wychodzą na pola
-
-Około 1840 roku gospodarze zaczęli budować się poza wsią, bliżej swoich pól. Najwięcej osiadło na kolonii Sockel. Do starych zagród we wsi wprowadzali się robotnicy i rzemieślnicy. [41](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1905 roku na Sockel mieszkały 402 osoby. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
-
 ### Friedrich Plonski
 
 W lipcu 1866 roku na liście rannych z wojny z Austrią był żołnierz z Polnicy, Friedrich Plonski. Przy nazwisku stało tylko tyle: „rana i lazaret jeszcze nieznane”. [24](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156) Co się z nim stało, nie wiemy.
+
+### Dziewięćset mieszkańców
 
 W grudniu 1867 roku wieś liczyła 851 mieszkańców, a cztery lata później 900. [60](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Większość stanowili katolicy. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
 
@@ -210,13 +212,13 @@ Latem 1887 roku botanik Robert Caspary z Królewca zbadał około 120 jezior i
 
 Na tym skończył. Łódź i ludzi odesłał wozem do Chojnic. Sam poszedł pieszo, ponad dziesięć kilometrów. [84](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=104) Dwa dni później zginął w wypadku. [85](https://archive.org/details/kpbc.umk.pl.576_konitz_konigliches_1889_210154/page/n3) Pół wieku po nim lobelie z okolicy Polnicy zachwalał kalendarz.
 
-### Co dwudziesty
-
-Karl Kaerger zbadał, ile osób z każdej wsi wyjeżdża co roku na roboty do Saksonii. W 1890 roku wydał o tym książkę. Przy Polnicy zapisał 53 osoby. Wieś miała 1022 mieszkańców, więc wyjeżdżał mniej więcej co dwudziesty. [79](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
-
 ### Nawóz na spółkę
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Polnicę połączono z [Sąpolnem](https://adamzorib.github.io/sapolno/), [Konarzynami](https://adamzorib.github.io/konarzyny/) i [Mielnem](https://adamzorib.github.io/konarzyny/#tyfus1878). Zastępcą przewodniczącego został administrator Flöhrke z Polnicy. Administrator prowadził majątek za właściciela. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+### Na roboty do Saksonii
+
+Karl Kaerger zbadał, ile osób z każdej wsi wyjeżdża co roku na roboty do Saksonii. W 1890 roku wydał o tym książkę. Przy Polnicy zapisał 53 osoby. Wieś miała 1022 mieszkańców, więc wyjeżdżał mniej więcej co dwudziesty. [79](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Listonosz w płonącym domu
 
@@ -272,7 +274,7 @@ Kilka dni później pastor Grase z Człuchowa dał do gazety ogłoszenie: „Pi
 
 **Pilna prośba** Ogłoszenie pastora Grasego w gazecie z Grudziądza, maj 1895 roku. Prosi o szybką pomoc dla pogorzelców z Polnicy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_112_257342/page/n3)
 
-### Drugie miejsce
+### Konkurs małych gospodarstw
 
 Latem 1895 roku pierwszy raz urządzono w powiecie konkurs dla małych gospodarstw, najwyżej do pięćdziesięciu hektarów. Zgłosiło się dwudziestu czterech właścicieli. Lawrenz z Polnicy dostał 72 punkty i był drugi. Wygrał Klatte z [Kołdowa](https://adamzorib.github.io/koldowo/). W całym powiecie najbardziej chwalono świnie. Komisja objechała wcześniej trzy inne powiaty i uznała, że człuchowski jest pod tym względem najlepszy. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
@@ -286,6 +288,32 @@ Jedenaście dni później ta sama gazeta wszystko odwołała. Nikt na nikogo nie
 
 Gazeta z Grudziądza odwołuje opowieść o napadzie, 29 września 1897 roku. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
+### Jabłka pocztą
+
+W grudniu 1897 roku dwór w Polnicy ogłosił w gazecie, że wysyła jabłka. Paczka kosztowała trzy marki razem z opakowaniem i opłatą pocztową. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n9/mode/1up)
+
+### Trzy minuty z Człuchowem
+
+We wrześniu 1898 roku gazeta z Grudziądza napisała, że z Polnicy można już zadzwonić do Człuchowa, [Przechlewa](https://adamzorib.github.io/przechlewo/) i ponad trzydziestu innych miejscowości. Rozmawiało się z miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) Kto miał telefon w 1942 roku, piszemy dalej.
+
+### Włamanie do gospody
+
+W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Polnicy. Wszedł przez okno i opróżnił kasę w sklepie. Potem poszedł do sypialni starych rodziców gospodzkiego. Wyciągnął im spod poduszki oszczędności, przeszukał ubrania matki i wyszedł drzwiami. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1) Czy go złapano, nie wiemy.
+
+### Kolej przez Polnicę
+
+O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1)
+
+W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Soßno to najpewniej folwark Zoßnow koło Sąpolna, dziś Czosnowo. [162](https://www.openstreetmap.org/node/692621591) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej).
+
+1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Od 1 listopada pociągi zabierały też podróżnych. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
+
+W nocy na 8 września 1902 roku w tutejszej karczmie pokłócili się dwaj robotnicy. Jeden, z Rosji, pracował przy budowie kolei. Zranił drugiego nożem i ten wkrótce zmarł. Sprawca uciekł. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_213_164142/page/n1) Czy go złapano, nie wiemy.
+
+### Jemioła dla muzeum
+
+Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
+
 ### Ksiądz senator
 
 Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [70](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W styczniu 1902 roku stanął też na czele nowej kasy oszczędności i pożyczek. Kasa miała także tanio kupować to, co potrzebne w gospodarstwie, i dobrze sprzedawać plony. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLG5GAZ2HHX6OW3TJ36QPA542QSMMINF?issuepage=37) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
@@ -295,28 +323,6 @@ Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 
 Opis dekretu w książce Konstantego Kościńskiego z 1909 roku. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 Potem wyjechał do Gdańska. Był tam proboszczem i przez trzynaście lat senatorem Wolnego Miasta. Zmarł w 1934 roku. [35](https://de.wikipedia.org/wiki/Anton_Sawatzki) Rok wcześniej, gdy do władzy w Gdańsku doszli naziści, złożył mandat. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
-
-### Jabłka pocztą
-
-W grudniu 1897 roku dwór w Polnicy ogłosił w gazecie, że wysyła jabłka. Paczka kosztowała trzy marki razem z opakowaniem i opłatą pocztową. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_289_264830/page/n9/mode/1up)
-
-Sam dwór często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
-
-### Trzy minuty z Człuchowem
-
-We wrześniu 1898 roku gazeta z Grudziądza napisała, że z Polnicy można już zadzwonić do Człuchowa, [Przechlewa](https://adamzorib.github.io/przechlewo/) i ponad trzydziestu innych miejscowości. Rozmawiało się z miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy do aparatu. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) Kto miał telefon w 1942 roku, piszemy dalej.
-
-### Pod poduszką
-
-W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Polnicy. Wszedł przez okno i opróżnił kasę w sklepie. Potem poszedł do sypialni starych rodziców gospodzkiego. Wyciągnął im spod poduszki oszczędności, przeszukał ubrania matki i wyszedł drzwiami. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1) Czy go złapano, nie wiemy.
-
-### Pociąg i drugi kościół
-
-O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Soßno to najpewniej folwark Zoßnow koło Sąpolna, dziś Czosnowo. [162](https://www.openstreetmap.org/node/692621591) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W nocy na 8 września w tutejszej karczmie pokłócili się dwaj robotnicy. Jeden, z Rosji, pracował przy budowie kolei. Zranił drugiego nożem i ten wkrótce zmarł. Sprawca uciekł. [159](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_213_164142/page/n1) Czy go złapano, nie wiemy. Od 1 listopada pociągi zabierały też podróżnych. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
-
-### Jemioła dla muzeum
-
-Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gdańsku okaz jemioły o drobnych liściach. Rosła w lesie koło Polnicy, w oddziale 87. W tej części prowincji zdarzała się na sosnach. Pod Gdańskiem nikt jej nie znalazł. [37](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=411)
 
 ### Spadek, którego nie było
 
@@ -342,6 +348,10 @@ Gazeta podkreśliła, że robotnicy byli z Galicji. Tak nazywano ziemie dawnej 
 
 W 1938 roku w Polnicy był zakład materiałów budowlanych. Po Auguście von Piotrowskim przejęła go Eva von Piotrowski z Człuchowa. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PY3YC47G5XEN4KHPXCIAEMCWTJMX67E?issuepage=15) August, fabrykant z Człuchowa, wpisał tę firmę w maju 1921 roku. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) Czy kupił dawną fabrykę twardej cegły, nie wiemy.
 
+### Kościół ewangelicki
+
+Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+
 ### Stare kafle
 
 Na początku stycznia 1911 roku gazeta napisała, że w Polnicy znaleziono stare kafle. Miały wypukłe ozdoby w stylu baroku, podobne do rzeźby w drewnie. Według gazety pochodziły z czasów wojny siedmioletniej, czyli z lat 1756–1763. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5) Gdzie dokładnie je znaleziono, gazeta nie podała.
@@ -359,6 +369,10 @@ Po polsku: w Polnicy niedawno stare kafle. Dalej jest o broni znalezionej w C
 Po polsku: z kampanii wyborczej. Friedland to Debrzno, a „Pfarrer Hundrieser aus Pollnitz” to proboszcz z Polnicy. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
 
 Dwa lata później ksiądz Hundrieser był już w Debrznie. Od stycznia 1914 roku uczył tam religii. [99](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) W lutym 1945 roku radzieccy żołnierze zastrzelili w [Debrznie](https://adamzorib.github.io/debrzno/#proboszcz1945) proboszcza Pawła Hundriesera. [100](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) Najpewniej we wszystkich trzech wiadomościach chodzi o tego samego księdza.
+
+### Dwór zmienia właścicieli
+
+Dwór w Polnicy często zmieniał właścicieli. W 1876 roku poszedł za 86 500 marek. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81660323/page/n2/mode/1up) Około 1906 roku Peter Lemanczyk dał za niego 105 tysięcy. W styczniu 1912 roku sprzedał go za 220 tysięcy, ponad dwa razy drożej. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
 
 ### Listy strat
 
@@ -400,15 +414,15 @@ Po pierwszej wojnie światowej niedaleko stąd zaczynała się Polska. W poblis
 
 Werner Ammelt miał majątek Adlig Pollnitz, dziś Polniczkę. W 1921 roku stał też na czele spółdzielni handlowej z siedzibą w Człuchowie. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) 27 kwietnia 1926 roku, o 17.35, sąd w [Człuchowie](https://adamzorib.github.io/czluchow/) ogłosił jego upadłość. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55DBLXMUSCXSWRVPQ43CPB4RJCSGGCZO?issuepage=24) Cztery miesiące później [upadła też spółdzielnia](https://adamzorib.github.io/czluchow/#spoldzielnie1926). [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) Czy wtedy nadal nią kierował, nie wiemy.
 
-W lutym 1930 roku Ammelt nie był już właścicielem majątku. Do podziału zostały 3432 marki. Dług wynosił ponad 462 tysiące. Prawie 10 tysięcy należało się tym, którym prawo dawało pierwszeństwo. Zabrakło więc nawet dla nich. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HF3E5RN43F2A22KYOMZKLDNBLJL6AK54?issuepage=16) Sprawę zamknięto 2 kwietnia 1930 roku. Ammelt mieszkał już w Lubece. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F6ZV2FIKXBDVG6CVUK2KP2ZQXEGW7Y57?issuepage=20) Kto wziął po nim majątek, ogłoszenia nie mówią.
+W lutym 1930 roku Ammelt nie był już właścicielem majątku. Do podziału zostały 3432 marki. Dług wynosił ponad 462 tysiące. Prawie 10 tysięcy należało się tym, którym prawo dawało pierwszeństwo. Zabrakło więc nawet dla nich. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HF3E5RN43F2A22KYOMZKLDNBLJL6AK54?issuepage=16) Sprawę zamknięto 2 kwietnia 1930 roku. Ammelt mieszkał już w Lubece. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F6ZV2FIKXBDVG6CVUK2KP2ZQXEGW7Y57?issuepage=20) Według późniejszych opracowań majątek miał od 1927 roku Franz Zawadzki. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ![3432 marki i 38 fenigów](assets/u_ammryc1930.webp)
 
 Tyle zostało do podziału po upadłości Wernera Ammelta. Niżej stoją długi, w sumie ponad 462 tysiące. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HF3E5RN43F2A22KYOMZKLDNBLJL6AK54?issuepage=16)
 
-### 200 dzieci
+### Dwie szkoły w 1927 roku
 
-W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W wykazie szkół nazwę wsi wydrukowano z błędem.
+W 1927 roku do szkoły katolickiej chodziło 152 dzieci, do ewangelickiej 48. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
 ### Wycieczka do karczmy na granicy
 
@@ -418,7 +432,7 @@ W Chojnicach trzymano go dwa dni i dokładnie przesłuchano. Potem wrócił do
 
 Polska gazeta napisała 13 czerwca o niemieckiej karczmie przy szosie z Chojnic do Konarzyn. Od polskiej strony była zabita deskami. Tydzień wcześniej Niemcy, którzy pili tam piwo, mieli zrobić awanturę i rzucać kamieniami w polskich strażników. [163](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) Nazwy karczmy gazeta nie podała. W opisie drogi jest ona za Brdą, tuż przed Ciecholewami. Karczma Poggenkrug stała bliżej Chojnic, więc to najpewniej inne miejsce.
 
-### Siedemdziesięcioro słuchaczy
+### Zebranie socjaldemokratów
 
 W kwietniu 1932 roku, najpewniej szóstego, przyjechał do Polnicy pociągiem mówca socjaldemokratów. Wieczorem słuchało go siedemdziesięciu mężczyzn i kobiet. Opisał ich w swojej gazecie: „uważni i wdzięczni słuchacze”. Pisał, że partia musi jeździć na wieś dużo częściej, nie tylko przed wyborami. Zauważył też, że ludzi na zebraniach prawie nie stać już na piwo. Radził pokazywać im dobre filmy. Potem pojechał do [Sąpolna](https://adamzorib.github.io/sapolno/). [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OSLV4KOUF5GCSWQKQ5ZMOX7KPPK5BAYJ?issuepage=5)
 
@@ -430,7 +444,7 @@ Na południe od wsi leży małe jezioro. Niemcy nazywali je Kleiner Lodzinsee. K
 
 Opis jeziorka koło Polnicy w kalendarzu na 1938 rok. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n101/mode/1up)
 
-### Dziewięć miesięcy za krzyż dla matek
+### Skazany za kpiny z krzyża dla matek
 
 Hitler ustanowił krzyż dla niemieckich matek, które miały dużo dzieci. Mieszkaniec Polnicy z tego kpił. W sierpniu 1939 roku sąd nadzwyczajny w Pile skazał go za to na dziewięć miesięcy więzienia. Podała to polska gazeta, za gazetami z Niemiec. [164](https://archive.org/details/kpbc.umk.pl.publikacja39189_186365/page/n3) Sądy nadzwyczajne karały przeciwników nazistów. Nazwiska skazanego gazeta nie podała.
 
@@ -452,11 +466,19 @@ Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antonieg
 
 Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej opowiedziała o nich córka dawnej gospodyni Zawadzkich. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
+### Zaginieni z Volkssturmu
+
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Jest na niej sześciu mężczyzn z Polnicy, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Johann Sawallisch i Max Sülz, robotnicy Aloys Müller i Willi Schmidt, robotnik rolny Josef Polom i przedsiębiorca budowlany Josef Wetzel. Najmłodszy miał 35 lat, najstarszy był przed sześćdziesiątką. [69](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · „Taki cichy zakątek”
 
-### Siedem razy inaczej
+### Podkłady i kontyngenty
+
+W maju 1946 roku przyjechał w te strony z Wileńszczyzny dawny kolejarz. W Polnicy zaczął wyrabiać podkłady pod tory, a potem przepracował w tartaku 38 lat. Z żoną, którą poznał na weselu w Rzeczenicy, prowadził jeszcze dwanaście hektarów. W 2000 roku mieszkali w Przechlewie. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
+„Na własnej skórze przeżyłem kolektywizację”, wspominał w 2000 roku. Małżeństwo nie chciało oddawać kontyngentów, czyli obowiązkowych dostaw dla państwa, ani wstąpić do spółdzielni. Jak opowiadał, Urząd Bezpieczeństwa zamknął go za to na cztery miesiące w Potulicach. Roku nie podał. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+
+### Tartaki, młyn i piekarnie dla państwa
 
 Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [168](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up) Polnicę zapisano tam na siedem sposobów: Polnica, Polnice, Polica, Polinica, Polincz, Polnicz i Polmice. [165](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n7/mode/1up) [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up) [168](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up)
 
@@ -472,17 +494,17 @@ We wrześniu 1947 roku mieszkały w Polnicy 73 rodziny polskie i 9 ukraiński
 
 W sierpniu 1948 roku ogłoszono nowe, polskie nazwy osad, które należały do Polnicy. Aschenberg stał się Grzybową Górą, Seeberg Zajączkowem Polnickim, a Niederung Nizinami Polnickimi. Sockel nazwano Koloniami Polnickimi. [45](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
-### Podkłady i kontyngenty
-
-W maju 1946 roku przyjechał w te strony z Wileńszczyzny dawny kolejarz. W Polnicy zaczął wyrabiać podkłady pod tory, a potem przepracował w tartaku 38 lat. Z żoną, którą poznał na weselu w Rzeczenicy, prowadził jeszcze dwanaście hektarów. W 2000 roku mieszkali w Przechlewie. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
-
-„Na własnej skórze przeżyłem kolektywizację”, wspominał w 2000 roku. Małżeństwo nie chciało oddawać kontyngentów, czyli obowiązkowych dostaw dla państwa, ani wstąpić do spółdzielni. Jak opowiadał, Urząd Bezpieczeństwa zamknął go za to na cztery miesiące w Potulicach. Roku nie podał. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
-
-### Od 6 stycznia do 1 kwietnia
+### Narzeczeni z Wileńszczyzny
 
 Najpóźniej w styczniu 1951 roku przyjechał do Polnicy rolnik z [Olszanowa](https://adamzorib.github.io/olszanowo/), rodem z Wileńszczyzny. „Miałem już 28 lat i chciałem założyć rodzinę”, wspominał po pół wieku. Kolega powiedział mu, że zna tu odpowiednią pannę. Ona też była z Wileńszczyzny. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
 
 „Okres narzeczeństwa trwał dokładnie od 6 stycznia do 1 kwietnia 1951 r.”, powiedziała żona po pięćdziesięciu latach. Po ślubie zamieszkali w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/), a w 1963 roku kupili gospodarstwo w Rzeczenicy. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
+
+### Ksiądz, który kopał piłkę
+
+13 marca 1962 roku do Polnicy przyszedł ksiądz Szczepan Kopacz. Pochodził spod Wadowic i chodził do tego samego gimnazjum co Karol Wojtyła. Rok później przyjechał biskup Ignacy Jeż. Był to pierwszy taki przyjazd po wojnie. Do bierzmowania stanęło 300 osób, dzieci i starsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+
+Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Na tutejszym cmentarzu leży tylko jeden z jego poprzedników, Józef Landmann. Był tu od 1914 do 1941 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 ### Tartak na medal
 
@@ -496,15 +518,13 @@ W maju 1969 roku traktorzysta z Kiełpina został po pracy na zabawie w Poln
 
 W niedzielę 30 sierpnia 1970 roku otwarto nową szkołę. Około czterystu dzieci uczyło się dotąd „w ciasnocie i złych warunkach”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) Kierownikiem był Edmund Kłoskowski. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581) W 1971 roku w koszalińskim konkursie uznano nową szkołę za jeden z najlepiej i najstaranniej wykonanych budynków. Nagrody dostali kierownicy robót, majstrowie i brygadziści. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71078) Jednym z absolwentów szkoły w Polnicy był Roman Krzyżelewski. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432) W 2003 roku został dowódcą Marynarki Wojennej. [56](https://pl.wikipedia.org/wiki/Roman_Krzyżelewski)
 
-### Lekarz bliżej
+### Ośrodek zdrowia
 
 Pod koniec 1970 roku w Polnicy miał ruszyć ośrodek zdrowia. Chodziło o to, żeby chorzy ze wsi mieli bliżej do lekarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70643)
 
 ### Mistrzowie przepisów
 
-W 1972 roku młodzież z Polnicy wygrała wojewódzki konkurs ze znajomości przepisów drogowych. Startowało 169 kół. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836) Rok wcześniej strażacy z Polnicy mieli dostać sztandar. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
-
-W grudniu 1972 roku gazeta podała wyniki konkursu na najlepsze wiejskie kluby w województwie. Stanęło do niego 350 klubów, w tym 226 prowadzonych przez przedsiębiorstwo „Ruch”. Klub „Ruchu” z Polnicy zajął trzecie miejsce w swojej grupie. Liczyło się to, co klub robi dla wsi, zajęcia dla mieszkańców i porządek w środku. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439)
+W 1972 roku młodzież z Polnicy wygrała wojewódzki konkurs ze znajomości przepisów drogowych. Startowało 169 kół młodzieżowych. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836)
 
 ### Kreda spod łąki
 
@@ -514,11 +534,9 @@ W lutym 1972 roku gazeta pisała o nowej kopalni. Pod łąką, na głębokoś
 
 Latem 1972 roku w opuszczonej leśniczówce Trzosnowo koło wsi mieszkał z przyjaciółmi turysta z Krakowa. „Chyba nigdzie w Polsce nie znalazłoby się takiego cichego zakątka”, powiedział. Kilka razy zabłądzili w lesie. To też mu się podobało. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
 
-### Ksiądz, który kopał piłkę
+### Klub „Ruchu”
 
-13 marca 1962 roku do Polnicy przyszedł ksiądz Szczepan Kopacz. Pochodził spod Wadowic i chodził do tego samego gimnazjum co Karol Wojtyła. Rok później przyjechał biskup Ignacy Jeż. Był to pierwszy taki przyjazd po wojnie. Do bierzmowania stanęło 300 osób, dzieci i starsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
-
-Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Na tutejszym cmentarzu leży tylko jeden z jego poprzedników, Józef Landmann. Był tu od 1914 do 1941 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
+W grudniu 1972 roku gazeta podała wyniki konkursu na najlepsze wiejskie kluby w województwie. Stanęło do niego 350 klubów, w tym 226 prowadzonych przez przedsiębiorstwo „Ruch”. Klub „Ruchu” z Polnicy zajął trzecie miejsce w swojej grupie. Liczyło się to, co klub robi dla wsi, zajęcia dla mieszkańców i porządek w środku. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439)
 
 ### Goście od Matysiaków
 
@@ -550,7 +568,9 @@ Pod koniec sierpnia skończyła się umowa z tą firmą. Budynek zamknięto. W�
 
 Pod koniec października 2002 roku wybierano wójta i radnych. W Polnicy głosowało tylu ludzi, że w urnie zabrakło miejsca. „Trzeba było dowozić drugą”, napisała gazeta. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
-W tym samym numerze gazeta opisała szkołę w Polnicy. Uczyło się w niej 208 dzieci i trzydzieści maluchów z zerówki. Niektóre dojeżdżały z [Kiełpina](https://adamzorib.github.io/kielpin/), Kiełpinka i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Od 1970 roku szkoła nosi imię Józefa Wybickiego, autora słów hymnu. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) Należała do stowarzyszenia miłośników Mazurka Dąbrowskiego. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
+### Szkoła imienia Wybickiego
+
+Pod koniec października 2002 roku gazeta opisała szkołę w Polnicy. Uczyło się w niej 208 dzieci i trzydzieści maluchów z zerówki. Niektóre dojeżdżały z [Kiełpina](https://adamzorib.github.io/kielpin/), Kiełpinka i [Czarnoszyc](https://adamzorib.github.io/czarnoszyce/). Od 1970 roku szkoła nosi imię Józefa Wybickiego, autora słów hymnu. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) Należała do stowarzyszenia miłośników Mazurka Dąbrowskiego. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
 ### 45 godzin internetu
 
@@ -558,7 +578,7 @@ W maju 2004 roku gazeta napisała o trzech nowych komputerach w bibliotece w
 
 ### Stary silnik, nowa kabina
 
-Na początku 2005 roku wrócił z remontu wóz strażaków, jelcz. Ze starego zostały tylko podwozie i silnik. W dawnej kabinie mieściły się cztery osoby, w nowej sześć. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
+W 1971 roku strażacy z Polnicy mieli dostać sztandar. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042) Na początku 2005 roku wrócił z remontu ich wóz, jelcz. Ze starego zostały tylko podwozie i silnik. W dawnej kabinie mieściły się cztery osoby, w nowej sześć. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 ### Sala, na którą czekano
 
@@ -566,13 +586,13 @@ Kiedy w 1970 roku otwierano szkołę, kierownik budowy obiecywał, że za rok 
 
 Salę odebrano 23 stycznia 2008 roku. Ma 48 metrów długości i 24 metry szerokości. Na widowni jest 170 miejsc. Budowa kosztowała 4,5 miliona złotych. Tablice do koszykówki opuszcza się pilotem. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
-### Równe ramki
+### Rysownik Edward Lutczyn w bibliotece
 
 W kwietniu 2008 roku gazeta opisała spotkanie w bibliotece w Polnicy. Do uczniów piątej klasy przyjechał Edward Lutczyn, rysownik, który zilustrował ponad 130 książek. Studiował elektrotechnikę na Akademii Górniczo-Hutniczej. Czy takie studia przydają się rysownikowi? „Przynajmniej ramki wokół moich rysunków są równe”, odpowiedział. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
 
 Opowiadał, że rysuje od trzeciego roku życia. Talent to według niego tylko pięć procent, reszta to praca. Żeby zrobić dobre ilustracje, czasem trzeba przeczytać książkę dziesięć razy. Jeden rysunek powstaje od tygodnia do dziesięciu dni. Niektórzy uczniowie mogli nawet narysować słonia i podpisać się razem z gościem. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
 
-### Brakowało tylko kobiet
+### Klub bokserski
 
 W październiku 2008 roku w Polnicy powstał klub bokserski. 24 stycznia 2009 roku zaprosił do hali na pierwszą galę. Zapowiedziano 25 walk. Założyciele mówili gazecie, że w klubie brakuje na razie tylko kobiet. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) Pod koniec roku był to jedyny klub bokserski w powiecie. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W grudniu 2010 roku w tej samej hali walczyła już dziewczyna z polnickiego klubu. Wygrała przed czasem. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
 
@@ -588,7 +608,7 @@ Myśliwy mówił, że łosie tu nie żyją i że o takim przypadku słyszy pie
 
 Myśliwi uznali, że to był daniel. We wsi była hodowla tych zwierząt i jeden mógł z niej uciec. Rowerzysta nie ustąpił. „To nie był daniel”, odpowiedział. Zwierzę miało, jak mówił, „twarz kota” i małe uszy. Sprawdził w internecie i najbardziej przypominało mu pumę. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82418) W ostatnim numerze roku gazeta napisała: „Czy i co zobaczył nie wiadomo do dziś”. [174](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
 
-### Osiedle „Ameryka”
+### Sołectwo w 2010 roku
 
 W lipcu 2010 roku gazeta opisała sołectwo Polnica. Zameldowanych było 1280 osób: 894 w samej wsi, 171 w Sokolu, 152 w Polniczce, 52 w Grzybowie, dziewięć w Gostudnie i dwie w Jeziornie. Sołtys Ireneusz Niegrzybowski był na urzędzie od dziewiętnastu lat. Większość ludzi żyła z drewna. Sam tartak zatrudniał 140 osób. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
@@ -650,8 +670,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1849** — Prośba Kuscha i towarzyszy w sejmie. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SUSYT7MGMKWDI52XMTHDZC4X3OYFZBP7?issuepage=20)
 
-**IX 1857** — Ślub właściciela majątku w gazecie. [23](https://www.digitale-sammlungen.de/de/view/bsb10487684?page=834)
-
 **9 IX 1864** — W majątku rodzi się Johannes Hoefer, późniejszy doktor. [72](https://www.digitale-sammlungen.de/de/view/bsb11645657?page=50)
 
 **VII 1866** — Friedrich Plonski na liście rannych. [24](https://www.digitale-sammlungen.de/de/view/bsb10486496?page=156)
@@ -676,25 +694,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 VII 1892** — Płoną trzy stodoły i sześć budynków dla zwierząt. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_176_245928/page/n2)
 
-**I 1895** — Dwór sprzedaje masło pocztą aż do Kolonii. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EOR2C43VCOB2ERJKYERCQUIA36CVI35V?issuepage=8)
-
-**28 III 1895** — Nauczyciel Schütt mówi na naradzie o kłamaniu dzieci. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_076_257306/page/n5)
-
 **6 V 1895** — Płonie pięć zagród. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_110_257340/page/n1)
-
-**VIII 1895** — Lawrenz drugi w konkursie gospodarstw. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 **29 IX 1897** — Gazeta odwołuje opowieść o napadzie na szosie. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_228_264750/page/n1/mode/1up)
 
 **30 IX 1898** — Gazeta: z Polnicy można już zadzwonić do Człuchowa. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
-**X 1898** — Włamanie do gospody Zandera. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1)
-
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
 **1 XI 1902** — Zaczyna się ruch pasażerów. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
-
-**XII 1903** — Wdowa dostaje cudzą paczkę z książeczką oszczędnościową. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4)
 
 **26 III 1905** — Polnica i Kiełpin odłączają się od Przechlewa. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -706,11 +714,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **lato 1910** — Zapowiedź własnej parafii ewangelickiej. [113](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
 
-**I 1911** — Gazeta pisze o starych kaflach z Polnicy. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
-
 **27 IX 1911** — Kamień węgielny kościoła ewangelickiego. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6)
 
 **28 XII 1911** — Proboszcz Hundrieser otwiera w Debrznie zebranie wyborcze. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
+
+**I 1912** — Lemanczyk sprzedaje dwór za 220 tysięcy marek. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_021_166507/page/n1/mode/1up)
 
 **31 X 1912** — Poświęcenie kościoła ewangelickiego. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
@@ -734,23 +742,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1942** — Około dwudziestu telefonów. [44](https://archive.org/details/rtb-1-aach-berlichingen)
 
-**V 1946** — Przyjeżdża z Wileńszczyzny człowiek, który przepracuje w tartaku 38 lat. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59934)
+**1945** — Radzieccy żołnierze śmiertelnie pobili Franza Zawadzkiego, właściciela Polniczki. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 **I–III 1947** — Tartaki, młyn i piekarnie na wykazach przedsiębiorstw, które przejmuje państwo. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [167](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n24/mode/1up)
 
 **14 IX 1947** — 73 rodziny polskie i 9 ukraińskich. [58](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**6 I 1951** — Mieszkanka Polnicy zaręcza się z rolnikiem z Olszanowa. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
-
 **13 III 1962** — Przychodzi ksiądz Szczepan Kopacz. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
 **IV 1965** — Pochwała dla tartaku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65806)
 
-**V 1969** — „Ursus” wraca z zabawy. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69866)
-
 **30 VIII 1970** — Otwarcie nowej szkoły. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70581)
-
-**V 1971** — Zapowiedź sztandaru dla strażaków. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71042)
 
 **VI 1971** — Szkoła wyróżniona w konkursie na najlepiej wykonane budynki. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71078)
 
@@ -758,41 +760,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1972** — Młodzież wygrywa konkurs o przepisach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71836)
 
-**IX 1972** — Turysta z Krakowa chwali ciszę. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986)
-
-**XII 1972** — Klub „Ruchu” trzeci w swojej grupie w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439)
-
-**VI 2001** — Gazeta pisze o gospodyni, u której bywali aktorzy z programów o Matysiakach. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
-
 **VII 2001** — Strażacy z Polnicy walczą z powodzią w Gdańsku. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 **III 2002** — Czterdzieści lat księdza Kopacza we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
-
-**III 2002** — Gazeta o garncarzu z Sokola, który uczy dzieci lepić z gliny. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67393)
 
 **9 IX 2002** — Ośrodek zdrowia znów przyjmuje chorych. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **27 X 2002** — W wyborach brakuje miejsca w urnie. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67432)
 
-**V 2004** — Trzy komputery w bibliotece. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
-
-**II 2005** — Gazeta pisze o wyremontowanym wozie strażaków. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
-
 **20 X 2006** — Szkoła dostaje sztandar. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
 
 **23 I 2008** — Odbiór sali gimnastycznej. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493)
 
-**IV 2008** — Gazeta opisuje spotkanie piątej klasy z rysownikiem Edwardem Lutczynem. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82504)
-
 **X 2008** — Powstaje klub bokserski. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
-
-**II 2009** — Myśliwy spotyka klępę koło Polnicy. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82343)
-
-**VII 2009** — Rowerzysta opowiada o dziwnym zwierzęciu na drodze do Polnicy. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
 
 **VII 2010** — Gazeta opisuje sołectwo: 1280 osób w sześciu miejscowościach. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
-**17 XII 2010** — Koń Goliat ucieka z bryczką spod Polnicy do Człuchowa. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666)
+**2017** — Drugi kościół, świętego Józefa, w rejestrze zabytków. [66](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ## Liczby, nazwy, osoby
 
