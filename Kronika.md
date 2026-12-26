@@ -260,7 +260,7 @@ W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Po
 
 ### Pociąg i drugi kościół
 
-W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała [Brzeźno](https://adamzorib.github.io/brzezno/), a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
@@ -485,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1906** — Gazeta pisze o awanturze robotników ze żwirowni na stacji. [105](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
 
 **IV 1910** — Gazeta pisze o dużym cmentarzysku z pradziejów. [106](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_096_165121/page/n5)
+
+**lato 1910** — Zapowiedź własnej parafii ewangelickiej. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5)
 
 **I 1911** — Gazeta pisze o starych kaflach z Polnicy. [103](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_I_004_165996/page/n5)
 
@@ -1006,6 +1008,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
    Spotkanie mikołajkowe w Polnicy i paczki dla dzieci — Tekst rozpoznany maszynowo · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 232, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) · DE  
+   Minister wybiera trasę kolei z Polnicy do Przechlewa — Odczyt ze skanu · XII 2026
+
+112. [„Die Presse”, Toruń, nr 150, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) · DE  
+   Zapowiedź osobnej parafii ewangelickiej w Polnicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
