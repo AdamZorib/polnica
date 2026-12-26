@@ -260,7 +260,7 @@ Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gda
 
 ![„Aus der Wahlbewegung”](assets/u_wiec1911.webp)
 
-Po polsku: z walki przed wyborami. Friedland to Debrzno, a „Pfarrer Hundrieser aus Pollnitz” to proboszcz z Polnicy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
+Po polsku: z kampanii wyborczej. Friedland to Debrzno, a „Pfarrer Hundrieser aus Pollnitz” to proboszcz z Polnicy. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
 
 Dwa lata później ksiądz Hundrieser był już w Debrznie. Od stycznia 1914 roku uczył tam religii. [98](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) W lutym 1945 roku radzieccy żołnierze zastrzelili w [Debrznie](https://adamzorib.github.io/debrzno/#proboszcz1945) proboszcza Pawła Hundriesera. [99](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) Najpewniej we wszystkich trzech wiadomościach chodzi o tego samego księdza.
 
