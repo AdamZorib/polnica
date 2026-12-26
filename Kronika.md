@@ -126,6 +126,12 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Młyn w lesie
+
+W 1842 roku urząd wydrukował listę odszkodowań za pożary. Jest na niej Michael Klemp, właściciel młyna w Rögnitz. Spłonęły mu dom, dwa budynki dla zwierząt, młyn i domek w ogrodzie. Przyznano mu 480 talarów. [148](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up)
+
+Na mapie z 1940 roku Alt Rögnitz leży w lesie, niecałe trzy kilometry na północny wschód od Polnicy. [43](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2270_Pollnitz_1940_300dpi_AMPG.jpg) To dzisiejsza Stara Rogoźnica. Kiedy młyn spłonął i czy go odbudowano, nie wiemy.
+
 ### Sprawy rodzinne
 
 W czerwcu 1849 roku pan Schwenke wystawił majątek na sprzedaż. Powód: „zaszłe sprawy rodzinne”. Oddawał las, łąki, młyn wodny, karczmę, cegielnię i piec do smoły. Do tego całe tegoroczne żniwa. Na początek wystarczyło 5–6 tysięcy [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
@@ -298,7 +304,7 @@ W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Po
 
 ### Pociąg i drugi kościół
 
-O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Podróżnych miały zabierać od 1 listopada. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
@@ -556,6 +562,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1823** — Szkoła w Polnicy zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
+**1842** — Odszkodowanie za spalony młyn w Rögnitz, dziś Starej Rogoźnicy. [148](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up)
+
 **VI 1849** — Schwenke sprzedaje majątek. [22](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=1898)
 
 **IX 1849** — Prośba Kuscha i towarzyszy w sejmie. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SUSYT7MGMKWDI52XMTHDZC4X3OYFZBP7?issuepage=20)
@@ -599,6 +607,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1898** — Włamanie do gospody Zandera. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_244_259305/page/n1)
 
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
+
+**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
 
 **XII 1903** — Wdowa dostaje cudzą paczkę z książeczką oszczędnościową. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4)
 
@@ -1262,6 +1272,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [Königlich Preußischer Staats-Anzeiger, 5 VIII 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZOE2D2V6JOKMHHHIRI2HEEM27SDV7BWW?issuepage=11) · DE  
    spis spraw o pastwiska i wspólne grunty, ogłoszenie rejencji z 5 lipca 1867 roku — Odczyt ze skanu · XII 2026
+
+147. [Deutscher Reichsanzeiger, 28 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) · DE  
+   S. 28: zapowiedź. Od 1 listopada nowe stacje Sąpolno, Przechlewo i Nowa Wieś, a na dawniejszych także ruch osobowy. — Odczyt ze skanu · XII 2026
+
+148. [Amtsblatt der Regierung zu Marienwerder, 1842](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) · DE  
+   S. 100: lista odszkodowań za pożary. Właściciel młyna Michael Klemp z Rögnitz, 480 talarów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
