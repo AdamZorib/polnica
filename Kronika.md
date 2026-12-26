@@ -4,11 +4,13 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Karta, której nie ma
 
-Polnica leży w gminie [Człuchów](https://adamzorib.github.io/czluchow/), wśród lasów i jezior. Do 1945 roku nazywała się Pollnitz. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Kilometr dalej jest Polniczka. Kiedyś był to osobny majątek, Adlig Pollnitz, czyli Polnica Szlachecka. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html)
+Polnica leży w gminie Człuchów, wśród lasów i jezior. Do 1945 roku nazywała się Pollnitz. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Kilometr dalej jest Polniczka. Kiedyś był to osobny majątek, Adlig Pollnitz, czyli Polnica Szlachecka. [3](https://poewangelicku.pl/przewodnik/dziedzictwo/polniczka-cmentarz.html)
 
 ### Skorupy pod torem
 
 Na początku XX wieku budowano kolej z Człuchowa. Robotnicy wcięli się w Eichberg, wzgórze tuż za wsią. Odsłonili ziemię z czasów dawnych grodów, sprzed przyjścia Krzyżaków. Radca szkolny Lettau zebrał z niej skorupy naczyń, kości zwierząt i ząb wołu. Na wielu skorupach była ładna falista linia. Wszystko wysłał do muzeum w Gdańsku. [10](https://polona.pl/preview/4f9a3647-c6d0-495d-86cd-a246cb046044)
+
+Na tym samym wzgórzu były też groby. Na początku sierpnia 1902 roku gazeta napisała o dużym cmentarzysku z pradziejów. Popielnice już się rozpadły. Zebrano żelazne przedmioty: ostrza noży i groty włóczni. [157](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_180_164061/page/n4) Gdzie trafiły, nie wiemy.
 
 ![„Warstwa z czasów grodów”](assets/grodzisko1902.webp)
 
@@ -280,7 +282,7 @@ Gazeta z Grudziądza odwołuje opowieść o napadzie, 29 września 1897 roku.
 
 ### Ksiądz senator
 
-Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [69](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [69](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W styczniu 1902 roku stanął też na czele nowej kasy oszczędności i pożyczek. Kasa miała także tanio kupować to, co potrzebne w gospodarstwie, i dobrze sprzedawać plony. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLG5GAZ2HHX6OW3TJ36QPA542QSMMINF?issuepage=37) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ![Jak odłączono Polnicę](assets/parafia1905.webp)
 
@@ -304,7 +306,7 @@ W październiku 1898 roku ktoś włamał się w nocy do gospody Zandera w Po
 
 ### Pociąg i drugi kościół
 
-O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) Podróżnych miały zabierać od 1 listopada. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+O kolei przez Polnicę mówiono już w 1892 roku. Jesienią sejmik powiatowy postanowił zapytać o nią firmę Orenstein i Koppel. Miała to być mała, tania kolejka. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_251_246007/page/n4) W marcu 1896 roku spierano się, gdzie ma się zaczynać nowa kolej. Komisja wolała Brzeźno, a miasto Człuchów chciało ją mieć u siebie. Z Polnicy było w obie strony prawie równie daleko. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_075_257587/page/n1) W sierpniu 1899 roku komisja z Berlina i Gdańska oglądała miejsca, gdzie przyszła kolej miała przejść przez Brdę. W Polnicy zebrali się wtedy, na zaproszenie starosty, właściciele majątków i ludzie z gmin. [85](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_190_259435/page/n8) Na początku października gazeta podała, że minister wybrał nowszą trasę, z Polnicy przez miejsce zwane Soßno do Przechlewa. Miały tam być dwa najprostsze przystanki: w Soßno i przy drodze z [Sąpolna](https://adamzorib.github.io/sapolno/) na Giemły. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_232_259476/page/n4) Wcześniej tory chciano poprowadzić przez [Dąbrowę](https://adamzorib.github.io/dabrowa/#kolej). 1 września 1902 roku ruszyły pociągi. Na początku woziły tylko towary. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216) W nocy na 8 września w tutejszej karczmie pokłócili się dwaj robotnicy. Jeden, z Rosji, pracował przy budowie kolei. Zranił drugiego nożem i ten wkrótce zmarł. Sprawca uciekł. [158](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_213_164142/page/n1) Czy go złapano, nie wiemy. Od 1 listopada pociągi zabierały też podróżnych. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28) [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) Latem 1910 roku gazeta zapowiedziała, że Polnica dostanie własną parafię ewangelicką. Wieś miała tysiąc mieszkańców i mniej więcej co trzeci był ewangelikiem. Dotąd należeli do parafii w Człuchowie. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_150_165277/page/n5) 27 września 1911 roku przed południem położono kamień węgielny pod kościół dla ewangelików. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_232_166388/page/n6) Kościół poświęcono 31 października 1912 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html) Dziś należy do katolików. [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
 
 ### Jemioła dla muzeum
 
@@ -332,7 +334,7 @@ Gazeta podkreśliła, że robotnicy byli z Galicji. Tak nazywano ziemie dawnej 
 
 1 stycznia 1907 roku zaczęła działać firma „Westpreußische Hartsteinwerke Pollnitz”. „Hartstein” to twardy kamień, najpewniej cegła z piasku i wapna. Założyli ją dwaj właściciele ziemi: Ambrosius Janowitz z Deutsch Cekzin i Johannes Sawatzki z Polnicy. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVAD7QRDOOKLXYDGAV6ZX56V5I3FPDBE?issuepage=44) W sierpniu 1908 roku Janowitz był już jedynym właścicielem. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P6KLNIPTLFJGDJG2T4TL76VZKZ6M42XJ?issuepage=26)
 
-W 1938 roku w Polnicy był zakład materiałów budowlanych. Po Auguście von Piotrowskim przejęła go Eva von Piotrowski z Człuchowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PY3YC47G5XEN4KHPXCIAEMCWTJMX67E?issuepage=15) Czy to ta sama fabryka, nie wiemy.
+W 1938 roku w Polnicy był zakład materiałów budowlanych. Po Auguście von Piotrowskim przejęła go Eva von Piotrowski z Człuchowa. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PY3YC47G5XEN4KHPXCIAEMCWTJMX67E?issuepage=15) August, fabrykant z Człuchowa, wpisał tę firmę w maju 1921 roku. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) Czy kupił dawną fabrykę twardej cegły, nie wiemy.
 
 ### Stare kafle
 
@@ -383,6 +385,20 @@ Pół roku później Hermann Schülke z Gostudy jest na liście strat, wśród 
 ### Blisko granicy
 
 Po pierwszej wojnie światowej niedaleko stąd zaczynała się Polska. W pobliskiej Starej Rogoźnicy stała straż graniczna. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html)
+
+### Prąd na wspólny koszt
+
+4 listopada 1924 roku w Polnicy spisano statut spółdzielni. Miała zbudować we wsi sieć elektryczną, kupować prąd i rozdzielać go między członków. Miała też kupować i utrzymywać wspólne maszyny rolnicze. Sąd w Człuchowie wpisał ją 22 stycznia 1925 roku. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HC6TIRJWLMCAOWEHRRJCYDGCUB4MO4NC?issuepage=26) Kiedy sieć była gotowa, nie wiemy.
+
+### Długi dziedzica
+
+Werner Ammelt miał majątek Adlig Pollnitz, dziś Polniczkę. W 1921 roku stał też na czele spółdzielni handlowej z siedzibą w Człuchowie. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) 27 kwietnia 1926 roku, o 17.35, sąd w [Człuchowie](https://adamzorib.github.io/czluchow/) ogłosił jego upadłość. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55DBLXMUSCXSWRVPQ43CPB4RJCSGGCZO?issuepage=24) Cztery miesiące później [upadła też spółdzielnia](https://adamzorib.github.io/czluchow/#spoldzielnie1926). [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) Czy wtedy nadal nią kierował, nie wiemy.
+
+W lutym 1930 roku Ammelt nie był już właścicielem majątku. Do podziału zostały 3432 marki. Dług wynosił ponad 462 tysiące. Prawie 10 tysięcy należało się tym, którym prawo dawało pierwszeństwo. Zabrakło więc nawet dla nich. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HF3E5RN43F2A22KYOMZKLDNBLJL6AK54?issuepage=16) Sprawę zamknięto 2 kwietnia 1930 roku. Ammelt mieszkał już w Lubece. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F6ZV2FIKXBDVG6CVUK2KP2ZQXEGW7Y57?issuepage=20) Kto wziął po nim majątek, ogłoszenia nie mówią.
+
+![3432 marki i 38 fenigów](assets/u_ammryc1930.webp)
+
+Tyle zostało do podziału po upadłości Wernera Ammelta. Niżej stoją długi, w sumie ponad 462 tysiące. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HF3E5RN43F2A22KYOMZKLDNBLJL6AK54?issuepage=16)
 
 ### 200 dzieci
 
@@ -608,7 +624,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IX 1902** — Pierwsze pociągi towarowe. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357216)
 
-**1 XI 1902** — Zapowiedziany początek ruchu osobowego. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5RR36FDW7JJD7RGUKDDF657ROOBVWGVL?issuepage=28)
+**1 XI 1902** — Zaczyna się ruch pasażerów. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4)
 
 **XII 1903** — Wdowa dostaje cudzą paczkę z książeczką oszczędnościową. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X5RIGKZ3WMB7MVFLVWO3WI7BCNLZ66PX?issuepage=4)
 
@@ -636,7 +652,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1915** — W Gostudzie pali się gospodarstwo. Gospodarz jest na froncie. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2)
 
+**4 XI 1924** — Statut spółdzielni, która ma zbudować sieć elektryczną. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HC6TIRJWLMCAOWEHRRJCYDGCUB4MO4NC?issuepage=26)
+
 **1927** — Dwie szkoły i 200 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+**2 IV 1930** — Koniec sprawy upadłości dziedzica Wernera Ammelta. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F6ZV2FIKXBDVG6CVUK2KP2ZQXEGW7Y57?issuepage=20)
 
 **VI 1930** — Polacy zatrzymują na granicy sportowca z Polnicy. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2D6MIGZUEO4BGPEEWQP735KN5NZRE35G?issuepage=2)
 
@@ -738,6 +758,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Stelter** — leśniczy, teść fałszywego nauczyciela
 
 **Antoni Zawadzki (Anton Sawatzki)** — ksiądz i senator Gdańska, 1873–1934
+
+**Werner Ammelt** — dziedzic, upadłość w 1926 roku
 
 **Szczepan Kopacz** — proboszcz od 1962 roku
 
@@ -1278,6 +1300,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Amtsblatt der Regierung zu Marienwerder, 1842](https://archive.org/details/bub_gb_r8kDAAAAcAAJ/page/n249/mode/1up) · DE  
    S. 100: lista odszkodowań za pożary. Właściciel młyna Michael Klemp z Rögnitz, 480 talarów. — Odczyt ze skanu · XII 2026
+
+149. [Deutscher Reichsanzeiger, 24 III 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLG5GAZ2HHX6OW3TJ36QPA542QSMMINF?issuepage=37) · DE  
+   S. 37: wpis kasy oszczędności i pożyczek w Polnicy, cel i zarząd. — Odczyt ze skanu · XII 2026
+
+150. [Deutscher Reichsanzeiger, 11 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) · DE  
+   S. 33: wpis firmy Augusta von Piotrowskiego z 4 maja. — Odczyt ze skanu · XII 2026
+
+151. [Deutscher Reichsanzeiger, 3 II 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HC6TIRJWLMCAOWEHRRJCYDGCUB4MO4NC?issuepage=26) · DE  
+   S. 26: wpis spółdzielni od prądu i maszyn w Polnicy, cel i statut. — Odczyt ze skanu · XII 2026
+
+152. [Deutscher Reichsanzeiger, 19 VIII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CPXG5HXVDMBG4TO5SOYF6Y4ON6PF5G26?issuepage=17) · DE  
+   S. 17: zarząd spółdzielni handlowej z Człuchowa, na czele Werner Ammelt. — Odczyt ze skanu · XII 2026
+
+153. [Deutscher Reichsanzeiger, 13 IX 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KRCHNKO3YBHJE6UVKXXZPLMYBG35BXSE?issuepage=17) · DE  
+   S. 17: upadłość tej spółdzielni 2 września. — Odczyt ze skanu · XII 2026
+
+154. [Deutscher Reichsanzeiger, 4 V 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/55DBLXMUSCXSWRVPQ43CPB4RJCSGGCZO?issuepage=24) · DE  
+   S. 24: upadłość dziedzica Wernera Ammelta z 27 kwietnia. — Odczyt ze skanu · XII 2026
+
+155. [Deutscher Reichsanzeiger, 11 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HF3E5RN43F2A22KYOMZKLDNBLJL6AK54?issuepage=16) · DE  
+   S. 16: ostatni podział pieniędzy, ile jest i ile wynosi dług. — Odczyt ze skanu · XII 2026
+
+156. [Deutscher Reichsanzeiger, 24 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F6ZV2FIKXBDVG6CVUK2KP2ZQXEGW7Y57?issuepage=20) · DE  
+   S. 20: koniec sprawy 2 kwietnia, Ammelt mieszka w Lubece. — Odczyt ze skanu · XII 2026
+
+157. [„Die Presse”, Toruń, nr 180, 3 VIII 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_180_164061/page/n4) · DE  
+   Wiadomość z Chojnic z 30 lipca: cmentarzysko na wzgórzu Eichberg i żelazne przedmioty — Odczyt ze skanu · XII 2026
+
+158. [„Die Presse”, Toruń, nr 213, 11 IX 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_213_164142/page/n1) · DE  
+   Wiadomość z Chojnic z 8 września: zabójstwo w karczmie w Polnicy — Odczyt ze skanu · XII 2026
+
+159. [„Norddeutsche Allgemeine Zeitung”, 2 XI 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7K6JUDWXDDFJNJAWA2DHC73A25BVFEJ?issuepage=4) · DE  
+   S. 4: 1 listopada otwarto dla całego ruchu ostatni odcinek linii Człuchów–Słosinko, ze stacjami Sąpolno, Przechlewo i Nowa Wieś, oraz oba odcinki, które dotąd woziły tylko towar — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
