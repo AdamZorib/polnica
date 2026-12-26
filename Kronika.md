@@ -264,6 +264,24 @@ Po polsku: z kampanii wyborczej. Friedland to Debrzno, a „Pfarrer Hundrieser
 
 Dwa lata później ksiądz Hundrieser był już w Debrznie. Od stycznia 1914 roku uczył tam religii. [98](https://archive.org/details/kpbc.umk.pl.1786_Konigliches_Progymnasium_zu_1914_001_237042) W lutym 1945 roku radzieccy żołnierze zastrzelili w [Debrznie](https://adamzorib.github.io/debrzno/#proboszcz1945) proboszcza Pawła Hundriesera. [99](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) Najpewniej we wszystkich trzech wiadomościach chodzi o tego samego księdza.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 156 wpisów z miejscem Pollnitz w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Pollwitz. To 132 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 24 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Paul Fach, Alexander Kopitza. Z 1915 roku: Wrobel (bez imienia), Bernhard Fach, Aug. Fach, Leo Schmanteck, Hermann Sawallich, Martin Reinke, Otto Koths, Simon Ballermann. Z 1916 roku: Paul von Rekowski, Paul Schmidt, Otto Papke, Paul Loeper, Franz Sawallich. Z 1917 roku: Albert Ballermann, Friedrich Nims, Leo Wiekus, Franz Klosowski. Z 1918 roku: Otto Gospodarek, Paul Wollschläger, Leo Sieg, Gustav Ziebell, Franz Jerschke. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Otto Gospodarek był na listach trzy razy. W październiku 1915 i w kwietniu 1917 roku był ranny. W maju 1918 roku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Sąsiednia Polniczka nazywała się Adlig Pollnitz. Pod tą nazwą jest na listach jeden żołnierz i nie liczono go tutaj. Część zapisanych jako Pollnitz też mogła być stamtąd. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Gospodarz był na froncie
+
+Gostuda to osada koło Polnicy. Od 1905 roku należała do tej samej parafii katolickiej. [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W kwietniu 1915 roku spaliło się tam gospodarstwo właściciela ziemskiego Hermanna Schülkego. On sam był wtedy na wojnie. Uratowano tylko dom i jeden budynek dla zwierząt. Skąd wziął się ogień, jeszcze nie wiedziano. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2)
+
+![„Abgebrannt ist in Gostude”](assets/u_gostuda1915.webp)
+
+Po polsku: spaliło się w Gostudzie. „Im Felde” znaczy na froncie. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2)
+
+Pół roku później Hermann Schülke z Gostudy jest na liście strat, wśród rannych. Lista ma datę 1 listopada 1915 roku. [101](https://doi.org/10.5281/zenodo.18330751) To najpewniej ten sam człowiek. Co było z nim dalej, nie wiemy.
+
 ## 1918–1945 · Dwie szkoły, dwa kościoły
 
 ### Blisko granicy
@@ -423,6 +441,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 XII 1911** — Proboszcz Hundrieser otwiera w Debrznie zebranie wyborcze. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_001_166469/page/n3)
 
 **31 X 1912** — Poświęcenie kościoła ewangelickiego. [38](https://www.digitale-sammlungen.de/de/view/bsb00004258?page=37) [2](https://poewangelicku.pl/przewodnik/dziedzictwo/polnica.html)
+
+**1914–1919** — Listy strat z wojny. Przy 24 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+**IV 1915** — W Gostudzie pali się gospodarstwo. Gospodarz jest na froncie. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2)
 
 **1927** — Dwie szkoły i 200 dzieci. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
 
@@ -893,6 +915,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [ks. Jan Pietrzykowski, „Początki pracy salezjanów na Pomorzu Zachodnim. Na przykładzie Debrzna”, „Seminare” 19, 2003, s. 411–420](https://czasopisma.uksw.edu.pl/index.php/s/article/download/12376/10695/23338) · PL  
    Śmierć ks. Hundriesera i ks. Michalika w 1945, proboszczowie Schultz i Konnak, salezjanie od 1 XI 1952, ks. Jan Woś, skład ludności, liczby wiernych — Sprawdzono ze źródłem · XII 2026
+
+100. [„Die Presse”, Toruń, nr 97, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_097_168978/page/n2) · DE  
+   Wiadomość z Człuchowa z 24 kwietnia: pożar w Gostudzie — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 156 wpisów z miejscem Pollnitz, Kreis Schlochau, 132 różne nazwiska z imieniem, 24 ze słowem „tot”. Także z przekręconą nazwą, na przykład Pollwitz. Wpisów bez nazwy powiatu nie liczono. Osobno: Hermann Schülke, Gostude, 375. pułk piechoty, ranny, lista z 1 listopada 1915. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
