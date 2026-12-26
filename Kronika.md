@@ -508,6 +508,12 @@ Latem 1972 roku w opuszczonej leśniczówce Trzosnowo koło wsi mieszkał z p
 
 Kiedy ksiądz przechodził koło grających chłopców, podciągał sutannę i kopał piłkę. W 2002 roku obchodził czterdziestolecie pracy we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394) Na tutejszym cmentarzu leży tylko jeden z jego poprzedników, Józef Landmann. Był tu od 1914 do 1941 roku. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
 
+### Goście od Matysiaków
+
+W czerwcu 2001 roku gazeta opisała gospodynię z wybudowań pod Polnicą. Przyjmowała letników już ponad dwadzieścia lat. Kiedyś przez około sześć lat przysyłała ich „Gromada”. Płaciła za nocleg, nawet gdy nikt nie nocował. Potem zjawiali się „aktorzy i reżyserzy z programów o Jabłońskich i Matysiakach”. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
+
+Goście jedli kaszubską polewkę, zupę rybną i flaczki z boczniaków, które gospodyni sama hodowała. Kto prosił o przepis, niewiele się dowiadywał. „Wszystko robię na wyczucie, po swojsku”, mówiła. Teraz dawni goście pisali czasem, że nie przyjadą, bo nie mają pracy. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
+
 ### Worki z piaskiem i paczki
 
 W lipcu 2001 roku woda zalała część Gdańska. Przez kilka dni walczyli z nią strażacy ochotnicy z Polnicy, razem z kolegami z Czarnego, [Bińcza](https://adamzorib.github.io/bincze/), [Debrzna](https://adamzorib.github.io/debrzno/) i [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Prawie nie spali. Przerzucali tysiące worków z piaskiem. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
@@ -552,6 +558,12 @@ Salę odebrano 23 stycznia 2008 roku. Ma 48 metrów długości i 24 metry szer
 
 W październiku 2008 roku w Polnicy powstał klub bokserski. 24 stycznia 2009 roku zaprosił do hali na pierwszą galę. Zapowiedziano 25 walk. Założyciele mówili gazecie, że w klubie brakuje na razie tylko kobiet. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324) Pod koniec roku był to jedyny klub bokserski w powiecie. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) W grudniu 2010 roku w tej samej hali walczyła już dziewczyna z polnickiego klubu. Wygrała przed czasem. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82664)
 
+### Puma czy daniel?
+
+10 lipca 2009 roku gazeta opisała przygodę człuchowianina, który pojechał rowerem na jagody. Koło [Kiełpina](https://adamzorib.github.io/kielpin/), na drodze do Polnicy, coś zaszło mu drogę. Najpierw pomyślał, że to koń, potem, że źrebak. Zwierzę stanęło i popatrzyli sobie w oczy. Kiedy poruszył kierownicą, skoczyło w zboże. Miało jasną sierść i długi, gruby ogon z ciemną pręgą. Mieszkańcy Polnicy ostrzegali się odtąd przed pumą, jak napisała gazeta, „nie do końca żartem”. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+
+Myśliwi uznali, że to był daniel. We wsi była hodowla tych zwierząt i jeden mógł z niej uciec. Rowerzysta nie ustąpił. „To nie był daniel”, odpowiedział. Zwierzę miało, jak mówił, „twarz kota” i małe uszy. Sprawdził w internecie i najbardziej przypominało mu pumę. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82418) W ostatnim numerze roku gazeta napisała: „Czy i co zobaczył nie wiadomo do dziś”. [174](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
 ### Osiedle „Ameryka”
 
 W lipcu 2010 roku gazeta opisała sołectwo Polnica. Zameldowanych było 1280 osób: 894 w samej wsi, 171 w Sokolu, 152 w Polniczce, 52 w Grzybowie, dziewięć w Gostudnie i dwie w Jeziornie. Sołtys Ireneusz Niegrzybowski był na urzędzie od dziewiętnastu lat. Większość ludzi żyła z drewna. Sam tartak zatrudniał 140 osób. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
@@ -561,6 +573,12 @@ W lutym otwarto przedszkole, wyremontowane w budynku dawnego gimnazjum. Trwał
 Nad jeziorem Gostudno jeszcze dwa lata wcześniej było strzeżone kąpielisko. Sołtys chciał je przywrócić, ale jezioro objęto ochroną Natura 2000. „Wszystko ma zostać tak, jak jest”, mówił. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 Na remont kościoła Świętej Trójcy zaplanowano w 2009 roku około 245 tysięcy złotych, w większości z Unii Europejskiej. Plan obejmował między innymi okna, wieżę i drewniane części ścian. [144](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82420) W lipcu 2010 roku sołtys mówił, że prace niedługo się zaczną. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) Broszura województwa z 2014 roku wymienia Polnicę wśród miejscowości, w których kościoły odnowiono. [145](https://rpo.pomorskie.eu/wp-content/uploads/2023/02/Skarby-Pomorza_do-internetu_wersja-ostateczna.pdf)
+
+### Goliat w mieście
+
+W piątek 17 grudnia 2010 roku gospodarz z Sokola jechał bryczką przez las koło Polnicy. Tuż pod nogi konia wyskoczyły sarny. Koń, który nazywał się Goliat, przewrócił się, gospodarz wypadł z bryczki, a Goliat pobiegł dalej. „Normalnie koń biegnie w takich przypadkach do domu”, tłumaczył potem właściciel. Myślał, że Goliata przestraszył po drodze jakiś samochód. Koń pognał do Człuchowa. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666)
+
+Policja goniła go czterema radiowozami prawie czterdzieści minut. Goliat przebiegł przez rondo i przez rów. Urwał lusterko jednemu volkswagenowi i zarysował mu bok. W końcu radiowozy zastawiły uliczki i jeden z policjantów złapał konia. Nikomu nic się nie stało. Właściciel przeprosił kierowców, których Goliat mógł przestraszyć. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666)
 
 ### Dziś
 
@@ -716,6 +734,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1972** — Klub „Ruchu” trzeci w swojej grupie w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72439)
 
+**VI 2001** — Gazeta pisze o gospodyni, u której bywali aktorzy z programów o Matysiakach. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597)
+
 **VII 2001** — Strażacy z Polnicy walczą z powodzią w Gdańsku. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625)
 
 **III 2002** — Czterdzieści lat księdza Kopacza we wsi. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67394)
@@ -736,7 +756,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 2008** — Powstaje klub bokserski. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82324)
 
+**VII 2009** — Rowerzysta opowiada o dziwnym zwierzęciu na drodze do Polnicy. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417)
+
 **VII 2010** — Gazeta opisuje sołectwo: 1280 osób w sześciu miejscowościach. [143](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+**17 XII 2010** — Koń Goliat ucieka z bryczką spod Polnicy do Człuchowa. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666)
 
 ## Liczby, nazwy, osoby
 
@@ -1396,6 +1420,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 170. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W ósmym Sąpolno, Konarzyny, Mellno i Polnica. — Odczyt ze skanu · XII 2026
+
+171. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 VI 2001, nr 26 (139)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67597) · PL  
+   S. 4: „Gospodarstwa gościnne”, o gospodarstwach pod Polnicą i w Rychnowach, które przyjmowały letników. — Tekst rozpoznany maszynowo · XII 2026
+
+172. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) · PL  
+   S. 5: „Zarzeka się, że spotkał… zwierzę”, opowieść rowerzysty z Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+173. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82418) · PL  
+   S. 3: „Daniel czy puma?”, zdanie myśliwych i odpowiedź rowerzysty. — Tekst rozpoznany maszynowo · XII 2026
+
+174. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   S. 8: podsumowanie roku, notatka „Puma w Polnicy”. — Tekst rozpoznany maszynowo · XII 2026
+
+175. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 XII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666) · PL  
+   S. 6: o koniu z bryczką, który uciekł spod Polnicy do Człuchowa. Rozmowa z właścicielem i policją. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
