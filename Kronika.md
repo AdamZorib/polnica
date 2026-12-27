@@ -334,7 +334,7 @@ Około 1901 roku nadleśniczy Henrici spod Człuchowa wysłał do muzeum w Gda
 
 ### Ksiądz senator
 
-Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [70](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W styczniu 1902 roku stanął też na czele nowej kasy oszczędności i pożyczek. Kasa miała także tanio kupować to, co potrzebne w gospodarstwie, i dobrze sprzedawać plony. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLG5GAZ2HHX6OW3TJ36QPA542QSMMINF?issuepage=37) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. Według dekretu biskupa proboszcz miał mieszkać w [Kiełpinie](https://adamzorib.github.io/kielpin/#parafia1905). [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1911 roku gazeta pisała już jednak o proboszczu z Polnicy.
+Antoni Zawadzki, po niemiecku Anton Sawatzki, urodził się tu 23 grudnia 1873 roku. Był synem właściciela ziemskiego. [34](https://www.digitale-sammlungen.de/de/view/bsb11489997?page=27) Maturę zdał w Chojnicach 20 marca 1895 roku. Podał wtedy, że chce studiować filologię, a nie teologię. [70](https://archive.org/details/kpbc.umk.pl.581_konitz_konigliches_1894_210167/page/n26) Od 1901 roku tworzył w rodzinnej wsi samodzielną parafię. Kupił ziemię ze składek, zaczął budowę plebanii i odnowił kościół. [4](http://archiwum.ugczluchow.pl/rys-historyczny-polnica.html) W styczniu 1902 roku stanął też na czele nowej kasy oszczędności i pożyczek. Kasa miała także tanio kupować to, co potrzebne w gospodarstwie, i dobrze sprzedawać plony. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FLG5GAZ2HHX6OW3TJ36QPA542QSMMINF?issuepage=37) W marcu 1905 roku Polnica i Kiełpin odłączyły się od Przechlewa i dostały wspólną parafię. Według dekretu biskupa proboszcz miał mieszkać w [Kiełpinie](https://adamzorib.github.io/kielpin/#parafia1905). [40](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Już w 1909 roku gazeta pisała jednak o proboszczu z Polnicy. [184](https://pbc.gda.pl/dlibra/publication/edition/41929)
 
 ![Jak odłączono Polnicę](assets/parafia1905.webp)
 
@@ -365,6 +365,10 @@ Gazeta podkreśliła, że robotnicy byli z Galicji. Tak nazywano ziemie dawnej 
 1 stycznia 1907 roku zaczęła działać firma „Westpreußische Hartsteinwerke Pollnitz”. „Hartstein” to twardy kamień, najpewniej cegła z piasku i wapna. Założyli ją dwaj właściciele ziemi: Ambrosius Janowitz z Deutsch Cekzin i Johannes Sawatzki z Polnicy. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVAD7QRDOOKLXYDGAV6ZX56V5I3FPDBE?issuepage=44) W sierpniu 1908 roku Janowitz był już jedynym właścicielem. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P6KLNIPTLFJGDJG2T4TL76VZKZ6M42XJ?issuepage=26)
 
 W 1938 roku w Polnicy był zakład materiałów budowlanych. Po Auguście von Piotrowskim przejęła go Eva von Piotrowski z Człuchowa. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2PY3YC47G5XEN4KHPXCIAEMCWTJMX67E?issuepage=15) August, fabrykant z Człuchowa, wpisał tę firmę w maju 1921 roku. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PQ6EWBJY3UPT2UTRHFB2YBDWMVGQ66R3?issuepage=33) Czy kupił dawną fabrykę twardej cegły, nie wiemy.
+
+### Gwóźdź do cudzego sztandaru
+
+W niedzielę 8 sierpnia 1909 roku katolickie towarzystwo robotników w Königlich Neukirch, najpewniej w Nowej Cerkwi koło Chojnic, święciło sztandar. Przyjechali goście z kilku miejscowości, także z Polnicy, [Przechlewa](https://adamzorib.github.io/przechlewo/) i [Człuchowa](https://adamzorib.github.io/czluchow/). Każde wymienione w gazecie towarzystwo podarowało ozdobny gwóźdź do sztandaru. Główną mowę wygłosił proboszcz Hundrieser z Polnicy. Potem w lesie były koncert i tańce. [184](https://pbc.gda.pl/dlibra/publication/edition/41929)
 
 ### Kościół ewangelicki
 
@@ -733,6 +737,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1906** — Gazeta pisze o awanturze robotników ze żwirowni na stacji. [106](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333/page/n4)
 
 **1 I 1907** — Zaczyna działać fabryka twardej cegły. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NVAD7QRDOOKLXYDGAV6ZX56V5I3FPDBE?issuepage=44)
+
+**8 VIII 1909** — Proboszcz Hundrieser przemawia na święcie sztandaru. [184](https://pbc.gda.pl/dlibra/publication/edition/41929)
 
 **IV 1910** — Gazeta pisze o dużym cmentarzysku z pradziejów. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_096_165121/page/n5)
 
@@ -1503,6 +1509,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 183. [Hermann Grotefend, Zeitrechnung des deutschen Mittelalters und der Neuzeit, kalendarz zakonu krzyżackiego](https://bilder.manuscripta-mediaevalia.de/gaeste/grotefend/kalender/orden_09.htm) · DE  
    Święty Ambroży jest pod 4 kwietnia. 7 grudnia go nie ma. — Odczyt ze strony · XII 2026
+
+184. [„Konitzer Tageblatt”, Chojnice, nr 186, 11 VIII 1909](https://pbc.gda.pl/dlibra/publication/edition/41929) · DE  
+   S. 3, wiadomość z Königlich Neukirch z 8 sierpnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
