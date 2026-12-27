@@ -24,21 +24,35 @@ Lettau i Nimz trafili tylko na początek. Dziś w Polnicy jest zapisanych pona
 
 21 października 1344 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) dał dwa [łany](https://adamzorib.github.io/czarne/slownik.html#lan) w Polnicy „wiernemu naszemu Sławkowi”. Sławek nie płacił czynszu. Miał za to stawić się na wezwanie zbrojnie i z koniem. Koń musiał być wart cztery [grzywny](https://adamzorib.github.io/czarne/slownik.html#grzywna). Co roku oddawał też funt wosku i pięć drobnych monet. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument z 1344 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-15) · [Cały dokument z 1352 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-39) · [Cały dokument z 1358 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-71)
+
 ![„Wiernemu naszemu Sławkowi”](assets/przywilej1344.webp)
 
 Najstarszy znany dokument o wsi, druk z 1921 roku. Słowo Slauikoni jest w szóstym wierszu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Takich ludzi jak Sławek było tu więcej. W 1352 roku dwa łany dostali Piotr i Maciej, synowie sędziego Dobrowoja. Ich ojcu komtur obiecał kiedyś osiem łanów koło [Pakotulska](https://adamzorib.github.io/pakotulsko/). Synowie dostali dwa tutaj. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Historyk naliczył w Polnicy siedemnaście małych gospodarstw rycerskich na starym pomorskim prawie. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+Takich ludzi jak Sławek było tu więcej. W 1352 roku dwa łany dostali Piotr i Maciej, synowie sędziego Dobrowoja. Ich ojcu obiecano kiedyś osiem łanów koło [Pakotulska](https://adamzorib.github.io/pakotulsko/). Synowie dostali dwa tutaj. Mogli też łowić ryby i korzystać z łąk, tak jak inni lennicy z Polnicy. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1358 roku, w dzień świętego Ambrożego, cztery łany dostał Martin Went. [181](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Najpewniej było to 4 kwietnia, bo tego dnia zakon obchodził to święto. [183](https://bilder.manuscripta-mediaevalia.de/gaeste/grotefend/kalender/orden_09.htm) Wydawca dokumentu przyjął jednak 7 grudnia. Went miał służyć zbrojnie na wałachu wartym sześć grzywien. Oddawał też funt wosku i pięć fenigów. Gdyby ktoś go pozwał, miał odpowiadać przed sędzią wsi i przed komturem. [181](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Historyk naliczył w Polnicy siedemnaście małych gospodarstw rycerskich na starym pomorskim prawie. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+
+### Dobra, które zniknęły
+
+20 maja 1370 roku wielki mistrz Winrich von Kniprode rozdał 36 łanów nad strugą Rogenitz, na północny wschód od Polnicy. To około sześciuset hektarów. Dwadzieścia łanów wziął Hencze, a szesnaście Henke Culmener. Przy imieniu Henczego stoi słowo „kemerer”. Wydawca uznał je za nazwisko. Mogło też oznaczać urzędnika, który pilnował dworu albo kasy. [182](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-94)
+
+Razem mieli wystawiać na wojnę jednego zbrojnego i pomagać przy budowie zamków. Co roku oddawali miarę owsa z każdego zajętego łanu. Do tego funt wosku i feniga z Kolonii albo pięć pruskich. [182](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Tych dóbr już nie ma. Kiedy zniknęły, nie wiemy. W 1921 roku ich nazwę nosiła leśniczówka Rögnitz. [182](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Szukać ich trzeba najpewniej koło dzisiejszej Starej Rogoźnicy.
 
 ### Pauel i Thompslow
 
-28 czerwca 1414 roku to się skończyło. Komtur przeznaczył 56 łanów na zwykłą wieś, w której gospodarze płacą czynsz. Założyć ją mieli dwaj bracia, sołtys Pauel i Thompslow. Dla siebie dostali sześć łanów bez czynszu, za służbę z koniem. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+28 czerwca 1414 roku skończył się w Polnicy czas małych gospodarstw rycerskich. [9](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Komtur przeznaczył 56 łanów na zwykłą wieś, w której gospodarze płacą czynsz. Założyć ją mieli dwaj bracia, sołtys Pauel i Thompslow. Dla siebie dostali sześć łanów bez czynszu, za służbę z końmi i w zbroi. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-169)
 
 ![„Pauelowi z Polnicy i Thompslowowi”](assets/przywilej1414.webp)
 
 Początek przywileju dla dwóch braci w druku z 1921 roku. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Od każdego łanu należało się co roku 10 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i trzy dni pracy. Mieszkańcy mogli łowić w jeziorach małymi narzędziami. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Od każdego z pozostałych pięćdziesięciu łanów należało się co roku 10 [skojców](https://adamzorib.github.io/czarne/slownik.html#skojec), dwie kury i trzy dni pracy przy sianie. Mieszkańcy mogli łowić małymi narzędziami w jeziorkach, które leżały w granicach wsi. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Nożem po księdze
 
@@ -466,7 +480,7 @@ W 1942 roku było we wsi około dwudziestu numerów telefonu. Telefon miała g
 
 ### Ostatni Zawadzki
 
-Majątek w Polniczce od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku radzieccy żołnierze pobili go tak ciężko, że umarł. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Majątek w Polnicy od 1927 roku miał Franz Zawadzki, brat księdza Antoniego. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1945 roku radzieccy żołnierze pobili go tak ciężko, że umarł. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Kto zginął razem z nim, opowiadano różnie. Uczniowie miejscowej szkoły zapisali, że żona Apolonia. [1](https://pl.wikipedia.org/wiki/Polnica_(powiat_człuchowski)) Badacz z Konarzyn usłyszał w Polnicy w 2017 roku, że syn i synowa, która spodziewała się dziecka. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 Pokazano mu trzy mogiły, każdą z krzyżem i świerkiem. Kilka lat wcześniej opowiedziała o nich córka dawnej gospodyni Zawadzkich. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
@@ -644,6 +658,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 IV 1352** — Dwa łany dla Piotra i Macieja, synów sędziego. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**1358, najpewniej 4 IV** — Cztery łany dla Martina Wenta. [181](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**20 V 1370** — 36 łanów nad strugą Rogenitz dla Henczego i Henkego. [182](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
 **28 VI 1414** — Nowy przywilej dla Pauela i Thompslowa. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1570** — 54 łany, dwie karczmy i młyn. [12](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n247/mode/1up)
@@ -811,7 +829,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Sławek** — pierwszy znany mieszkaniec, 1344 rok
 
-**Pauel i Thompslow** — sołtysi, 1414 rok
+**Martin Went** — dostał cztery łany w 1358 roku
+
+**Hencze kemerer i Henke Culmener** — dostali 36 łanów w 1370 roku
+
+**Pauel i Thompslow** — sołtys i jego brat, 1414 rok
 
 **Michał Semrow** — młynarz, 1633 rok
 
@@ -1473,6 +1495,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 180. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) · PL  
    S. 8: „Złote wesele”, wspomnienie małżeństwa, które poznało się w Polnicy. — Odczyt ze skanu · XII 2026
 
+181. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 71](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 85–86 (obrazy 107–108): cztery łany dla Martina Wenta, Człuchów, dzień świętego Ambrożego 1358 roku. Wydawca przyjął 7 grudnia. — Odczyt ze skanu · XII 2026
+
+182. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 94](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 109 (obraz 131): 36 łanów nad Rogenitz dla Henczego i Henkego Culmenera, Człuchów, 20 V 1370. — Odczyt ze skanu · XII 2026
+
+183. [Hermann Grotefend, Zeitrechnung des deutschen Mittelalters und der Neuzeit, kalendarz zakonu krzyżackiego](https://bilder.manuscripta-mediaevalia.de/gaeste/grotefend/kalender/orden_09.htm) · DE  
+   Święty Ambroży jest pod 4 kwietnia. 7 grudnia go nie ma. — Odczyt ze strony · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1344–1709 znamy z wydań drukowanych, nie z oryginałów. Niektóre opracowania podają jako pierwszą datę 1336 rok. W wydaniu dokumentów jest rok 1344. Dawne spisy liczą osobno wieś i majątek Polniczka. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Skan mapy z 1940 roku pochodzi ze zbiorów MAPYWIG i serwisu mapy.eksploracja.pl. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1344–1709 znamy z wydań drukowanych, nie z oryginałów. Niektóre opracowania podają jako pierwszą datę 1336 rok. W wydaniu dokumentów jest rok 1344. Dawne spisy liczą osobno wieś i majątek Polniczka. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Skan mapy z 1940 roku pochodzi ze zbiorów MAPYWIG i serwisu mapy.eksploracja.pl. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Polnicy, w: Ziemia Czarne, https://adamzorib.github.io/polnica/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
